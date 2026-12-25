@@ -64,6 +64,13 @@ def _href(node, selector):
     return hit.get("href") if hit else None
 
 
+def held_elsewhere(venue_id, url):
+    """Shared calendars list other rooms; etix links end in -portland-<venue>."""
+    if "etix.com" not in (url or "") or "-portland-" not in url:
+        return False
+    return venue_id not in url.rsplit("-portland-", 1)[1]
+
+
 def etix_cards(venue, soup):
     """Mississippi Studios, Revolution Hall, Aladdin Theater."""
     for n in soup.select(".event__item, .event-wrapper, .event.event--card-style, .event.event--list-style"):
@@ -73,10 +80,12 @@ def etix_cards(venue, soup):
             day, clock = meta["content"][:10], meta["content"][11:16]
         else:
             day = parse_date(text_of(n, ".event-date--full") or text_of(n, "h5"))
+        url = _href(n, "a.event-title-link, h2 a, h3 a, a.event-action")
+        if held_elsewhere(venue.id, url):
+            continue
         yield event(venue, text_of(n, ".event-title, h3[itemprop=name]"), day,
                     parse_time(text_of(n, ".event-doors-showtime")) or clock,
-                    None, text_of(n, ".event-age-restriction"),
-                    _href(n, "a.event-title-link, h2 a, h3 a, a.event-action"))
+                    None, text_of(n, ".event-age-restriction"), url)
 
 
 def polaris(venue, soup):

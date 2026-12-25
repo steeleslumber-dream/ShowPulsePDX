@@ -450,22 +450,6 @@
    "is_demo": false
   },
   {
-   "dedup_key": "mississippi-studios|2026-12-31|newyearseve",
-   "venue_id": "mississippi-studios",
-   "title": "New Year's Eve with DJ Anjali and The Incredible Kid",
-   "date": "2026-12-31",
-   "time": "21:00",
-   "price": null,
-   "age_limit": "Ages 21 and up",
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.etix.com/ticket/p/49920507/new-years-eve-with-dj-anjali-and-the-incredible-kid-portland-polaris-hall",
-   "source_urls": [
-    "https://www.etix.com/ticket/p/49920507/new-years-eve-with-dj-anjali-and-the-incredible-kid-portland-polaris-hall"
-   ],
-   "is_demo": false
-  },
-  {
    "dedup_key": "polaris-hall|2026-12-31|newyearseve",
    "venue_id": "polaris-hall",
    "title": "New Year's Eve with DJ Anjali and The Incredible Kid",
@@ -1202,22 +1186,6 @@
    "is_demo": false
   },
   {
-   "dedup_key": "mississippi-studios|2027-01-09|stomptown",
-   "venue_id": "mississippi-studios",
-   "title": "Stomptown",
-   "date": "2027-01-09",
-   "time": "19:00",
-   "price": null,
-   "age_limit": "Ages 21 and up",
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.etix.com/ticket/p/92800626/stomptown-portland-polaris-hall",
-   "source_urls": [
-    "https://www.etix.com/ticket/p/92800626/stomptown-portland-polaris-hall"
-   ],
-   "is_demo": false
-  },
-  {
    "dedup_key": "polaris-hall|2027-01-09|stomptown",
    "venue_id": "polaris-hall",
    "title": "Stomptown",
@@ -1454,22 +1422,6 @@
    "source_url": "https://www.etix.com/ticket/p/34599930/low-bar-chorale-portland-mississippi-studios",
    "source_urls": [
     "https://www.etix.com/ticket/p/34599930/low-bar-chorale-portland-mississippi-studios"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "mississippi-studios|2027-01-12|swirlies",
-   "venue_id": "mississippi-studios",
-   "title": "Swirlies",
-   "date": "2027-01-12",
-   "time": "20:00",
-   "price": null,
-   "age_limit": "All Ages",
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.etix.com/ticket/p/68494828/swirlies-portland-polaris-hall",
-   "source_urls": [
-    "https://www.etix.com/ticket/p/68494828/swirlies-portland-polaris-hall"
    ],
    "is_demo": false
   },
@@ -2034,22 +1986,6 @@
    "is_demo": false
   },
   {
-   "dedup_key": "mississippi-studios|2027-01-19|magicof7",
-   "venue_id": "mississippi-studios",
-   "title": "The Magic Of 7",
-   "date": "2027-01-19",
-   "time": "19:00",
-   "price": null,
-   "age_limit": "Ages 21 and up",
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.etix.com/ticket/p/83449465/the-magic-of-7-portland-polaris-hall",
-   "source_urls": [
-    "https://www.etix.com/ticket/p/83449465/the-magic-of-7-portland-polaris-hall"
-   ],
-   "is_demo": false
-  },
-  {
    "dedup_key": "polaris-hall|2027-01-19|magicof7",
    "venue_id": "polaris-hall",
    "title": "The Magic Of 7",
@@ -2178,22 +2114,6 @@
    "is_demo": false
   },
   {
-   "dedup_key": "mississippi-studios|2027-01-21|taraclerkintrio",
-   "venue_id": "mississippi-studios",
-   "title": "Tara Clerkin Trio",
-   "date": "2027-01-21",
-   "time": "20:00",
-   "price": null,
-   "age_limit": "Ages 21 and up",
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.etix.com/ticket/p/35763427/tara-clerkin-trio-portland-polaris-hall",
-   "source_urls": [
-    "https://www.etix.com/ticket/p/35763427/tara-clerkin-trio-portland-polaris-hall"
-   ],
-   "is_demo": false
-  },
-  {
    "dedup_key": "polaris-hall|2027-01-21|taraclerkintrio",
    "venue_id": "polaris-hall",
    "title": "Tara Clerkin Trio",
@@ -2270,22 +2190,6 @@
    "source_url": "https://www.danteslive.com/tm-event/all-out-album-release-with-not-heer-any-more-album-release/",
    "source_urls": [
     "https://www.danteslive.com/tm-event/all-out-album-release-with-not-heer-any-more-album-release/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "mississippi-studios|2027-01-22|angelaautumn",
-   "venue_id": "mississippi-studios",
-   "title": "Angela Autumn",
-   "date": "2027-01-22",
-   "time": "20:00",
-   "price": null,
-   "age_limit": "All Ages",
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.etix.com/ticket/p/79070971/angela-autumn-portland-polaris-hall",
-   "source_urls": [
-    "https://www.etix.com/ticket/p/79070971/angela-autumn-portland-polaris-hall"
    ],
    "is_demo": false
   },
@@ -2414,22 +2318,6 @@
    "source_url": "https://www.holocene.org/events/2027-01-23-dungeons-drag-queens-featuring-heidi-n-closet-early-show",
    "source_urls": [
     "https://www.holocene.org/events/2027-01-23-dungeons-drag-queens-featuring-heidi-n-closet-early-show"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "mississippi-studios|2027-01-23|80snewwavevideodanceattackallrequests",
-   "venue_id": "mississippi-studios",
-   "title": "80s New Wave Video Dance Attack: ALL REQUESTS!",
-   "date": "2027-01-23",
-   "time": "20:00",
-   "price": null,
-   "age_limit": "Ages 21 and up",
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.etix.com/ticket/p/44805600/80s-new-wave-video-dance-attackall-requests-portland-polaris-hall",
-   "source_urls": [
-    "https://www.etix.com/ticket/p/44805600/80s-new-wave-video-dance-attackall-requests-portland-polaris-hall"
    ],
    "is_demo": false
   },
@@ -2914,22 +2802,6 @@
    "is_demo": false
   },
   {
-   "dedup_key": "mississippi-studios|2027-01-29|natandalexwolffthesoontour",
-   "venue_id": "mississippi-studios",
-   "title": "Nat & Alex Wolff - The Soon Tour",
-   "date": "2027-01-29",
-   "time": "20:00",
-   "price": null,
-   "age_limit": "All Ages",
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.etix.com/ticket/p/79718693/nat-alex-wolff-the-soon-tour-portland-polaris-hall",
-   "source_urls": [
-    "https://www.etix.com/ticket/p/79718693/nat-alex-wolff-the-soon-tour-portland-polaris-hall"
-   ],
-   "is_demo": false
-  },
-  {
    "dedup_key": "polaris-hall|2027-01-29|natandalexwolffthesoontour",
    "venue_id": "polaris-hall",
    "title": "Nat & Alex Wolff - The Soon Tour",
@@ -3182,22 +3054,6 @@
    "source_url": "https://www.etix.com/ticket/p/34248095/cytrus-portland-mississippi-studios",
    "source_urls": [
     "https://www.etix.com/ticket/p/34248095/cytrus-portland-mississippi-studios"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "mississippi-studios|2027-01-30|lifeduringwartimetalkingheadsexperience",
-   "venue_id": "mississippi-studios",
-   "title": "Life During Wartime - Talking Heads Experience",
-   "date": "2027-01-30",
-   "time": "20:00",
-   "price": null,
-   "age_limit": "Ages 21 and up",
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.etix.com/ticket/p/31777798/life-during-wartime-talking-heads-experience-portland-polaris-hall",
-   "source_urls": [
-    "https://www.etix.com/ticket/p/31777798/life-during-wartime-talking-heads-experience-portland-polaris-hall"
    ],
    "is_demo": false
   },
@@ -3582,22 +3438,6 @@
    "source_url": "https://thegetdownpdx.com/calendar",
    "source_urls": [
     "https://thegetdownpdx.com/calendar"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "aladdin-theater|2027-02-04|pianoguys",
-   "venue_id": "aladdin-theater",
-   "title": "The Piano Guys",
-   "date": "2027-02-04",
-   "time": "20:00",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.etix.com/ticket/p/48937056/the-piano-guys-portland-keller-auditorium-",
-   "source_urls": [
-    "https://www.etix.com/ticket/p/48937056/the-piano-guys-portland-keller-auditorium-"
    ],
    "is_demo": false
   },
@@ -4786,22 +4626,6 @@
    "is_demo": false
   },
   {
-   "dedup_key": "aladdin-theater|2027-02-19|trampledbyturtles",
-   "venue_id": "aladdin-theater",
-   "title": "Trampled by Turtles",
-   "date": "2027-02-19",
-   "time": "20:00",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.etix.com/ticket/p/33865479/trampled-by-turtles-portland-crystal-ballroom-",
-   "source_urls": [
-    "https://www.etix.com/ticket/p/33865479/trampled-by-turtles-portland-crystal-ballroom-"
-   ],
-   "is_demo": false
-  },
-  {
    "dedup_key": "star-theater|2027-02-19|reverendhortonheat",
    "venue_id": "star-theater",
    "title": "REVEREND HORTON HEAT with Special Guest",
@@ -5088,22 +4912,6 @@
    "source_url": "https://www.startheaterportland.com/tm-event/charlie-hunter-ella-feingold/",
    "source_urls": [
     "https://www.startheaterportland.com/tm-event/charlie-hunter-ella-feingold/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "aladdin-theater|2027-02-21|mikegordon",
-   "venue_id": "aladdin-theater",
-   "title": "Mike Gordon",
-   "date": "2027-02-21",
-   "time": "20:00",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.etix.com/ticket/p/88596530/mike-gordon-portland-crystal-ballroom-",
-   "source_urls": [
-    "https://www.etix.com/ticket/p/88596530/mike-gordon-portland-crystal-ballroom-"
    ],
    "is_demo": false
   },
@@ -7765,22 +7573,6 @@
    "is_demo": false
   },
   {
-   "dedup_key": "aladdin-theater|2027-04-08|gigglysquadthegehlsgehltour",
-   "venue_id": "aladdin-theater",
-   "title": "Giggly Squad: The Gehls Gehl Tour",
-   "date": "2027-04-08",
-   "time": "19:00",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.etix.com/ticket/p/91614562/giggly-squadthe-gehls-gehl-tour-portland-keller-auditorium-",
-   "source_urls": [
-    "https://www.etix.com/ticket/p/91614562/giggly-squadthe-gehls-gehl-tour-portland-keller-auditorium-"
-   ],
-   "is_demo": false
-  },
-  {
    "dedup_key": "wonder-ballroom|2027-04-08|jersey",
    "venue_id": "wonder-ballroom",
    "title": "Jersey",
@@ -8081,22 +7873,6 @@
    "source_url": "https://wonderballroom.com/event/slow-crush/wonder-ballroom/portland-oregon/",
    "source_urls": [
     "https://wonderballroom.com/event/slow-crush/wonder-ballroom/portland-oregon/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "aladdin-theater|2027-04-16|lambrinigirlsnorefundstour",
-   "venue_id": "aladdin-theater",
-   "title": "SOLD OUT: Lambrini Girls: No Refunds Tour with support from Sprints",
-   "date": "2027-04-16",
-   "time": "20:00",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.etix.com/ticket/p/91101671/sold-outlambrini-girlsno-refunds-tour-with-support-from-sprints-portland-crystal-ballroom-",
-   "source_urls": [
-    "https://www.etix.com/ticket/p/91101671/sold-outlambrini-girlsno-refunds-tour-with-support-from-sprints-portland-crystal-ballroom-"
    ],
    "is_demo": false
   },
@@ -8773,22 +8549,6 @@
    "is_demo": false
   },
   {
-   "dedup_key": "aladdin-theater|2027-05-06|wailinjennys",
-   "venue_id": "aladdin-theater",
-   "title": "The Wailin’ Jennys",
-   "date": "2027-05-06",
-   "time": "20:00",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.etix.com/ticket/p/62207956/the-wailinjennys-portland-arlene-schnitzer-concert-hall",
-   "source_urls": [
-    "https://www.etix.com/ticket/p/62207956/the-wailinjennys-portland-arlene-schnitzer-concert-hall"
-   ],
-   "is_demo": false
-  },
-  {
    "dedup_key": "aladdin-theater|2027-05-07|natalyaukarlive",
    "venue_id": "aladdin-theater",
    "title": "Nataly Aukar Live",
@@ -9201,22 +8961,6 @@
    "source_url": "https://www.etix.com/ticket/p/84434265",
    "source_urls": [
     "https://www.etix.com/ticket/p/84434265"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "aladdin-theater|2027-05-20|ericandresubtle",
-   "venue_id": "aladdin-theater",
-   "title": "Eric Andre - Subtle",
-   "date": "2027-05-20",
-   "time": "20:00",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.etix.com/ticket/p/66430813/eric-andre-subtle-portland-arlene-schnitzer-concert-hall",
-   "source_urls": [
-    "https://www.etix.com/ticket/p/66430813/eric-andre-subtle-portland-arlene-schnitzer-concert-hall"
    ],
    "is_demo": false
   },
@@ -9809,22 +9553,6 @@
    "source_url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-49/",
    "source_urls": [
     "https://www.jacklondonrevue.com/tm-event/burly-q-revue-49/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "aladdin-theater|2027-10-01|smalltownmurder",
-   "venue_id": "aladdin-theater",
-   "title": "Small Town Murder",
-   "date": "2027-10-01",
-   "time": "20:00",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.etix.com/ticket/p/40045991/small-town-murder-portland-newmark-theatre-",
-   "source_urls": [
-    "https://www.etix.com/ticket/p/40045991/small-town-murder-portland-newmark-theatre-"
    ],
    "is_demo": false
   },
