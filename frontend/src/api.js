@@ -40,7 +40,8 @@ export async function getEvents(filters, signal) {
   const data = await getJson('data/events.json', signal)
   const names = Object.fromEntries(VENUES.map(v => [v.id, v.name]))
   const today = showDay()
+  const extras = await getJson('data/artists.json', signal).catch(() => ({}))
   const events = filterEvents(data.events, filters, today)
-    .map(e => ({ ...e, id: e.dedup_key, venue: names[e.venue_id] }))
+    .map(e => ({ ...e, ...extras[e.dedup_key], id: e.dedup_key, venue: names[e.venue_id] }))
   return { today, events, updatedAt: data.updated_at }
 }

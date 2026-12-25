@@ -12,31 +12,51 @@ const clock = t => {
   return `${h % 12 || 12}${m ? `:${String(m).padStart(2, '0')}` : ''} ${h < 12 ? 'AM' : 'PM'}`
 }
 
-function Card({ e }) {
+const q = encodeURIComponent
+const listenLinks = e => e.artist && [
+  e.apple && ['Apple Music', e.apple],
+  ['Spotify', `https://open.spotify.com/search/${q(e.artist)}`],
+  ['Bandcamp', `https://bandcamp.com/search?q=${q(e.artist)}&item_type=b`],
+  ['YouTube', `https://www.youtube.com/results?search_query=${q(`${e.artist} band`)}`],
+].filter(Boolean)
+
+const outside = { target: '_blank', rel: 'noopener noreferrer' }
+
+function Card({ e, saved, onSave }) {
   const art = e.event_type === 'art'
-  const meta = [clock(e.time), e.price, e.age_limit].filter(Boolean).join(' · ')
-  const Tag = e.source_url ? 'a' : 'div'
-  const link = e.source_url ? { href: e.source_url, target: '_blank', rel: 'noopener noreferrer' } : {}
+  const meta = [clock(e.time), e.age_limit].filter(Boolean).join(' · ')
+  const links = listenLinks(e)
   return (
-    <li>
-      <Tag {...link} className={`block rounded-xl border-l-4 bg-white/5 px-4 py-3 ${art ? 'border-teal-300' : 'border-fuchsia-400'} ${e.source_url ? 'active:bg-white/10' : ''}`}>
-        <div className="flex items-start justify-between gap-3">
-          <h3 className="min-w-0 break-words text-lg font-bold leading-snug">{e.title}</h3>
-          <span className={`shrink-0 text-xs font-bold uppercase ${art ? 'text-teal-300' : 'text-fuchsia-300'}`}>{e.event_type}</span>
-        </div>
-        <p className="text-sm text-zinc-300">{e.venue}</p>
-        <p className="mt-1 text-sm text-zinc-500">{meta || 'Time and price not listed'}{e.source_url && ' ↗'}</p>
-      </Tag>
+    <li className={`rounded-xl border-l-4 bg-white/5 px-4 py-3 ${art ? 'border-teal-300' : 'border-fuchsia-400'}`}>
+      <div className="flex items-start justify-between gap-2">
+        <h3 className="min-w-0 break-words text-lg font-bold leading-snug">{e.title}</h3>
+        <button onClick={() => onSave(e.id)} aria-pressed={saved} aria-label={`${saved ? 'Unsave' : 'Save'} ${e.title}`}
+          className={`-mr-2 -mt-2 size-11 shrink-0 text-2xl ${saved ? 'text-rose-400' : 'text-zinc-500'}`}>
+          {saved ? '♥' : '♡'}
+        </button>
+      </div>
+      <p className="text-sm text-zinc-300">{e.venue}{e.genre && <span className="text-zinc-500"> · {e.genre}</span>}</p>
+      {meta && <p className="text-sm text-zinc-500">{meta}</p>}
+      <div className="mt-1 flex items-center justify-between gap-3">
+        <span className={`text-base font-bold ${e.price ? 'text-amber-300' : 'text-zinc-500'}`}>{e.price || 'Price not listed'}</span>
+        {e.source_url && <a href={e.source_url} {...outside} className="flex min-h-11 items-center rounded-full border border-white/20 px-4 text-sm font-semibold">Show info ↗</a>}
+      </div>
+      {links && (
+        <p className="flex flex-wrap items-center gap-x-4 text-sm">
+          <span className="text-zinc-500">Listen:</span>
+          {links.map(([name, href]) => <a key={name} href={href} {...outside} className="flex min-h-11 items-center underline decoration-white/30">{name}</a>)}
+        </p>
+      )}
     </li>
   )
 }
 
-export default function EventList({ events, today, onReset }) {
+export default function EventList({ events, today, onReset, saved, onSave, empty }) {
   if (!events) return <p className="mt-8 text-center text-zinc-500">Loading shows…</p>
   if (!events.length) {
     return (
       <div className="mt-12 text-center text-zinc-400">
-        <p>No shows match these filters.</p>
+        <p>{empty || 'No shows match these filters.'}</p>
         <button onClick={onReset} className="mt-3 min-h-11 rounded-full border border-white/20 px-5 text-sm font-semibold">Reset filters</button>
       </div>
     )
@@ -45,7 +65,7 @@ export default function EventList({ events, today, onReset }) {
   return [...days].map(([date, list]) => (
     <section key={date} className="mt-6">
       <h2 className="mb-2 text-xs font-bold uppercase tracking-widest text-amber-300">{dayLabel(date, today)}</h2>
-      <ul className="space-y-2">{list.map(e => <Card key={e.id} e={e} />)}</ul>
+      <ul className="space-y-2">{list.map(e => <Card key={e.id} e={e} saved={saved.has(e.id)} onSave={onSave} />)}</ul>
     </section>
   ))
 }

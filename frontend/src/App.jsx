@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from 'react'
+import useSaved from './useSaved.js'
 import EventList from './components/EventList.jsx'
 import VenueSheet from './components/VenueSheet.jsx'
 import { getEvents, getVenues } from './api.js'
@@ -19,6 +20,9 @@ export default function App() {
   const [error, setError] = useState(false)
   const [sheet, setSheet] = useState(false)
   const [tick, setTick] = useState(0)
+  const [genre, setGenre] = useState('')
+  const [savedOnly, setSavedOnly] = useState(false)
+  const [saved, toggleSaved] = useSaved()
 
   useEffect(() => {
     try { localStorage.setItem('filters', JSON.stringify({ when, types, selected })) } catch { /* private mode */ }
@@ -36,19 +40,25 @@ export default function App() {
   }, [])
 
   useEffect(() => {
-    if (!types.length) return
+    if (!types.length && !savedOnly) return
     const controller = new AbortController()
     setError(false)
-    getEvents({ when, venues: selected, types }, controller.signal)
+    const filters = savedOnly // saved shows ignore the other filters
+      ? { when: 'all', venues: [], types: ['music', 'art'] }
+      : { when, venues: selected, types }
+    getEvents(filters, controller.signal)
       .then(setData)
       .catch(e => e.name !== 'AbortError' && setError(true))
     return () => controller.abort()
-  }, [when, types, selected, tick])
+  }, [when, types, selected, savedOnly, tick])
 
   const toggleType = t => setTypes(now => now.includes(t) ? now.filter(x => x !== t) : [...now, t])
   const closeSheet = useCallback(() => setSheet(false), [])
-  const events = types.length ? data?.events : []
-  const reset = () => { setWhen('all'); setTypes(['music', 'art']); setSelected([]) }
+  const genres = [...new Set((data?.events || []).map(e => e.genre).filter(Boolean))].sort()
+  if (genre && !genres.includes(genre)) genres.unshift(genre)
+  const loaded = types.length || savedOnly ? data?.events : []
+  const events = loaded?.filter(e => savedOnly ? saved.has(e.id) : !genre || e.genre === genre)
+  const reset = () => { setWhen('all'); setTypes(['music', 'art']); setSelected([]); setGenre(''); setSavedOnly(false) }
 
   return (
     <div className="mx-auto min-h-dvh max-w-xl pb-16">
@@ -79,6 +89,18 @@ export default function App() {
             Venues{selected.length ? ` · ${selected.length}` : ''} ▾
           </button>
         </div>
+
+        <div className="flex gap-2">
+          <select value={genre} onChange={e => setGenre(e.target.value)} disabled={savedOnly} aria-label="Genre"
+            className={`min-h-11 min-w-0 flex-1 rounded-full border bg-[#0c0b10] px-4 text-sm font-semibold disabled:opacity-40 ${genre ? 'border-amber-300 text-amber-300' : 'border-white/10'}`}>
+            <option value="">All genres</option>
+            {genres.map(g => <option key={g} value={g}>{g}</option>)}
+          </select>
+          <button onClick={() => setSavedOnly(v => !v)} aria-pressed={savedOnly}
+            className={`min-h-11 rounded-full border px-4 text-sm font-semibold ${savedOnly ? 'border-rose-400 bg-rose-400/15 text-rose-300' : 'border-white/10'}`}>
+            ♥ Saved{saved.size ? ` · ${saved.size}` : ''}
+          </button>
+        </div>
       </header>
 
       <main className="px-4">
@@ -92,7 +114,8 @@ export default function App() {
             Sample data: entries marked DEMO are made up.
           </p>
         )}
-        <EventList events={events} today={data?.today} onReset={reset} />
+        <EventList events={events} today={data?.today} onReset={reset} saved={saved} onSave={toggleSaved}
+          empty={savedOnly ? 'No saved shows yet. Tap ♡ on a show to keep it here.' : undefined} />
         {data?.updatedAt && (
           <p className="mt-8 text-center text-xs text-zinc-500">
             Updated {new Date(data.updatedAt).toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}. Check the venue before you go.

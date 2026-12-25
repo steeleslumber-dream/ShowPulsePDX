@@ -24,7 +24,7 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 75
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
@@ -61,7 +61,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/events.json
+          git add data
           git diff --cached --quiet || { git commit -m "Update shows" && git pull --rebase && git push; }
 
       - uses: actions/setup-node@v7
@@ -70,7 +70,7 @@ jobs:
         env:
           VITE_STATIC: "1"
         run: |
-          mkdir -p frontend/public/data && cp data/events.json frontend/public/data/
+          mkdir -p frontend/public/data && cp data/events.json frontend/public/data/ && { cp data/artists.json frontend/public/data/ 2>/dev/null || true; }
           cd frontend && npm ci && npm run build
 
       - uses: actions/upload-pages-artifact@v4
