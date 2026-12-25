@@ -18,3 +18,8 @@ def test_headliner_and_genre():
     assert enrich.keyword_genre("BURLY-Q REVUE") == "Burlesque & Drag"
     assert enrich.apple_genre("Alternative") == "Indie & Alternative"
     assert enrich.headliner("HOTWAX disco~glam~metal~punk~hiphop") is None
+
+
+def test_zero_placeholder_is_not_free():
+    ld = '<script type="application/ld+json">{"@type":"Event","offers":{"price":"0"}}</script>'
+    assert enrich.page_price("hawthorne-theatre", ld)["price"] is None

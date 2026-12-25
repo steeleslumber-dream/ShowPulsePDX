@@ -31,6 +31,8 @@ def page_price(venue_id: str, html: str) -> dict:
         except json.JSONDecodeError:
             continue
         price = price or _price([n["offers"] for n in nodes if "offers" in n])
+    if price == "Free":  # Hawthorne publishes a 0 placeholder, not a real price
+        price = None
     for tag in soup(["script", "style"]):
         tag.decompose()
     text = soup.get_text(" ", strip=True)
@@ -148,7 +150,8 @@ def enrich(data_dir: Path, max_pages: int = 500, max_artists: int = 600, pause: 
         for e in sorted(data["events"], key=lambda e: e["date"]):  # soonest shows first
             if e["event_type"] != "music":
                 continue
-            name = headliner(e["title"])
+            night = keyword_genre(e["title"]) in ("Dance / DJ", "Karaoke", "Open Mic", "Burlesque & Drag")
+            name = None if night else headliner(e["title"])
             key = _norm(name) if name else ""
             if key and key not in artists and not blocked and looked < max_artists:
                 looked += 1

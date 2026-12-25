@@ -330,8 +330,8 @@
   "genre": "Pop"
  },
  "blackwater-bar|2026-12-24|buriedalivepunk": {
-  "apple": "https://music.apple.com/us/artist/buried-alive/191587485",
-  "artist": "BURIED ALIVE",
+  "apple": null,
+  "artist": null,
   "genre": "Dance / DJ"
  },
  "blackwater-bar|2026-12-25|lastfridayhappyhourdjparty": {
@@ -350,13 +350,13 @@
   "genre": "Dance / DJ"
  },
  "blackwater-bar|2027-01-07|buriedalivepunk": {
-  "apple": "https://music.apple.com/us/artist/buried-alive/191587485",
-  "artist": "BURIED ALIVE",
+  "apple": null,
+  "artist": null,
   "genre": "Dance / DJ"
  },
  "blackwater-bar|2027-01-14|buriedalivepunk": {
-  "apple": "https://music.apple.com/us/artist/buried-alive/191587485",
-  "artist": "BURIED ALIVE",
+  "apple": null,
+  "artist": null,
   "genre": "Dance / DJ"
  },
  "crystal-ballroom|2026-12-31|2000snewyearsevey2kball": {
@@ -426,7 +426,7 @@
  },
  "crystal-ballroom|2027-02-13|2000scupidsball": {
   "apple": null,
-  "artist": "2000s Cupid’s Ball",
+  "artist": null,
   "genre": "Dance / DJ"
  },
  "crystal-ballroom|2027-02-16|laroux": {
@@ -466,7 +466,7 @@
  },
  "crystal-ballroom|2027-02-26|mcmenaminshistoryball": {
   "apple": null,
-  "artist": "McMenamins History Ball",
+  "artist": null,
   "genre": "Dance / DJ"
  },
  "crystal-ballroom|2027-02-27|lineemupqueerlinedancing": {
@@ -606,7 +606,7 @@
  },
  "crystal-ballroom|2027-10-30|27thannualportlanderoticball": {
   "apple": null,
-  "artist": "The 27th Annual Portland Erotic Ball",
+  "artist": null,
   "genre": "Dance / DJ"
  },
  "dantes|2026-12-25|hotwaxdiscoglammetalpunkhiphop": {
@@ -626,12 +626,12 @@
  },
  "dantes|2026-12-27|bazmotofollowedbysinferbnocabaret": {
   "apple": null,
-  "artist": "BAZ MOTO followed by Sinferbno Cabaret",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "dantes|2026-12-27|sinfernocabaret": {
   "apple": null,
-  "artist": "SINFERNO CABARET",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "dantes|2026-12-28|karaokefromhell": {
@@ -756,7 +756,7 @@
  },
  "dantes|2027-02-26|emovspoppunkmyspacemusicvideoparty": {
   "apple": null,
-  "artist": "EMO VS. POP-PUNK",
+  "artist": null,
   "genre": "Dance / DJ"
  },
  "dantes|2027-03-05|angelmaker": {
@@ -1011,7 +1011,7 @@
  },
  "high-water-mark|2026-12-29|kjjessiconkaraokenightfree": {
   "apple": null,
-  "artist": "KJ JESSICON",
+  "artist": null,
   "genre": "Karaoke"
  },
  "high-water-mark|2026-12-30|freeshownatesbirthdayparty": {
@@ -1041,7 +1041,7 @@
  },
  "high-water-mark|2027-01-05|kjjessiconkaraokenightfree": {
   "apple": null,
-  "artist": "KJ JESSICON",
+  "artist": null,
   "genre": "Karaoke"
  },
  "high-water-mark|2027-01-08|nationaldiet": {
@@ -1056,7 +1056,7 @@
  },
  "high-water-mark|2027-01-12|kjjessiconkaraokenightfree": {
   "apple": null,
-  "artist": "KJ JESSICON",
+  "artist": null,
   "genre": "Karaoke"
  },
  "high-water-mark|2027-01-14|hearyouloudandqueer": {
@@ -1076,7 +1076,7 @@
  },
  "high-water-mark|2027-01-19|kjjessiconkaraokenightfree": {
   "apple": null,
-  "artist": "KJ JESSICON",
+  "artist": null,
   "genre": "Karaoke"
  },
  "high-water-mark|2027-01-22|greatfalls": {
@@ -1131,12 +1131,12 @@
  },
  "holocene|2027-01-01|emoniteatholocenepresentedbyemonitela": {
   "apple": null,
-  "artist": "Emo Nite at Holocene presented by Emo Nite LA",
+  "artist": null,
   "genre": "Dance / DJ"
  },
  "holocene|2027-01-02|cumbiatronthecumbiarave": {
-  "apple": "https://music.apple.com/us/artist/cumbiatron/1660192140",
-  "artist": "CUMBIATRON",
+  "apple": null,
+  "artist": null,
   "genre": "Dance / DJ"
  },
  "holocene|2027-01-03|hugsbritestradie": {
@@ -1161,7 +1161,7 @@
  },
  "holocene|2027-01-09|rhythmisadanceranearlyevening90sdancepartyhostedbysnap": {
   "apple": null,
-  "artist": "RHYTHM IS A DANCER",
+  "artist": null,
   "genre": "Dance / DJ"
  },
  "holocene|2027-01-14|clubslayyyslayyyter": {
@@ -1180,13 +1180,13 @@
   "genre": "Hip-Hop & R&B"
  },
  "holocene|2027-01-21|winterformal": {
-  "apple": "https://music.apple.com/us/artist/winter-formal/1833307191",
-  "artist": "Winter Formal",
+  "apple": null,
+  "artist": null,
   "genre": "Dance / DJ"
  },
  "holocene|2027-01-22|boundadykedance": {
-  "apple": "https://music.apple.com/us/artist/bound/1353839378",
-  "artist": "BOUND",
+  "apple": null,
+  "artist": null,
   "genre": "Dance / DJ"
  },
  "holocene|2027-01-22|leabertuccimarcusfischer": {
@@ -1195,13 +1195,13 @@
   "genre": "Jazz & Blues"
  },
  "holocene|2027-01-23|dungeonsanddragqueens": {
-  "apple": "https://music.apple.com/us/artist/dungeons-drag-queens/260922829",
-  "artist": "Dungeons & Drag Queens",
+  "apple": null,
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "holocene|2027-01-23|klubnocturnohauspartyportland": {
   "apple": null,
-  "artist": "KLUB NOCTURNO",
+  "artist": null,
   "genre": "Dance / DJ"
  },
  "holocene|2027-01-27|renderfaire2027fulldungeonactivationafeastoffoolsandnpcs": {
@@ -1251,7 +1251,7 @@
  },
  "holocene|2027-02-06|clubcarterjayzandbeyonceclubnight": {
   "apple": null,
-  "artist": "CLUB CARTER",
+  "artist": null,
   "genre": "Dance / DJ"
  },
  "holocene|2027-02-11|parisjackson": {
@@ -1291,7 +1291,7 @@
  },
  "holocene|2027-02-24|hyperpridehyperpopdanceparty": {
   "apple": null,
-  "artist": "HyperPride",
+  "artist": null,
   "genre": "Dance / DJ"
  },
  "holocene|2027-02-25|amiraelfekyitwasonlyadreamtour": {
@@ -1326,7 +1326,7 @@
  },
  "holocene|2027-03-13|yoitokifuturefunkandvaporwavedanceparty": {
   "apple": null,
-  "artist": "YOI TOKI",
+  "artist": null,
   "genre": "Dance / DJ"
  },
  "holocene|2027-03-16|bostaloch": {
@@ -1406,7 +1406,7 @@
  },
  "jack-london-revue|2026-12-26|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2026-12-26|holidayhangover": {
@@ -1436,7 +1436,7 @@
  },
  "jack-london-revue|2027-01-02|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-01-02|kotadosa": {
@@ -1461,7 +1461,7 @@
  },
  "jack-london-revue|2027-01-09|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-01-09|grandifolia": {
@@ -1481,7 +1481,7 @@
  },
  "jack-london-revue|2027-01-16|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-01-17|lechatnouveau": {
@@ -1496,7 +1496,7 @@
  },
  "jack-london-revue|2027-01-23|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-01-23|luisjgomez": {
@@ -1521,7 +1521,7 @@
  },
  "jack-london-revue|2027-01-30|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-01-30|earlyshowblacktiewhitenoiselow": {
@@ -1546,7 +1546,7 @@
  },
  "jack-london-revue|2027-02-06|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-02-06|ironprophecybobmarleybdaybash": {
@@ -1576,7 +1576,7 @@
  },
  "jack-london-revue|2027-02-13|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-02-13|mousepowell": {
@@ -1596,7 +1596,7 @@
  },
  "jack-london-revue|2027-02-20|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-02-20|earlyshowdelfeayomarsalis": {
@@ -1631,7 +1631,7 @@
  },
  "jack-london-revue|2027-02-27|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-03-01|hot8brassband": {
@@ -1656,12 +1656,12 @@
  },
  "jack-london-revue|2027-03-06|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-03-06|gatagalactica": {
-  "apple": "https://music.apple.com/us/artist/gata-gal%C3%A1ctica/1678443030",
-  "artist": "GATA GALACTICA",
+  "apple": null,
+  "artist": null,
   "genre": "Dance / DJ"
  },
  "jack-london-revue|2027-03-11|melbrownb3organgroupjazztitanthursdays": {
@@ -1681,7 +1681,7 @@
  },
  "jack-london-revue|2027-03-13|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-03-17|charlieballantine": {
@@ -1696,7 +1696,7 @@
  },
  "jack-london-revue|2027-03-20|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-03-20|knats": {
@@ -1711,7 +1711,7 @@
  },
  "jack-london-revue|2027-03-27|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-03-27|mbrascatu": {
@@ -1726,12 +1726,12 @@
  },
  "jack-london-revue|2027-04-03|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-04-10|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-04-13|avishaicohenbigviciousearlyshow": {
@@ -1746,7 +1746,7 @@
  },
  "jack-london-revue|2027-04-17|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-04-17|gnoss": {
@@ -1756,7 +1756,7 @@
  },
  "jack-london-revue|2027-04-24|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-04-29|stuhammthetravellingcompanionsolotour": {
@@ -1771,12 +1771,12 @@
  },
  "jack-london-revue|2027-05-01|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-05-08|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-05-12|chrismccarthyquartet": {
@@ -1786,162 +1786,162 @@
  },
  "jack-london-revue|2027-05-15|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-05-22|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-05-29|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-06-05|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-06-12|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-06-19|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-06-26|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-07-03|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-07-10|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-07-17|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-07-24|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-07-31|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-08-07|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-08-14|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-08-21|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-08-28|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-09-04|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-09-11|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-09-18|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-09-25|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-10-02|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-10-09|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-10-16|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-10-23|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-10-30|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-11-06|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-11-13|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-11-20|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-11-27|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-12-04|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-12-11|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "jack-london-revue|2027-12-18|burlyqrevue": {
   "apple": null,
-  "artist": "BURLY-Q REVUE",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "mission-theater|2026-12-31|newyearseve": {
@@ -1986,7 +1986,7 @@
  },
  "mission-theater|2027-02-13|wholelottaloveburlesquetributetoledzeppelin": {
   "apple": null,
-  "artist": "Whole Lotta Love",
+  "artist": null,
   "genre": "Burlesque & Drag"
  },
  "mission-theater|2027-02-20|altbloom": {
@@ -2171,7 +2171,7 @@
  },
  "polaris-hall|2027-01-23|80snewwavevideodanceattackallrequests": {
   "apple": null,
-  "artist": "80s New Wave Video Dance Attack",
+  "artist": null,
   "genre": "Dance / DJ"
  },
  "polaris-hall|2027-01-29|natandalexwolffthesoontour": {
@@ -2411,7 +2411,7 @@
  },
  "revolution-hall|2027-01-09|80svideodanceattackvjkittyroxbirthdaybash": {
   "apple": null,
-  "artist": "80s Video Dance Attack",
+  "artist": null,
   "genre": "Dance / DJ"
  },
  "revolution-hall|2027-01-09|dogsinapile": {
@@ -2840,8 +2840,8 @@
   "genre": "Tribute & Covers"
  },
  "the-get-down|2027-02-27|onhell": {
-  "apple": "https://music.apple.com/us/artist/onhell/738629157",
-  "artist": "ONHELL",
+  "apple": null,
+  "artist": null,
   "genre": "Dance / DJ"
  },
  "the-get-down|2027-03-02|duskdept": {
@@ -2886,7 +2886,7 @@
  },
  "twilight-cafe|2027-01-06|wickedwednesday": {
   "apple": null,
-  "artist": "Wicked Wednesday",
+  "artist": null,
   "genre": "Dance / DJ"
  },
  "twilight-cafe|2027-01-09|cumbianight": {
@@ -2936,7 +2936,7 @@
  },
  "wonder-ballroom|2027-02-06|2027portlandmardigrasball": {
   "apple": null,
-  "artist": "The 2027 Portland Mardi Gras Ball",
+  "artist": null,
   "genre": "Dance / DJ"
  },
  "wonder-ballroom|2027-02-09|wolvesinthethroneroom": {
