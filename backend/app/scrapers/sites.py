@@ -10,7 +10,7 @@ from ..config import show_day
 MONTHS = {m: i for i, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split(), 1)}
 _MONTH_DAY = re.compile(r"\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s*(\d{1,2})(?:st|nd|rd|th)?(?:,?\s*(20\d\d))?", re.I)
 _TIME = re.compile(r"\b(\d{1,2})(?::(\d\d))?\s*([ap])\.?m\b", re.I)
-_SKIP = re.compile(r"\b(comedy|comedian|stand-?up|movie|film|screening|podcast|trivia|pinball|bingo|history art tour|"
+_SKIP = re.compile(r"\b(comedy|comedian|stand-?up|movie|film|screening|podcast|trivia|pinball|bingo|history (&|and )?\s*art tour|science pub|forest pub|karaoke competition|^updating$|"
                    r"viewing party|private event|cancell?ed|postponed)\b", re.I)
 _ART = re.compile(r"\b(art (show|market|fair|walk|opening)|exhibit(ion)?|gallery)\b", re.I)
 
@@ -64,6 +64,13 @@ def _href(node, selector):
     return hit.get("href") if hit else None
 
 
+def held_elsewhere(venue_id, url):
+    """Shared calendars list other rooms; etix links end in -portland-<venue>."""
+    if "etix.com" not in (url or "") or "-portland-" not in url:
+        return False
+    return venue_id not in url.rsplit("-portland-", 1)[1]
+
+
 def etix_cards(venue, soup):
     """Mississippi Studios, Revolution Hall, Aladdin Theater."""
     for n in soup.select(".event__item, .event-wrapper, .event.event--card-style, .event.event--list-style"):
@@ -73,10 +80,12 @@ def etix_cards(venue, soup):
             day, clock = meta["content"][:10], meta["content"][11:16]
         else:
             day = parse_date(text_of(n, ".event-date--full") or text_of(n, "h5"))
+        url = _href(n, "a.event-title-link, h2 a, h3 a, a.event-action")
+        if held_elsewhere(venue.id, url):
+            continue
         yield event(venue, text_of(n, ".event-title, h3[itemprop=name]"), day,
                     parse_time(text_of(n, ".event-doors-showtime")) or clock,
-                    None, text_of(n, ".event-age-restriction"),
-                    _href(n, "a.event-title-link, h2 a, h3 a, a.event-action"))
+                    None, text_of(n, ".event-age-restriction"), url)
 
 
 def polaris(venue, soup):
@@ -140,7 +149,7 @@ def crystal(venue, soup):
 def black_water(venue, soup):
     for title in soup.select(".eventtitle"):
         when = title.find_next(class_="eventdate")
-        yield event(venue, title.get_text(" ", strip=True), parse_date(when.get_text(" ", strip=True)) if when else None)
+        yield event(venue, title.get_text(" ", strip=True).replace("*earlier*", "").strip(), parse_date(when.get_text(" ", strip=True)) if when else None)
 
 
 READERS = {

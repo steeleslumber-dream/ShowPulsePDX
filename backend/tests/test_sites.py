@@ -41,3 +41,12 @@ def test_non_shows_are_skipped():
     assert sites.read(venue, html) == []
     assert sites.parse_time("Doors: 11:30 pm / Show: 11:55 pm") == "23:55"
     assert sites.parse_time("12AM") == "00:00"
+    for title in ("Mission Theater History & Art Tour", "OMSI Science Pub", "Borneo's Forest Pub", "UPDATING"):
+        assert sites.event(venue, title, "2027-01-01") is None
+
+
+def test_shows_at_other_rooms_are_dropped():
+    url = "https://www.etix.com/ticket/p/1/band-portland-"
+    assert sites.held_elsewhere("mississippi-studios", url + "polaris-hall")
+    assert not sites.held_elsewhere("revolution-hall", url + "show-bar-at-revolution-hall")
+    assert not sites.held_elsewhere("aladdin-theater", url + "aladdin-theater")
