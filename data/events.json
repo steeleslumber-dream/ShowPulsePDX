@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T18:33:19+00:00",
+ "updated_at": "2026-12-25T19:13:16+00:00",
  "events": [
   {
    "dedup_key": "blackwater-bar|2026-12-24|buriedalivepunk",
@@ -1374,6 +1374,22 @@
    "source_url": "https://www.startheaterportland.com/tm-event/church-of-hive-3/",
    "source_urls": [
     "https://www.startheaterportland.com/tm-event/church-of-hive-3/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "jack-london-revue|2027-01-10|burlyqrevue",
+   "venue_id": "jack-london-revue",
+   "title": "BURLY-Q REVUE",
+   "date": "2027-01-10",
+   "time": "22:30",
+   "price": "$26.24",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-11/",
+   "source_urls": [
+    "https://www.jacklondonrevue.com/tm-event/burly-q-revue-11/"
    ],
    "is_demo": false
   },
@@ -5696,22 +5712,6 @@
    "source_url": "https://www.danteslive.com/tm-event/angelmaker-with-mental-cruelty-netherwalker-thus-spoke-zarathustra/",
    "source_urls": [
     "https://www.danteslive.com/tm-event/angelmaker-with-mental-cruelty-netherwalker-thus-spoke-zarathustra/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "jack-london-revue|2027-03-05|kneebodyearlyshow",
-   "venue_id": "jack-london-revue",
-   "title": "Kneebody – Early Show",
-   "date": "2027-03-05",
-   "time": "19:30",
-   "price": "$40.40–$291.47",
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.jacklondonrevue.com/tm-event/kneebody-early-show/",
-   "source_urls": [
-    "https://www.jacklondonrevue.com/tm-event/kneebody-early-show/"
    ],
    "is_demo": false
   },

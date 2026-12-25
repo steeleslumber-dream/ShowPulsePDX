@@ -1469,6 +1469,11 @@
   "artist": "GRANDIFOLIA",
   "genre": "Indie & Alternative"
  },
+ "jack-london-revue|2027-01-10|burlyqrevue": {
+  "apple": null,
+  "artist": null,
+  "genre": "Burlesque & Drag"
+ },
  "jack-london-revue|2027-01-14|melbrownb3organgroupjazztitanthursdays": {
   "apple": "https://music.apple.com/us/artist/mel-brown-b-3-organ-group/1067471254",
   "artist": "MEL BROWN B-3 ORGAN GROUP",
@@ -1642,11 +1647,6 @@
  "jack-london-revue|2027-03-04|chuckisraelsjazzorchjazztitanthursdays": {
   "apple": null,
   "artist": "CHUCK ISRAELS JAZZ ORCH",
-  "genre": "Jazz & Blues"
- },
- "jack-london-revue|2027-03-05|kneebodyearlyshow": {
-  "apple": "https://music.apple.com/us/artist/kneebody/54832380",
-  "artist": "Kneebody",
   "genre": "Jazz & Blues"
  },
  "jack-london-revue|2027-03-05|kneebodylateshow": {
