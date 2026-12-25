@@ -1,41 +1,48 @@
-"""Diagnostic: how is each venue calendar built? Uses the scraper's own fetch (robots.txt respected)."""
-import collections, json, re, sys
-from urllib.parse import urljoin, urlsplit
+"""Diagnostic: print sample listings per venue (robots.txt respected)."""
+import re, sys
 sys.path.insert(0, "backend")
 from bs4 import BeautifulSoup
-from app.scrapers.base import fetch, _walk
-from app.venues import VENUES
+from app.scrapers.base import fetch
+from app.venues import VENUES_BY_ID
 
-DATE = re.compile(r"\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.? \d{1,2}\b")
-for v in VENUES:
-    if v.id in ("the-get-down", "twilight-cafe"):
-        continue
-    for render in (False, True):
-        print(f"\n===== {v.id} render={render} {v.calendar_url}")
-        try:
-            html = fetch(v.calendar_url, render)
-            s = BeautifulSoup(html, "html.parser")
-            types = collections.Counter()
-            for t in s.find_all("script", type="application/ld+json"):
-                try:
-                    types.update(str(n.get("@type")) for n in _walk(json.loads(t.string or "null")) if n.get("@type"))
-                except json.JSONDecodeError:
-                    types["BAD_JSON"] += 1
-            print("len", len(html), "title", s.title.get_text().strip()[:80] if s.title else None, "ld", dict(types))
-            links = [urljoin(v.calendar_url, a["href"]) for a in s.find_all("a", href=True)]
-            print("hosts", collections.Counter(urlsplit(l).netloc for l in links).most_common(8))
-            print("pages", sorted({l for l in links if re.search(r"event|calendar|show", l, re.I)})[:12])
+SEL = {"mississippi-studios": ".event__item", "polaris-hall": ".events__grid-event, .event",
+       "revolution-hall": ".event-wrapper", "aladdin-theater": ".event",
+       "hawthorne-theatre": ".eventWrapper", "wonder-ballroom": ".eventWrapper, .rhpSingleEvent",
+       "dantes": ".tw-section, .tw-plugin-upcoming-event-list > *", "star-theater": ".tw-section",
+       "jack-london-revue": ".tw-section", "holocene": "[class*=crow]", "high-water-mark": "[class*=event-header]",
+       "mission-theater": ".event, .tm-card-title", "crystal-ballroom": ".type-tribe_events", "blackwater-bar": "iframe, script[src], main"}
+
+for vid, sel in SEL.items():
+    v = VENUES_BY_ID[vid]
+    print(f"\n===== {vid}")
+    try:
+        s = BeautifulSoup(fetch(v.calendar_url), "html.parser")
+        if vid == "blackwater-bar":
+            print("links", sorted({a["href"] for a in s.find_all("a", href=True)})[:40])
+            print("embeds", [t.get("src") for t in s.select("iframe, script[src]")])
             for t in s(["script", "style", "svg"]):
                 t.decompose()
-            classes = collections.Counter(c for el in s.find_all(class_=True) for c in el["class"]
-                                          if re.search(r"event|show|date|title|listing", c, re.I))
-            print("classes", classes.most_common(20))
-            hit = s.find(string=DATE)
-            if hit:
-                node = hit.parent
-                while node.parent and len(str(node.parent)) < 2500:
-                    node = node.parent
-                print("sample", re.sub(r"\s+", " ", str(node))[:2500])
+            print("text", s.get_text(" ", strip=True)[:1500])
+            continue
+        nodes = s.select(sel)
+        if not nodes:  # walk up from a known title/date class
+            hit = s.select_one(".tw-event-time, .crow-date, .event-date, .eventWrapper, .tm-card-title")
+            for _ in range(4):
+                hit = hit.parent if hit and hit.parent else hit
+            nodes = [hit] if hit else []
+        print("count", len(nodes))
+        for n in nodes[:2]:
+            for t in n(["svg", "script", "style", "img", "picture"]):
+                t.decompose()
+            html = re.sub(r"\s+", " ", str(n))
+            html = re.sub(r' (style|srcset|data-[\w-]+|aria-[\w-]+|sizes)="[^"]*"', "", html)
+            print("NODE", html[:2600])
+        for sel2 in (".tw-event-date", ".crow-date", ".event-date"):
+            hit = s.select_one(sel2)
+            if hit and vid in ("dantes", "star-theater", "jack-london-revue", "holocene", "high-water-mark"):
+                for _ in range(3):
+                    hit = hit.parent
+                print("BLOCK", re.sub(r"\s+", " ", str(hit))[:2600])
                 break
-        except Exception as e:
-            print("ERR", type(e).__name__, str(e)[:200])
+    except Exception as e:
+        print("ERR", type(e).__name__, str(e)[:200])
