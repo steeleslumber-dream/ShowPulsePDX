@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T05:35:15+00:00",
+ "updated_at": "2026-12-25T14:00:18+00:00",
  "events": [
   {
    "dedup_key": "blackwater-bar|2026-12-24|buriedalivepunk",
@@ -1582,6 +1582,22 @@
    "source_url": "https://www.holocene.org/events/2027-01-14-club-slayyy-slayyyter-hyperpop-night",
    "source_urls": [
     "https://www.holocene.org/events/2027-01-14-club-slayyy-slayyyter-hyperpop-night"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "blackwater-bar|2027-01-14|buriedalivepunk",
+   "venue_id": "blackwater-bar",
+   "title": "BURIED ALIVE : PUNK + METAL THURSDAYS W/ DJ KEET BEAT & DJ SHANE DAMAGE",
+   "date": "2027-01-14",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://bar.blackwaterpdx.com/",
+   "source_urls": [
+    "https://bar.blackwaterpdx.com/"
    ],
    "is_demo": false
   },
