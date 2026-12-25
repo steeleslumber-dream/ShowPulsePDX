@@ -12,6 +12,7 @@ from pathlib import Path
 
 from app.config import show_day
 from app.db import FIELDS, SQLiteRepo
+from app.enrich import enrich
 from app.llm import parse_social_post
 from app.models import SocialPost
 from app.pipeline import ingest
@@ -87,6 +88,7 @@ def main():
         load(repo, DATA)
         report = add_post(repo) if "--post" in sys.argv else scrape_all(repo)
         save(repo, DATA)
+    report += enrich(DATA.parent)
     print("\n".join(report))
     if summary := os.getenv("GITHUB_STEP_SUMMARY"):
         with open(summary, "a") as f:

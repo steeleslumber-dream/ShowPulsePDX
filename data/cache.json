@@ -1,0 +1,3407 @@
+{
+ "artists": {
+  "2000scupidsball": {
+   "apple": null,
+   "genre": null
+  },
+  "2027portlandmardigrasball": {
+   "apple": null,
+   "genre": null
+  },
+  "27thannualportlanderoticball": {
+   "apple": null,
+   "genre": null
+  },
+  "40fingers": {
+   "apple": "https://music.apple.com/us/artist/40-fingers/275042320",
+   "genre": null
+  },
+  "44phantom": {
+   "apple": "https://music.apple.com/us/artist/44phantom/1472282683",
+   "genre": "Pop"
+  },
+  "4x20scomedyshow": {
+   "apple": null,
+   "genre": null
+  },
+  "50firstjokes": {
+   "apple": null,
+   "genre": null
+  },
+  "80snewwavevideodanceattack": {
+   "apple": null,
+   "genre": null
+  },
+  "80svideodanceattack": {
+   "apple": null,
+   "genre": null
+  },
+  "aaronchen": {
+   "apple": "https://music.apple.com/us/artist/aaron-chen/1505352688",
+   "genre": null
+  },
+  "abbiegamboa": {
+   "apple": "https://music.apple.com/us/artist/abbie-gamboa/1479895581",
+   "genre": null
+  },
+  "acephalix": {
+   "apple": "https://music.apple.com/us/artist/acephalix/378592880",
+   "genre": "Metal"
+  },
+  "aces": {
+   "apple": "https://music.apple.com/us/artist/the-aces/1238525085",
+   "genre": "Indie & Alternative"
+  },
+  "actors": {
+   "apple": "https://music.apple.com/us/artist/actors/514998571",
+   "genre": "Punk"
+  },
+  "adammoezinia": {
+   "apple": "https://music.apple.com/us/artist/adam-moezinia/1476680144",
+   "genre": "Jazz & Blues"
+  },
+  "agesandages": {
+   "apple": "https://music.apple.com/us/artist/ages-and-ages/738114080",
+   "genre": "Indie & Alternative"
+  },
+  "alanwalker": {
+   "apple": "https://music.apple.com/us/artist/alan-walker/1062085272",
+   "genre": "Electronic"
+  },
+  "alaskathunderfck": {
+   "apple": null,
+   "genre": null
+  },
+  "alexsampson": {
+   "apple": "https://music.apple.com/us/artist/alex-sampson/1486112083",
+   "genre": "Pop"
+  },
+  "alienantfarm": {
+   "apple": "https://music.apple.com/us/artist/alien-ant-farm/3446405",
+   "genre": "Rock"
+  },
+  "allout": {
+   "apple": "https://music.apple.com/us/artist/all-out/196730165",
+   "genre": null
+  },
+  "alstewart": {
+   "apple": "https://music.apple.com/us/artist/al-stewart/4211328",
+   "genre": "Rock"
+  },
+  "altbloom": {
+   "apple": "https://music.apple.com/us/artist/alt-bloom/1465970266",
+   "genre": "Pop"
+  },
+  "amanati": {
+   "apple": "https://music.apple.com/us/artist/amanati/1501951022",
+   "genre": "Electronic"
+  },
+  "amiraelfeky": {
+   "apple": "https://music.apple.com/us/artist/amira-elfeky/1534139424",
+   "genre": "Rock"
+  },
+  "anevening": {
+   "apple": null,
+   "genre": null
+  },
+  "angelaautumn": {
+   "apple": "https://music.apple.com/us/artist/angela-autumn/1448004359",
+   "genre": "Folk & Country"
+  },
+  "angelmaker": {
+   "apple": "https://music.apple.com/us/artist/angelmaker/987766441",
+   "genre": "Metal"
+  },
+  "annavonhausswolff": {
+   "apple": "https://music.apple.com/us/artist/anna-von-hausswolff/351852229",
+   "genre": "Indie & Alternative"
+  },
+  "arcadianwild": {
+   "apple": "https://music.apple.com/us/artist/the-arcadian-wild/887211512",
+   "genre": "Folk & Country"
+  },
+  "auborybugg": {
+   "apple": "https://music.apple.com/us/artist/aubory-bugg/1679692459",
+   "genre": "Folk & Country"
+  },
+  "avishaicohenbigvicious": {
+   "apple": null,
+   "genre": null
+  },
+  "azzecca": {
+   "apple": "https://music.apple.com/us/artist/azzecca/1627777746",
+   "genre": "Electronic"
+  },
+  "babesincanyon": {
+   "apple": "https://music.apple.com/us/artist/babes-in-canyon/1606849819",
+   "genre": "Folk & Country"
+  },
+  "babytron": {
+   "apple": "https://music.apple.com/us/artist/babytron/1473692829",
+   "genre": "Hip-Hop & R&B"
+  },
+  "bachapalooza2027": {
+   "apple": null,
+   "genre": null
+  },
+  "backfires": {
+   "apple": "https://music.apple.com/us/artist/the-backfires/1532651819",
+   "genre": "Rock"
+  },
+  "badsuns": {
+   "apple": "https://music.apple.com/us/artist/bad-suns/623897863",
+   "genre": "Indie & Alternative"
+  },
+  "bangbangexperience": {
+   "apple": null,
+   "genre": null
+  },
+  "barbariansofcalifornia": {
+   "apple": "https://music.apple.com/us/artist/the-barbarians-of-california/1724096474",
+   "genre": "Metal"
+  },
+  "battleofthemcmenaminsbands": {
+   "apple": null,
+   "genre": null
+  },
+  "bazmotofollowedbysinferbnocabaret": {
+   "apple": null,
+   "genre": null
+  },
+  "beachweather": {
+   "apple": "https://music.apple.com/us/artist/beach-weather/585770082",
+   "genre": "Indie & Alternative"
+  },
+  "biggandthefunkyfellas": {
+   "apple": null,
+   "genre": null
+  },
+  "blackbelteaglescout": {
+   "apple": "https://music.apple.com/us/artist/black-belt-eagle-scout/1252055466",
+   "genre": "Indie & Alternative"
+  },
+  "blackflag": {
+   "apple": "https://music.apple.com/us/artist/black-flag/6451942",
+   "genre": "Rock"
+  },
+  "blackhearts": {
+   "apple": "https://music.apple.com/us/artist/black-hearts/1758556551",
+   "genre": "Hip-Hop & R&B"
+  },
+  "blondshell": {
+   "apple": "https://music.apple.com/us/artist/blondshell/1624592688",
+   "genre": "Indie & Alternative"
+  },
+  "boldvoices": {
+   "apple": "https://music.apple.com/us/artist/bold-voices/6774794688",
+   "genre": null
+  },
+  "bonnieprincebilly": {
+   "apple": "https://music.apple.com/us/artist/bonnie-prince-billy/67291928",
+   "genre": "Indie & Alternative"
+  },
+  "boogiebelgique": {
+   "apple": "https://music.apple.com/us/artist/boogie-belgique/559809769",
+   "genre": "Electronic"
+  },
+  "bostaloch": {
+   "apple": "https://music.apple.com/us/artist/bo-staloch/1698048247",
+   "genre": "Folk & Country"
+  },
+  "bouncingsoulsborntobetour": {
+   "apple": null,
+   "genre": null
+  },
+  "bound": {
+   "apple": "https://music.apple.com/us/artist/bound/1353839378",
+   "genre": "Indie & Alternative"
+  },
+  "boundaries": {
+   "apple": "https://music.apple.com/us/artist/boundaries/594698258",
+   "genre": "Metal"
+  },
+  "boythrobsrealtour": {
+   "apple": null,
+   "genre": null
+  },
+  "brakence": {
+   "apple": "https://music.apple.com/us/artist/brakence/1345560251",
+   "genre": "Pop"
+  },
+  "brandyclark": {
+   "apple": "https://music.apple.com/us/artist/brandy-clark/128654750",
+   "genre": "Folk & Country"
+  },
+  "braxtonkeith": {
+   "apple": "https://music.apple.com/us/artist/braxton-keith/1461689256",
+   "genre": "Folk & Country"
+  },
+  "brennanwedl": {
+   "apple": "https://music.apple.com/us/artist/brennan-wedl/1474530303",
+   "genre": "Indie & Alternative"
+  },
+  "brianposehn": {
+   "apple": "https://music.apple.com/us/artist/brian-posehn/158360461",
+   "genre": null
+  },
+  "briefsandthedarts": {
+   "apple": null,
+   "genre": null
+  },
+  "brookealexx": {
+   "apple": "https://music.apple.com/us/artist/brooke-alexx/870557676",
+   "genre": "Pop"
+  },
+  "brothelinbelize": {
+   "apple": "https://music.apple.com/us/artist/brothel-in-belize/1706705120",
+   "genre": "Electronic"
+  },
+  "brucecockburn": {
+   "apple": "https://music.apple.com/us/artist/bruce-cockburn/497130",
+   "genre": "Folk & Country"
+  },
+  "buildersandthebutchers": {
+   "apple": "https://music.apple.com/us/artist/the-builders-and-the-butchers/260116545",
+   "genre": "Indie & Alternative"
+  },
+  "buriedalive": {
+   "apple": "https://music.apple.com/us/artist/buried-alive/191587485",
+   "genre": "Indie & Alternative"
+  },
+  "burlyqrevue": {
+   "apple": null,
+   "genre": null
+  },
+  "butcherbrown": {
+   "apple": "https://music.apple.com/us/artist/butcher-brown/570681436",
+   "genre": "Jazz & Blues"
+  },
+  "caiola": {
+   "apple": "https://music.apple.com/us/artist/caiola/387108471",
+   "genre": "Indie & Alternative"
+  },
+  "carmenchristopher": {
+   "apple": "https://itunes.apple.com/us/artist/carmen-christopher/1565636916",
+   "genre": null
+  },
+  "carolinerose": {
+   "apple": "https://music.apple.com/us/artist/caroline-rose/436333749",
+   "genre": "Indie & Alternative"
+  },
+  "chaiandroses": {
+   "apple": null,
+   "genre": null
+  },
+  "champagnebubblebath": {
+   "apple": "https://music.apple.com/us/artist/champagne-bubblebath/1860067128",
+   "genre": "Hip-Hop & R&B"
+  },
+  "charlieballantine": {
+   "apple": "https://music.apple.com/us/artist/charlie-ballantine/991122698",
+   "genre": "Jazz & Blues"
+  },
+  "charlieberens": {
+   "apple": "https://music.apple.com/us/artist/charlie-berens/1495576591",
+   "genre": "Hip-Hop & R&B"
+  },
+  "charliehunterandellafeingold": {
+   "apple": null,
+   "genre": null
+  },
+  "charlotteadigeryandbolispupul": {
+   "apple": null,
+   "genre": null
+  },
+  "chiodos": {
+   "apple": "https://music.apple.com/us/artist/chiodos/74900736",
+   "genre": "Indie & Alternative"
+  },
+  "chrismccarthyquartet": {
+   "apple": null,
+   "genre": null
+  },
+  "christiankuria": {
+   "apple": "https://music.apple.com/us/artist/christian-kuria/1153133878",
+   "genre": "Hip-Hop & R&B"
+  },
+  "christinap": {
+   "apple": "https://music.apple.com/us/artist/christina-p/1559567066",
+   "genre": "Hip-Hop & R&B"
+  },
+  "chronicillness": {
+   "apple": "https://music.apple.com/us/artist/chronic-illness/1606481739",
+   "genre": "Metal"
+  },
+  "chuckisraelsjazzorch": {
+   "apple": null,
+   "genre": null
+  },
+  "churchofhive": {
+   "apple": null,
+   "genre": null
+  },
+  "citypopvalentinesjapaneseboogie": {
+   "apple": null,
+   "genre": null
+  },
+  "claudandthelivemusic": {
+   "apple": null,
+   "genre": null
+  },
+  "cleopatrick": {
+   "apple": "https://music.apple.com/us/artist/cleopatrick/1079055121",
+   "genre": "Indie & Alternative"
+  },
+  "clubcarter": {
+   "apple": null,
+   "genre": null
+  },
+  "clubslayyy": {
+   "apple": null,
+   "genre": null
+  },
+  "codefendants": {
+   "apple": "https://music.apple.com/us/artist/codefendants/1656143063",
+   "genre": "Punk"
+  },
+  "colinmochrieandfriendsvalentinesdayshow": {
+   "apple": null,
+   "genre": null
+  },
+  "combat": {
+   "apple": "https://music.apple.com/us/artist/combat/1514727468",
+   "genre": "Indie & Alternative"
+  },
+  "comebacktoearth": {
+   "apple": null,
+   "genre": null
+  },
+  "comingtogether": {
+   "apple": "https://music.apple.com/us/artist/coming-together/387464386",
+   "genre": "Jazz & Blues"
+  },
+  "conjurer": {
+   "apple": "https://music.apple.com/us/artist/conjurer/1313801006",
+   "genre": "Metal"
+  },
+  "coven6669": {
+   "apple": "https://music.apple.com/us/artist/coven-6669/1888956761",
+   "genre": null
+  },
+  "criticals": {
+   "apple": "https://music.apple.com/us/artist/the-criticals/1277443175",
+   "genre": "Indie & Alternative"
+  },
+  "crystalblocks113thbirthdaybash": {
+   "apple": null,
+   "genre": null
+  },
+  "cumbiatron": {
+   "apple": "https://music.apple.com/us/artist/cumbiatron/1660192140",
+   "genre": null
+  },
+  "cursive": {
+   "apple": "https://music.apple.com/us/artist/cursive/150633966",
+   "genre": "Indie & Alternative"
+  },
+  "cutworms": {
+   "apple": "https://music.apple.com/us/artist/cut-worms/1108168205",
+   "genre": "Indie & Alternative"
+  },
+  "cypressjones": {
+   "apple": "https://music.apple.com/us/artist/cypress-jones/1343451647",
+   "genre": "Hip-Hop & R&B"
+  },
+  "cytrus": {
+   "apple": "https://music.apple.com/us/artist/cytrus/1462321449",
+   "genre": "Electronic"
+  },
+  "dalaran": {
+   "apple": "https://music.apple.com/us/artist/dalaran/1878854941",
+   "genre": null
+  },
+  "danny": {
+   "apple": "https://music.apple.com/us/artist/d-a-n-n-y/1458768494",
+   "genre": "Electronic"
+  },
+  "daraobriain": {
+   "apple": "https://books.apple.com/us/author/dara-o-briain/id269058438",
+   "genre": null
+  },
+  "darlingside": {
+   "apple": "https://music.apple.com/us/artist/darlingside/254259212",
+   "genre": "Indie & Alternative"
+  },
+  "davidj": {
+   "apple": "https://music.apple.com/us/artist/david-j/1470678713",
+   "genre": "Folk & Country"
+  },
+  "davidnihill": {
+   "apple": null,
+   "genre": null
+  },
+  "deathbyromyfevertour": {
+   "apple": null,
+   "genre": null
+  },
+  "deathvalleygirls": {
+   "apple": "https://music.apple.com/us/artist/death-valley-girls/911576522",
+   "genre": "Indie & Alternative"
+  },
+  "deltasleep": {
+   "apple": "https://music.apple.com/us/artist/delta-sleep/643617115",
+   "genre": "Rock"
+  },
+  "destroyboys": {
+   "apple": "https://music.apple.com/us/artist/destroy-boys/1202438410",
+   "genre": "Rock"
+  },
+  "dinamartina": {
+   "apple": "https://music.apple.com/us/artist/dina-martina/73385844",
+   "genre": null
+  },
+  "dirtwire": {
+   "apple": "https://music.apple.com/us/artist/dirtwire/705410968",
+   "genre": "World & Latin"
+  },
+  "dirtyprojectors": {
+   "apple": "https://music.apple.com/us/artist/dirty-projectors/42056970",
+   "genre": "Indie & Alternative"
+  },
+  "discobiscuits": {
+   "apple": "https://music.apple.com/us/artist/the-disco-biscuits/3544431",
+   "genre": "Rock"
+  },
+  "djdave": {
+   "apple": "https://music.apple.com/us/artist/dj-dave/328525915",
+   "genre": "Electronic"
+  },
+  "docmeetsworld": {
+   "apple": null,
+   "genre": null
+  },
+  "dogpark": {
+   "apple": "https://music.apple.com/us/artist/dogpark/1710263796",
+   "genre": "Indie & Alternative"
+  },
+  "dogsinapile": {
+   "apple": "https://music.apple.com/us/artist/dogs-in-a-pile/1564339412",
+   "genre": "Rock"
+  },
+  "dominiqueandthediamonds": {
+   "apple": "https://music.apple.com/us/artist/dominique-and-the-diamonds/1793080086",
+   "genre": "Folk & Country"
+  },
+  "drakulas": {
+   "apple": "https://music.apple.com/us/artist/drakulas/987304347",
+   "genre": "Punk"
+  },
+  "drowns": {
+   "apple": "https://music.apple.com/us/artist/the-drowns/1415564053",
+   "genre": "Rock"
+  },
+  "dungeonsanddragqueens": {
+   "apple": "https://music.apple.com/us/artist/dungeons-drag-queens/260922829",
+   "genre": "Pop"
+  },
+  "duskdept": {
+   "apple": "https://music.apple.com/us/artist/dusk-dept/1887269765",
+   "genre": null
+  },
+  "dylanchambers": {
+   "apple": "https://music.apple.com/us/artist/dylan-chambers/399709150",
+   "genre": "Hip-Hop & R&B"
+  },
+  "earlybirdsclub": {
+   "apple": null,
+   "genre": null
+  },
+  "earlyshow": {
+   "apple": null,
+   "genre": null
+  },
+  "earlyshowblacktiewhitenoise": {
+   "apple": null,
+   "genre": null
+  },
+  "ebenezerandthescrooges": {
+   "apple": "https://music.apple.com/us/artist/ebenezer-and-the-scrooges/1502853311",
+   "genre": "Rock"
+  },
+  "ebkyoungjoc": {
+   "apple": "https://music.apple.com/us/artist/ebk-young-joc/1473852857",
+   "genre": "Hip-Hop & R&B"
+  },
+  "eightbells": {
+   "apple": "https://music.apple.com/us/artist/eight-bells/591979657",
+   "genre": "Metal"
+  },
+  "elbow": {
+   "apple": "https://music.apple.com/us/artist/elbow/3240611",
+   "genre": "Indie & Alternative"
+  },
+  "eldridgegravyandthecourtsupreme": {
+   "apple": "https://music.apple.com/us/artist/eldridge-gravy-the-court-supreme/318342441",
+   "genre": "Hip-Hop & R&B"
+  },
+  "elovaters": {
+   "apple": "https://music.apple.com/us/artist/the-elovaters/1196949898",
+   "genre": "World & Latin"
+  },
+  "eluveitie": {
+   "apple": "https://music.apple.com/us/artist/eluveitie/269358403",
+   "genre": "Metal"
+  },
+  "emoniteatholocenepresentedbyemonitela": {
+   "apple": null,
+   "genre": null
+  },
+  "emovspoppunk": {
+   "apple": null,
+   "genre": null
+  },
+  "enjambre": {
+   "apple": "https://music.apple.com/us/artist/enjambre/55061637",
+   "genre": "Rock"
+  },
+  "entershikari": {
+   "apple": "https://music.apple.com/us/artist/enter-shikari/179865613",
+   "genre": "Rock"
+  },
+  "escapefromthezoo": {
+   "apple": "https://music.apple.com/us/artist/escape-from-the-zoo/979284053",
+   "genre": "Punk"
+  },
+  "exterminationdismemberment": {
+   "apple": "https://music.apple.com/us/artist/extermination-dismemberment/702881302",
+   "genre": "Metal"
+  },
+  "falcoandbookplayjerrygarcia": {
+   "apple": null,
+   "genre": null
+  },
+  "familyworshipcenterandwhitelightningco": {
+   "apple": null,
+   "genre": null
+  },
+  "fatalstate": {
+   "apple": "https://music.apple.com/us/artist/fatal-state/1478369307",
+   "genre": "Metal"
+  },
+  "felicebrothers": {
+   "apple": "https://music.apple.com/us/artist/the-felice-brothers/208118879",
+   "genre": "Rock"
+  },
+  "fiveforfighting": {
+   "apple": "https://music.apple.com/us/artist/five-for-fighting/468280",
+   "genre": "Pop"
+  },
+  "fixintodie": {
+   "apple": null,
+   "genre": null
+  },
+  "fkj": {
+   "apple": "https://music.apple.com/us/artist/fkj/644688726",
+   "genre": "Electronic"
+  },
+  "flirtseasonstarringcuuhraig": {
+   "apple": null,
+   "genre": null
+  },
+  "floozies": {
+   "apple": "https://music.apple.com/us/artist/the-floozies/287904525",
+   "genre": "Electronic"
+  },
+  "forager": {
+   "apple": "https://music.apple.com/us/artist/forager/1586687484",
+   "genre": "Hip-Hop & R&B"
+  },
+  "forevergrey": {
+   "apple": "https://music.apple.com/us/artist/forever-grey/1161830153",
+   "genre": "Pop"
+  },
+  "fourthwall": {
+   "apple": "https://music.apple.com/us/artist/the-fourth-wall/896842569",
+   "genre": "Rock"
+  },
+  "frankiequinones": {
+   "apple": "https://music.apple.com/us/artist/frankie-qui%C3%B1ones/1732705193",
+   "genre": null
+  },
+  "freelabel": {
+   "apple": "https://music.apple.com/us/artist/the-free-label/1406225618",
+   "genre": "Pop"
+  },
+  "freewheneverandmidpak": {
+   "apple": null,
+   "genre": null
+  },
+  "fruition": {
+   "apple": "https://music.apple.com/us/artist/fruition/189732852",
+   "genre": "Folk & Country"
+  },
+  "furcoats": {
+   "apple": "https://music.apple.com/us/artist/the-fur-coats/873544451",
+   "genre": "Punk"
+  },
+  "gabrieljacoby": {
+   "apple": "https://music.apple.com/us/artist/gabriel-jacoby/1610957262",
+   "genre": "Hip-Hop & R&B"
+  },
+  "galdiveandrumgold": {
+   "apple": null,
+   "genre": null
+  },
+  "gamertour": {
+   "apple": null,
+   "genre": null
+  },
+  "gamesweplay": {
+   "apple": "https://music.apple.com/us/artist/games-we-play/924630114",
+   "genre": "Rock"
+  },
+  "gangofyouths": {
+   "apple": "https://music.apple.com/us/artist/gang-of-youths/687934696",
+   "genre": "Indie & Alternative"
+  },
+  "garciabirthdayband": {
+   "apple": null,
+   "genre": null
+  },
+  "garciaproject": {
+   "apple": "https://music.apple.com/us/artist/the-garcia-project/1490889521",
+   "genre": "Folk & Country"
+  },
+  "gatagalactica": {
+   "apple": "https://music.apple.com/us/artist/gata-gal%C3%A1ctica/1678443030",
+   "genre": "World & Latin"
+  },
+  "generacionsuicida": {
+   "apple": "https://music.apple.com/us/artist/generacion-suicida/1435450803",
+   "genre": "Rock"
+  },
+  "georgesaunders": {
+   "apple": "https://books.apple.com/us/author/george-saunders/id361824489",
+   "genre": null
+  },
+  "getdownservices": {
+   "apple": "https://music.apple.com/us/artist/getdown-services/1547195934",
+   "genre": "Indie & Alternative"
+  },
+  "gimmegimmedisco": {
+   "apple": null,
+   "genre": null
+  },
+  "girlultra": {
+   "apple": "https://music.apple.com/us/artist/girl-ultra/1207957662",
+   "genre": "Indie & Alternative"
+  },
+  "gloveandspecialsauce": {
+   "apple": "https://music.apple.com/us/artist/g-love-special-sauce/1891784",
+   "genre": "Rock"
+  },
+  "glowjob2027": {
+   "apple": null,
+   "genre": null
+  },
+  "gnoss": {
+   "apple": "https://music.apple.com/us/artist/gnoss/792916306",
+   "genre": "Folk & Country"
+  },
+  "gracepotterandthetrespassers": {
+   "apple": null,
+   "genre": null
+  },
+  "grandifolia": {
+   "apple": "https://music.apple.com/us/artist/grandifolia/1711494683",
+   "genre": "Indie & Alternative"
+  },
+  "greatfalls": {
+   "apple": "https://music.apple.com/us/artist/great-falls/557704659",
+   "genre": "Rock"
+  },
+  "grieves": {
+   "apple": "https://music.apple.com/us/artist/grieves/266009726",
+   "genre": "Hip-Hop & R&B"
+  },
+  "gurriers": {
+   "apple": "https://music.apple.com/us/artist/gurriers/1582307686",
+   "genre": "Indie & Alternative"
+  },
+  "gusdapperton": {
+   "apple": "https://music.apple.com/us/artist/gus-dapperton/1083049158",
+   "genre": "Indie & Alternative"
+  },
+  "gyedublayambolley": {
+   "apple": "https://music.apple.com/us/artist/gyedu-blay-ambolley/6667937",
+   "genre": null
+  },
+  "haidenhenderson": {
+   "apple": "https://music.apple.com/us/artist/haiden-henderson/1553587317",
+   "genre": "Pop"
+  },
+  "haken": {
+   "apple": "https://music.apple.com/us/artist/haken/363702196",
+   "genre": "Rock"
+  },
+  "hanswilliams": {
+   "apple": "https://music.apple.com/us/artist/hans-williams/1368674949",
+   "genre": "Indie & Alternative"
+  },
+  "hauntme": {
+   "apple": "https://music.apple.com/us/artist/haunt-me/1543844066",
+   "genre": "Indie & Alternative"
+  },
+  "hauteandfreddy": {
+   "apple": "https://music.apple.com/us/artist/haute-freddy/1751891683",
+   "genre": "Indie & Alternative"
+  },
+  "hazlett": {
+   "apple": "https://music.apple.com/us/artist/hazlett/274443511",
+   "genre": "Folk & Country"
+  },
+  "headlesshorseman": {
+   "apple": "https://music.apple.com/us/artist/headless-horseman/597971395",
+   "genre": "Electronic"
+  },
+  "hearyouloudandqueer": {
+   "apple": null,
+   "genre": null
+  },
+  "helenadeland": {
+   "apple": "https://music.apple.com/us/artist/helena-deland/961746386",
+   "genre": "Indie & Alternative"
+  },
+  "hellp": {
+   "apple": "https://music.apple.com/us/artist/the-hellp/1143680187",
+   "genre": "Electronic"
+  },
+  "hellsbelles": {
+   "apple": "https://music.apple.com/us/artist/hells-belles/251806484",
+   "genre": "Rock"
+  },
+  "henderfestiii": {
+   "apple": null,
+   "genre": null
+  },
+  "henge": {
+   "apple": "https://music.apple.com/us/artist/henge/305386231",
+   "genre": "Indie & Alternative"
+  },
+  "henryiviegardner": {
+   "apple": "https://music.apple.com/us/artist/henry-ivie-gardner/1701890022",
+   "genre": "Jazz & Blues"
+  },
+  "hitsandshtsofthe20thcentury": {
+   "apple": null,
+   "genre": null
+  },
+  "holidayhangover": {
+   "apple": null,
+   "genre": null
+  },
+  "honeybear": {
+   "apple": "https://music.apple.com/us/artist/honeybear/535711855",
+   "genre": "Rock"
+  },
+  "honeydrome": {
+   "apple": "https://music.apple.com/us/artist/honeydrome/1842529463",
+   "genre": "Indie & Alternative"
+  },
+  "horselords": {
+   "apple": "https://music.apple.com/us/artist/horse-lords/621797128",
+   "genre": "Indie & Alternative"
+  },
+  "hot8brassband": {
+   "apple": "https://music.apple.com/us/artist/hot-8-brass-band/258903175",
+   "genre": "Jazz & Blues"
+  },
+  "hotfreaks": {
+   "apple": "https://music.apple.com/us/artist/hot-freaks/475970550",
+   "genre": "Pop"
+  },
+  "hugs": {
+   "apple": "https://music.apple.com/us/artist/the-hugs/334723605",
+   "genre": "Pop"
+  },
+  "hyperpride": {
+   "apple": null,
+   "genre": null
+  },
+  "iceage": {
+   "apple": "https://music.apple.com/us/artist/iceage/406846711",
+   "genre": "Rock"
+  },
+  "immersion": {
+   "apple": "https://music.apple.com/us/artist/immersion/279459678",
+   "genre": "Indie & Alternative"
+  },
+  "interrupters": {
+   "apple": "https://music.apple.com/us/artist/the-interrupters/886243994",
+   "genre": "Indie & Alternative"
+  },
+  "ironprophecy": {
+   "apple": "https://music.apple.com/us/artist/iron-prophecy/1676058600",
+   "genre": "World & Latin"
+  },
+  "ismaelloutfi": {
+   "apple": "https://music.apple.com/us/artist/ismael-loutfi/1535214991",
+   "genre": null
+  },
+  "jackandjack": {
+   "apple": "https://music.apple.com/us/artist/jack-jack/944171951",
+   "genre": "Pop"
+  },
+  "jackkays": {
+   "apple": "https://music.apple.com/us/artist/jack-kays/1421268766",
+   "genre": "Indie & Alternative"
+  },
+  "jacquelinehyde": {
+   "apple": "https://music.apple.com/us/artist/jacqueline-hyde/1653162356",
+   "genre": "Folk & Country"
+  },
+  "jacquesgreene": {
+   "apple": "https://music.apple.com/us/artist/jacques-greene/401841781",
+   "genre": "Electronic"
+  },
+  "jakkiandthepinksmudge": {
+   "apple": "https://music.apple.com/us/artist/jakki-and-the-pink-smudge/1534425183",
+   "genre": "Indie & Alternative"
+  },
+  "jasoncheny": {
+   "apple": "https://music.apple.com/us/artist/jason-cheny/1427791232",
+   "genre": null
+  },
+  "jasonjoshua": {
+   "apple": "https://music.apple.com/us/artist/jason-joshua/1454745973",
+   "genre": "Hip-Hop & R&B"
+  },
+  "jealousytocollaboration": {
+   "apple": null,
+   "genre": null
+  },
+  "jefflorber": {
+   "apple": "https://music.apple.com/us/artist/jeff-lorber/14425",
+   "genre": "Jazz & Blues"
+  },
+  "jeffreylewisandthevoltage": {
+   "apple": null,
+   "genre": null
+  },
+  "jeffreynothing": {
+   "apple": "https://music.apple.com/us/artist/jeffrey-nothing/461549329",
+   "genre": "Metal"
+  },
+  "jerryjosephandthejackmormons": {
+   "apple": "https://music.apple.com/us/artist/jerry-joseph-and-the-jackmormons/5916005",
+   "genre": "Rock"
+  },
+  "jersey": {
+   "apple": "https://music.apple.com/us/artist/jersey/1636705583",
+   "genre": "Electronic"
+  },
+  "jesswilliamson": {
+   "apple": "https://music.apple.com/us/artist/jess-williamson/501248881",
+   "genre": "Indie & Alternative"
+  },
+  "joanosborne": {
+   "apple": "https://music.apple.com/us/artist/joan-osborne/107838",
+   "genre": "Pop"
+  },
+  "johnnieguilbert": {
+   "apple": "https://music.apple.com/us/artist/johnnie-guilbert/1045999200",
+   "genre": "Indie & Alternative"
+  },
+  "johnsplithoff2027tour": {
+   "apple": null,
+   "genre": null
+  },
+  "josejamessingssinatra": {
+   "apple": null,
+   "genre": null
+  },
+  "joshuaslone": {
+   "apple": "https://music.apple.com/us/artist/joshua-slone/1633809648",
+   "genre": "Folk & Country"
+  },
+  "judycollins": {
+   "apple": "https://music.apple.com/us/artist/judy-collins/193870",
+   "genre": "Folk & Country"
+  },
+  "kahilelzabar": {
+   "apple": "https://music.apple.com/us/artist/kahil-elzabar/6046831",
+   "genre": "Jazz & Blues"
+  },
+  "kaitlinbutts": {
+   "apple": "https://music.apple.com/us/artist/kaitlin-butts/650660366",
+   "genre": "Folk & Country"
+  },
+  "kamikehoe": {
+   "apple": "https://music.apple.com/us/artist/kami-kehoe/1448056597",
+   "genre": "Pop"
+  },
+  "kashdout": {
+   "apple": "https://music.apple.com/us/artist/kashd-out/903902093",
+   "genre": "World & Latin"
+  },
+  "keo": {
+   "apple": "https://music.apple.com/us/artist/keo/1636401744",
+   "genre": "Rock"
+  },
+  "killmichael": {
+   "apple": "https://music.apple.com/us/artist/kill-michael/1470897354",
+   "genre": "Metal"
+  },
+  "kjjessicon": {
+   "apple": null,
+   "genre": null
+  },
+  "klubnocturno": {
+   "apple": null,
+   "genre": null
+  },
+  "knats": {
+   "apple": "https://music.apple.com/us/artist/knats/1567310561",
+   "genre": "Jazz & Blues"
+  },
+  "kneebody": {
+   "apple": "https://music.apple.com/us/artist/kneebody/54832380",
+   "genre": "Jazz & Blues"
+  },
+  "knoll": {
+   "apple": "https://music.apple.com/us/artist/knoll/1456334942",
+   "genre": "Metal"
+  },
+  "kookoo": {
+   "apple": "https://music.apple.com/us/artist/koo-koo/381459658",
+   "genre": null
+  },
+  "korpiklaani": {
+   "apple": "https://music.apple.com/us/artist/korpiklaani/35939436",
+   "genre": "Metal"
+  },
+  "kotadosa": {
+   "apple": "https://music.apple.com/us/artist/kota-dosa/1622154452",
+   "genre": "Folk & Country"
+  },
+  "kylesmith": {
+   "apple": "https://books.apple.com/us/artist/kyle-smith/4907388",
+   "genre": null
+  },
+  "ladyradiator": {
+   "apple": "https://music.apple.com/us/artist/lady-radiator/270761882",
+   "genre": "Rock"
+  },
+  "ladysmithblackmambazo": {
+   "apple": "https://music.apple.com/us/artist/ladysmith-black-mambazo/166392",
+   "genre": "World & Latin"
+  },
+  "laffytaffy": {
+   "apple": "https://music.apple.com/us/artist/laffytaffy/1585852298",
+   "genre": "Hip-Hop & R&B"
+  },
+  "lambrinigirls": {
+   "apple": "https://music.apple.com/us/artist/lambrini-girls/1541291393",
+   "genre": "Punk"
+  },
+  "laroux": {
+   "apple": "https://music.apple.com/us/artist/la-roux/292533375",
+   "genre": "Pop"
+  },
+  "larrycarlton": {
+   "apple": "https://music.apple.com/us/artist/larry-carlton/29989",
+   "genre": "Jazz & Blues"
+  },
+  "lastexitforthelost": {
+   "apple": "https://music.apple.com/us/artist/last-exit-for-the-lost/1609796904",
+   "genre": "Electronic"
+  },
+  "lateshow": {
+   "apple": "https://music.apple.com/us/artist/the-late-show/214667802",
+   "genre": null
+  },
+  "lateshowblacktiewhitenoise": {
+   "apple": null,
+   "genre": null
+  },
+  "leabertucci": {
+   "apple": "https://music.apple.com/us/artist/lea-bertucci/1027396766",
+   "genre": "Jazz & Blues"
+  },
+  "lechatnouveau": {
+   "apple": null,
+   "genre": null
+  },
+  "legends": {
+   "apple": "https://music.apple.com/us/artist/legends/4056723",
+   "genre": "World & Latin"
+  },
+  "lemonheads": {
+   "apple": "https://music.apple.com/us/artist/the-lemonheads/312507",
+   "genre": "Rock"
+  },
+  "lennys50thbirthday": {
+   "apple": null,
+   "genre": null
+  },
+  "leomiddea": {
+   "apple": "https://music.apple.com/us/artist/leo-middea/980727000",
+   "genre": null
+  },
+  "lesslight": {
+   "apple": null,
+   "genre": null
+  },
+  "lifeduringwartime": {
+   "apple": "https://music.apple.com/us/artist/life-during-wartime/1573648017",
+   "genre": "Indie & Alternative"
+  },
+  "lifeofagony": {
+   "apple": "https://music.apple.com/us/artist/life-of-agony/17407308",
+   "genre": "Rock"
+  },
+  "lillilithfair": {
+   "apple": null,
+   "genre": null
+  },
+  "liminanas": {
+   "apple": "https://music.apple.com/us/artist/the-limi%C3%B1anas/389053777",
+   "genre": "Indie & Alternative"
+  },
+  "lineemup": {
+   "apple": "https://music.apple.com/us/artist/lineem-up/1409806806",
+   "genre": "Hip-Hop & R&B"
+  },
+  "lizatreyger": {
+   "apple": "https://music.apple.com/us/artist/liza-treyger/1028719104",
+   "genre": null
+  },
+  "lizzyandthetriggermen": {
+   "apple": "https://music.apple.com/us/artist/lizzy-the-triggermen/1498181655",
+   "genre": "Jazz & Blues"
+  },
+  "localloveletter32": {
+   "apple": null,
+   "genre": null
+  },
+  "loslobos": {
+   "apple": "https://music.apple.com/us/artist/los-lobos/147173",
+   "genre": "Rock"
+  },
+  "lotus": {
+   "apple": "https://music.apple.com/us/artist/lotus/1504707429",
+   "genre": "Rock"
+  },
+  "loveletter": {
+   "apple": "https://music.apple.com/us/artist/love-letter/1709623658",
+   "genre": "Indie & Alternative"
+  },
+  "lowbarchorale": {
+   "apple": null,
+   "genre": null
+  },
+  "luisjgomez": {
+   "apple": "https://itunes.apple.com/us/artist/luis-j-gomez/1280822926",
+   "genre": null
+  },
+  "lukekidgell": {
+   "apple": "https://music.apple.com/us/artist/luke-kidgell/1744983825",
+   "genre": null
+  },
+  "lydialunch": {
+   "apple": "https://music.apple.com/us/artist/lydia-lunch/3200041",
+   "genre": "Indie & Alternative"
+  },
+  "macks": {
+   "apple": "https://music.apple.com/us/artist/the-macks/1315511381",
+   "genre": "Rock"
+  },
+  "macseal": {
+   "apple": "https://music.apple.com/us/artist/macseal/1052603729",
+   "genre": "Rock"
+  },
+  "maddsbuckley20262027northamericantour": {
+   "apple": null,
+   "genre": null
+  },
+  "magicof7": {
+   "apple": null,
+   "genre": null
+  },
+  "mania": {
+   "apple": "https://music.apple.com/us/artist/mania/1720449640",
+   "genre": "Electronic"
+  },
+  "marcscibilia": {
+   "apple": "https://music.apple.com/us/artist/marc-scibilia/260988047",
+   "genre": "Folk & Country"
+  },
+  "marianhillacttwo": {
+   "apple": null,
+   "genre": null
+  },
+  "martinlukebrown": {
+   "apple": "https://music.apple.com/us/artist/martin-luke-brown/883292185",
+   "genre": "Pop"
+  },
+  "marywallopers": {
+   "apple": "https://music.apple.com/us/artist/the-mary-wallopers/1480009717",
+   "genre": "Indie & Alternative"
+  },
+  "mattmayhallaaronarntz": {
+   "apple": null,
+   "genre": null
+  },
+  "mbrascatu": {
+   "apple": "https://music.apple.com/us/artist/mbrascatu/505399124",
+   "genre": "Folk & Country"
+  },
+  "mcmenaminshistoryball": {
+   "apple": null,
+   "genre": null
+  },
+  "meisemones": {
+   "apple": "https://music.apple.com/us/artist/mei-semones/1502896956",
+   "genre": "Indie & Alternative"
+  },
+  "melbrownb3organgroup": {
+   "apple": "https://music.apple.com/us/artist/mel-brown-b-3-organ-group/1067471254",
+   "genre": "Jazz & Blues"
+  },
+  "meldrop": {
+   "apple": "https://music.apple.com/us/artist/meldrop/1719163386",
+   "genre": "Rock"
+  },
+  "mercury": {
+   "apple": "https://music.apple.com/us/artist/mercury/1534332864",
+   "genre": "Indie & Alternative"
+  },
+  "merkules": {
+   "apple": "https://music.apple.com/us/artist/merkules/519800366",
+   "genre": "Hip-Hop & R&B"
+  },
+  "michaelkosta": {
+   "apple": "https://books.apple.com/us/artist/michael-kosta/417397764",
+   "genre": null
+  },
+  "midrift": {
+   "apple": "https://music.apple.com/us/artist/midrift/1658454602",
+   "genre": "Indie & Alternative"
+  },
+  "midwinterindulgence": {
+   "apple": null,
+   "genre": null
+  },
+  "mikedillonband": {
+   "apple": null,
+   "genre": null
+  },
+  "mikegordon": {
+   "apple": "https://music.apple.com/us/artist/mike-gordon/2406757",
+   "genre": "Rock"
+  },
+  "modsun": {
+   "apple": "https://music.apple.com/us/artist/mod-sun/373888452",
+   "genre": "Hip-Hop & R&B"
+  },
+  "moonwalkerandthathandsomedevil": {
+   "apple": null,
+   "genre": null
+  },
+  "mosca": {
+   "apple": "https://music.apple.com/us/artist/mosca/6823631",
+   "genre": "Electronic"
+  },
+  "mothstoryslam": {
+   "apple": null,
+   "genre": null
+  },
+  "mousepowell": {
+   "apple": "https://music.apple.com/us/artist/mouse-powell/567485340",
+   "genre": "Hip-Hop & R&B"
+  },
+  "mouthfeel": {
+   "apple": "https://music.apple.com/us/artist/mouthfeel/1895959282",
+   "genre": null
+  },
+  "movedtorevolutionhall": {
+   "apple": null,
+   "genre": null
+  },
+  "movedtowonderballroom": {
+   "apple": null,
+   "genre": null
+  },
+  "movementtour": {
+   "apple": null,
+   "genre": null
+  },
+  "mummies": {
+   "apple": "https://music.apple.com/us/artist/the-mummies/1507105493",
+   "genre": "Indie & Alternative"
+  },
+  "mustardplug": {
+   "apple": "https://music.apple.com/us/artist/mustard-plug/6834637",
+   "genre": "Indie & Alternative"
+  },
+  "narrowhead": {
+   "apple": "https://music.apple.com/us/artist/narrow-head/973218344",
+   "genre": "Indie & Alternative"
+  },
+  "natalyaukarlive": {
+   "apple": null,
+   "genre": null
+  },
+  "natandalexwolff": {
+   "apple": "https://music.apple.com/us/artist/nat-alex-wolff/470903139",
+   "genre": "Indie & Alternative"
+  },
+  "nationaldiet": {
+   "apple": "https://music.apple.com/us/artist/national-diet/1582841326",
+   "genre": "Rock"
+  },
+  "nbridaz": {
+   "apple": "https://music.apple.com/us/artist/nb-ridaz/66275821",
+   "genre": "Hip-Hop & R&B"
+  },
+  "nerosdayatdisneyland": {
+   "apple": "https://music.apple.com/us/artist/neros-day-at-disneyland/213009945",
+   "genre": null
+  },
+  "nervosa": {
+   "apple": "https://music.apple.com/us/artist/nervosa/511556134",
+   "genre": "Metal"
+  },
+  "nile": {
+   "apple": "https://music.apple.com/us/artist/nile/65885099",
+   "genre": "Metal"
+  },
+  "ninajirachi": {
+   "apple": "https://music.apple.com/us/artist/ninajirachi/1210938233",
+   "genre": "Electronic"
+  },
+  "nishkumar": {
+   "apple": "https://music.apple.com/us/artist/nish-kumar/1354856591",
+   "genre": null
+  },
+  "noahgundersen": {
+   "apple": "https://music.apple.com/us/artist/noah-gundersen/285059688",
+   "genre": "Folk & Country"
+  },
+  "noahrinker": {
+   "apple": "https://music.apple.com/us/artist/noah-rinker/1629238644",
+   "genre": "Folk & Country"
+  },
+  "noahtheghost": {
+   "apple": "https://music.apple.com/us/artist/noahtheghost/1795260436",
+   "genre": "Folk & Country"
+  },
+  "nogaerez": {
+   "apple": "https://music.apple.com/us/artist/noga-erez/1166657901",
+   "genre": "Indie & Alternative"
+  },
+  "nonbinarygirlfriend": {
+   "apple": "https://music.apple.com/us/artist/nonbinary-girlfriend/1659101764",
+   "genre": "Rock"
+  },
+  "northmississippiallstars": {
+   "apple": "https://music.apple.com/us/artist/north-mississippi-allstars/5116593",
+   "genre": "Rock"
+  },
+  "nothingbutthieves": {
+   "apple": "https://music.apple.com/us/artist/nothing-but-thieves/524830875",
+   "genre": "Indie & Alternative"
+  },
+  "okonski": {
+   "apple": "https://music.apple.com/us/artist/okonski/1653495191",
+   "genre": "Jazz & Blues"
+  },
+  "oldgodsofappalachia": {
+   "apple": null,
+   "genre": null
+  },
+  "ollisoikkeli": {
+   "apple": "https://music.apple.com/us/artist/olli-soikkeli/1475863288",
+   "genre": "Jazz & Blues"
+  },
+  "onewayout": {
+   "apple": "https://music.apple.com/us/artist/one-way-out/1324306983",
+   "genre": "Rock"
+  },
+  "onhell": {
+   "apple": "https://music.apple.com/us/artist/onhell/738629157",
+   "genre": "Electronic"
+  },
+  "orca": {
+   "apple": "https://music.apple.com/us/artist/orca/1741045781",
+   "genre": "Pop"
+  },
+  "oscarlindsey": {
+   "apple": "https://music.apple.com/us/artist/oscar-lindsey/1551038394",
+   "genre": "Indie & Alternative"
+  },
+  "paintfight": {
+   "apple": null,
+   "genre": null
+  },
+  "parisjackson": {
+   "apple": "https://music.apple.com/us/artist/paris-jackson/442691924",
+   "genre": "Indie & Alternative"
+  },
+  "peeldreammagazine": {
+   "apple": "https://music.apple.com/us/artist/peel-dream-magazine/1412170457",
+   "genre": "Indie & Alternative"
+  },
+  "picnicatthecemeterytour": {
+   "apple": null,
+   "genre": null
+  },
+  "pigsonthewing": {
+   "apple": null,
+   "genre": null
+  },
+  "pocket": {
+   "apple": "https://music.apple.com/us/artist/pocket/1549735468",
+   "genre": "Electronic"
+  },
+  "pointnorth": {
+   "apple": "https://music.apple.com/us/artist/point-north/1192501281",
+   "genre": "Rock"
+  },
+  "popsmear": {
+   "apple": "https://music.apple.com/us/artist/pop-smear/436901329",
+   "genre": "Electronic"
+  },
+  "portlandlovesukgarage": {
+   "apple": null,
+   "genre": null
+  },
+  "portlandrecordshow": {
+   "apple": null,
+   "genre": null
+  },
+  "portvelvet": {
+   "apple": "https://music.apple.com/us/artist/port-velvet/1782226185",
+   "genre": "Indie & Alternative"
+  },
+  "powerplant": {
+   "apple": "https://music.apple.com/us/artist/powerplant/1434185281",
+   "genre": "Punk"
+  },
+  "primer55": {
+   "apple": "https://music.apple.com/us/artist/primer-55/414685",
+   "genre": "Rock"
+  },
+  "quube": {
+   "apple": null,
+   "genre": null
+  },
+  "racingmountpleasant": {
+   "apple": "https://music.apple.com/us/artist/racing-mount-pleasant/1798832480",
+   "genre": "Indie & Alternative"
+  },
+  "rareamericans": {
+   "apple": "https://music.apple.com/us/artist/rare-americans/1401691888",
+   "genre": "Indie & Alternative"
+  },
+  "rebounder": {
+   "apple": "https://music.apple.com/us/artist/rebounder/1348476364",
+   "genre": "Indie & Alternative"
+  },
+  "renderfaire2027": {
+   "apple": null,
+   "genre": null
+  },
+  "rescheduledandmovedtohawthornetheatresim": {
+   "apple": null,
+   "genre": null
+  },
+  "rev3rent": {
+   "apple": "https://music.apple.com/us/artist/rev3rent/1742333676",
+   "genre": "Metal"
+  },
+  "reverendhortonheat": {
+   "apple": "https://music.apple.com/us/artist/the-reverend-horton-heat/105453",
+   "genre": "Rock"
+  },
+  "rhythmisadancer": {
+   "apple": null,
+   "genre": null
+  },
+  "richardthompsonandband": {
+   "apple": null,
+   "genre": null
+  },
+  "rickshawbilliesburgerpatrol": {
+   "apple": "https://music.apple.com/us/artist/rickshaw-billies-burger-patrol/1220239925",
+   "genre": "Rock"
+  },
+  "rickymontgomery": {
+   "apple": "https://music.apple.com/us/artist/ricky-montgomery/885635994",
+   "genre": "Indie & Alternative"
+  },
+  "rikasnorthamerica2027": {
+   "apple": null,
+   "genre": null
+  },
+  "rioromeo": {
+   "apple": "https://music.apple.com/us/artist/rio-romeo/1532384652",
+   "genre": "Pop"
+  },
+  "riria": {
+   "apple": "https://music.apple.com/us/artist/riria/1768796590",
+   "genre": "Folk & Country"
+  },
+  "risingappalachia": {
+   "apple": "https://music.apple.com/us/artist/rising-appalachia/252429113",
+   "genre": "Folk & Country"
+  },
+  "robbiefulks": {
+   "apple": "https://music.apple.com/us/artist/robbie-fulks/367003",
+   "genre": "Folk & Country"
+  },
+  "robertlesterfolsom": {
+   "apple": "https://music.apple.com/us/artist/robert-lester-folsom/335681461",
+   "genre": "Rock"
+  },
+  "rockydaledavis": {
+   "apple": null,
+   "genre": null
+  },
+  "romare": {
+   "apple": "https://music.apple.com/us/artist/romare/504834916",
+   "genre": "Electronic"
+  },
+  "rosetinted": {
+   "apple": "https://music.apple.com/us/artist/rose-tinted/600861050",
+   "genre": "Electronic"
+  },
+  "runnerandbobby": {
+   "apple": "https://music.apple.com/us/artist/runner-and-bobby/1472934528",
+   "genre": "Indie & Alternative"
+  },
+  "ryleywalker": {
+   "apple": "https://music.apple.com/us/artist/ryley-walker/717374234",
+   "genre": "Folk & Country"
+  },
+  "saintlevant": {
+   "apple": "https://music.apple.com/us/artist/saint-levant/1592125003",
+   "genre": "Hip-Hop & R&B"
+  },
+  "samburchfield": {
+   "apple": "https://music.apple.com/us/artist/sam-burchfield/814526180",
+   "genre": "Folk & Country"
+  },
+  "samburton": {
+   "apple": "https://music.apple.com/us/artist/sam-burton/320859369",
+   "genre": "Indie & Alternative"
+  },
+  "samgendel": {
+   "apple": "https://music.apple.com/us/artist/sam-gendel/1300818661",
+   "genre": "Jazz & Blues"
+  },
+  "sandbath": {
+   "apple": null,
+   "genre": null
+  },
+  "santiandtugce": {
+   "apple": "https://music.apple.com/us/artist/santi-tu%C4%9F%C3%A7e/1464778976",
+   "genre": null
+  },
+  "sarahjulia": {
+   "apple": "https://music.apple.com/us/artist/sarah-julia/1720969719",
+   "genre": "Indie & Alternative"
+  },
+  "satsang": {
+   "apple": "https://music.apple.com/us/artist/satsang/931207677",
+   "genre": "Indie & Alternative"
+  },
+  "sawyerhill": {
+   "apple": "https://music.apple.com/us/artist/sawyer-hill/1651349181",
+   "genre": "Indie & Alternative"
+  },
+  "scienceontap": {
+   "apple": null,
+   "genre": null
+  },
+  "seanholmesband": {
+   "apple": null,
+   "genre": null
+  },
+  "sevenspires": {
+   "apple": "https://music.apple.com/us/artist/seven-spires/1244070141",
+   "genre": "Metal"
+  },
+  "sgtsplendorduo": {
+   "apple": null,
+   "genre": null
+  },
+  "shabaka": {
+   "apple": "https://music.apple.com/us/artist/shabaka/1622105482",
+   "genre": "Jazz & Blues"
+  },
+  "shanea": {
+   "apple": "https://music.apple.com/us/artist/shanea/318774190",
+   "genre": "Pop"
+  },
+  "shayferjames": {
+   "apple": "https://music.apple.com/us/artist/shayfer-james/294117212",
+   "genre": "Folk & Country"
+  },
+  "sideboob": {
+   "apple": null,
+   "genre": null
+  },
+  "sim": {
+   "apple": "https://music.apple.com/us/artist/sim/1124210967",
+   "genre": "Rock"
+  },
+  "sindhuvee": {
+   "apple": "https://books.apple.com/us/artist/sindhu-vee/1577163326",
+   "genre": null
+  },
+  "sinfernocabaret": {
+   "apple": null,
+   "genre": null
+  },
+  "sleafordmods": {
+   "apple": "https://music.apple.com/us/artist/sleaford-mods/501699727",
+   "genre": "Indie & Alternative"
+  },
+  "slowcrush": {
+   "apple": "https://music.apple.com/us/artist/slow-crush/1235181300",
+   "genre": "Indie & Alternative"
+  },
+  "sml": {
+   "apple": "https://music.apple.com/us/artist/sml/1746439635",
+   "genre": "Jazz & Blues"
+  },
+  "snailmail": {
+   "apple": "https://music.apple.com/us/artist/snail-mail/1132854904",
+   "genre": "Indie & Alternative"
+  },
+  "snottynoserezkids": {
+   "apple": "https://music.apple.com/us/artist/snotty-nose-rez-kids/1291112510",
+   "genre": "Hip-Hop & R&B"
+  },
+  "sophiastel": {
+   "apple": "https://music.apple.com/us/artist/sophia-stel/1473708664",
+   "genre": "Indie & Alternative"
+  },
+  "sparrowsmithandtheresonantrogues": {
+   "apple": null,
+   "genre": null
+  },
+  "spongesandskiitour": {
+   "apple": null,
+   "genre": null
+  },
+  "starchamber": {
+   "apple": "https://music.apple.com/us/artist/star-chamber/213295684",
+   "genre": "Rock"
+  },
+  "steampoweredgiraffe": {
+   "apple": "https://music.apple.com/us/artist/steam-powered-giraffe/316683061",
+   "genre": "Pop"
+  },
+  "stomachbook": {
+   "apple": "https://music.apple.com/us/artist/stomach-book/1551276096",
+   "genre": "Indie & Alternative"
+  },
+  "stomptown": {
+   "apple": null,
+   "genre": null
+  },
+  "stopmakingsense": {
+   "apple": "https://music.apple.com/us/artist/stop-making-sense/1604541659",
+   "genre": "Pop"
+  },
+  "strongboiheadlinetour2027": {
+   "apple": null,
+   "genre": null
+  },
+  "stuhamm": {
+   "apple": "https://music.apple.com/us/artist/stu-hamm/1460794818",
+   "genre": "Electronic"
+  },
+  "sungazer": {
+   "apple": "https://music.apple.com/us/artist/sungazer/1407146658",
+   "genre": "Jazz & Blues"
+  },
+  "superdiamond": {
+   "apple": "https://music.apple.com/us/artist/super-diamond/6771701161",
+   "genre": "Pop"
+  },
+  "superfuture": {
+   "apple": "https://music.apple.com/us/artist/super-future/577176500",
+   "genre": "Electronic"
+  },
+  "susannahjoffe": {
+   "apple": "https://music.apple.com/us/artist/susannah-joffe/1497474765",
+   "genre": "Pop"
+  },
+  "swirlies": {
+   "apple": "https://music.apple.com/us/artist/swirlies/205714775",
+   "genre": "Indie & Alternative"
+  },
+  "sylvanesso": {
+   "apple": "https://music.apple.com/us/artist/sylvan-esso/661273932",
+   "genre": "Indie & Alternative"
+  },
+  "sylvie": {
+   "apple": "https://music.apple.com/us/artist/sylvie/1577984863",
+   "genre": "Folk & Country"
+  },
+  "takenbythesky": {
+   "apple": null,
+   "genre": null
+  },
+  "talibkweli": {
+   "apple": "https://music.apple.com/us/artist/talib-kweli/69378",
+   "genre": "Hip-Hop & R&B"
+  },
+  "tanaeljoachim": {
+   "apple": "https://music.apple.com/us/artist/tanael-joachim/1850486920",
+   "genre": null
+  },
+  "taperschoice": {
+   "apple": "https://music.apple.com/us/artist/tapers-choice/1838505039",
+   "genre": "Indie & Alternative"
+  },
+  "taraclerkintrio": {
+   "apple": "https://music.apple.com/us/artist/tara-clerkin-trio/1496979363",
+   "genre": "Indie & Alternative"
+  },
+  "tdj": {
+   "apple": "https://music.apple.com/us/artist/tdj/1531397710",
+   "genre": "Electronic"
+  },
+  "tenants": {
+   "apple": "https://music.apple.com/us/artist/tenants/1612386517",
+   "genre": "Indie & Alternative"
+  },
+  "terrian": {
+   "apple": "https://music.apple.com/us/artist/terrian/1458039935",
+   "genre": null
+  },
+  "tessaviolet": {
+   "apple": "https://music.apple.com/us/artist/tessa-violet/829841579",
+   "genre": "Indie & Alternative"
+  },
+  "tezetaband": {
+   "apple": "https://music.apple.com/us/artist/tezeta-band/395862435",
+   "genre": "World & Latin"
+  },
+  "thao": {
+   "apple": "https://music.apple.com/us/artist/thao/270886385",
+   "genre": "Indie & Alternative"
+  },
+  "tinsleyellis": {
+   "apple": "https://music.apple.com/us/artist/tinsley-ellis/5604138",
+   "genre": "Jazz & Blues"
+  },
+  "to21927": {
+   "apple": null,
+   "genre": null
+  },
+  "tonyjupiter": {
+   "apple": "https://music.apple.com/us/artist/tony-jupiter/1366452502",
+   "genre": null
+  },
+  "toodycoleandherband": {
+   "apple": null,
+   "genre": null
+  },
+  "torikelly": {
+   "apple": "https://music.apple.com/us/artist/tori-kelly/437581991",
+   "genre": "Pop"
+  },
+  "trampledbyturtles": {
+   "apple": "https://music.apple.com/us/artist/trampled-by-turtles/165285861",
+   "genre": "Indie & Alternative"
+  },
+  "transpanic": {
+   "apple": "https://music.apple.com/us/artist/trans-panic/1795147509",
+   "genre": "Rock"
+  },
+  "trha": {
+   "apple": "https://music.apple.com/us/artist/trh%C3%A4/1644092047",
+   "genre": "Rock"
+  },
+  "trishtoledo": {
+   "apple": "https://music.apple.com/us/artist/trish-toledo/1308460410",
+   "genre": null
+  },
+  "truewidow": {
+   "apple": "https://music.apple.com/us/artist/true-widow/288059117",
+   "genre": "Indie & Alternative"
+  },
+  "tx2": {
+   "apple": "https://music.apple.com/us/artist/tx2/1136613368",
+   "genre": "Rock"
+  },
+  "tyranddynazty": {
+   "apple": null,
+   "genre": null
+  },
+  "ultrahive": {
+   "apple": null,
+   "genre": null
+  },
+  "understatementoftheyear": {
+   "apple": null,
+   "genre": null
+  },
+  "undertherug": {
+   "apple": "https://music.apple.com/us/artist/under-the-rug/1353163309",
+   "genre": "Indie & Alternative"
+  },
+  "untoothers": {
+   "apple": "https://music.apple.com/us/artist/unto-others/1454443863",
+   "genre": "Rock"
+  },
+  "valenciagrace": {
+   "apple": "https://music.apple.com/us/artist/valencia-grace/1532649578",
+   "genre": "Pop"
+  },
+  "valley": {
+   "apple": "https://music.apple.com/us/artist/valley/1004752984",
+   "genre": "Pop"
+  },
+  "victoryland": {
+   "apple": "https://music.apple.com/us/artist/victoryland/1758051083",
+   "genre": "Rock"
+  },
+  "vincengarcia": {
+   "apple": "https://music.apple.com/us/artist/vincen-garc%C3%ADa/1619250675",
+   "genre": "Indie & Alternative"
+  },
+  "vincentlima": {
+   "apple": "https://music.apple.com/us/artist/vincent-lima/1435649835",
+   "genre": "Folk & Country"
+  },
+  "waax": {
+   "apple": "https://music.apple.com/us/artist/waax/919952344",
+   "genre": "Indie & Alternative"
+  },
+  "wackenmetalbattle": {
+   "apple": null,
+   "genre": null
+  },
+  "wantedtheoutlaws": {
+   "apple": null,
+   "genre": null
+  },
+  "warlordcolossus": {
+   "apple": "https://music.apple.com/us/artist/warlord-colossus/1493577456",
+   "genre": "Hip-Hop & R&B"
+  },
+  "watchwhatcrappens": {
+   "apple": "https://music.apple.com/us/artist/watch-what-crappens/1250650687",
+   "genre": "Pop"
+  },
+  "westernstandardtime": {
+   "apple": "https://music.apple.com/us/artist/western-standard-time/1790897429",
+   "genre": null
+  },
+  "whiteymorganandthe78s": {
+   "apple": "https://music.apple.com/us/artist/whitey-morgan-and-the-78s/285344167",
+   "genre": "Folk & Country"
+  },
+  "wholelottalove": {
+   "apple": null,
+   "genre": null
+  },
+  "wickedwednesday": {
+   "apple": null,
+   "genre": null
+  },
+  "wildpink": {
+   "apple": "https://music.apple.com/us/artist/wild-pink/999873480",
+   "genre": "Indie & Alternative"
+  },
+  "willametteweeksfunniestfive": {
+   "apple": null,
+   "genre": null
+  },
+  "willburkart": {
+   "apple": null,
+   "genre": null
+  },
+  "winterfest2027": {
+   "apple": null,
+   "genre": null
+  },
+  "winterformal": {
+   "apple": "https://music.apple.com/us/artist/winter-formal/1833307191",
+   "genre": "Indie & Alternative"
+  },
+  "wolvesinthethroneroom": {
+   "apple": "https://music.apple.com/us/artist/wolves-in-the-throne-room/146055657",
+   "genre": "Metal"
+  },
+  "worldpeacedmt": {
+   "apple": "https://music.apple.com/us/artist/worldpeace-dmt/1769361394",
+   "genre": "Electronic"
+  },
+  "xana": {
+   "apple": "https://music.apple.com/us/artist/xana/1527936940",
+   "genre": "Pop"
+  },
+  "xsuns": {
+   "apple": "https://music.apple.com/us/artist/x-suns/739945679",
+   "genre": "Rock"
+  },
+  "yoitoki": {
+   "apple": null,
+   "genre": null
+  },
+  "yokelore": {
+   "apple": "https://music.apple.com/us/artist/yoke-lore/1087079158",
+   "genre": "Indie & Alternative"
+  },
+  "youshouldbedancing": {
+   "apple": null,
+   "genre": null
+  },
+  "youthfountain": {
+   "apple": "https://music.apple.com/us/artist/youth-fountain/1408889394",
+   "genre": "Rock"
+  },
+  "zachseabaugh": {
+   "apple": "https://music.apple.com/us/artist/zach-seabaugh/1040553060",
+   "genre": "Folk & Country"
+  },
+  "zanethomasrecordsaspecial": {
+   "apple": null,
+   "genre": null
+  }
+ },
+ "pages": {
+  "https://hawthornetheatre.com/event/2000s-rave/hawthorne-theatre/portland-oregon/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://hawthornetheatre.com/event/alien-ant-farm/hawthorne-theatre/portland-oregon/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://hawthornetheatre.com/event/babytron-the-iv-tour/hawthorne-theatre/portland-oregon/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://hawthornetheatre.com/event/bella-poarch-presents-picnic-at-the-cemetery-tour/hawthorne-theatre/portland-oregon/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://hawthornetheatre.com/event/black-flag-3/hawthorne-theatre/portland-oregon/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://hawthornetheatre.com/event/blade-rave-4/hawthorne-theatre/portland-oregon/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://hawthornetheatre.com/event/boundaries-2/hawthorne-theatre/portland-oregon/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://hawthornetheatre.com/event/codefendants-jakob-nowell-and-the-castle/hawthorne-theatre/portland-oregon/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://hawthornetheatre.com/event/deathbyromy-fever-tour/hawthorne-theatre/portland-oregon/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://hawthornetheatre.com/event/delta-sleep/hawthorne-theatre/portland-oregon/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://hawthornetheatre.com/event/drakulas/hawthorne-lounge/portland-oregon/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://hawthornetheatre.com/event/eluveitie-2/hawthorne-theatre/portland-oregon/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://hawthornetheatre.com/event/enter-shikari-2027-tour/hawthorne-theatre/portland-oregon/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://hawthornetheatre.com/event/folk-night-out-the-indie-folk-dj-night/hawthorne-theatre/portland-oregon/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://hawthornetheatre.com/event/gabriel-jacoby-gutta-child-tour/hawthorne-theatre/portland-oregon/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://hawthornetheatre.com/event/gimme-gimme-disco-22/hawthorne-theatre/portland-oregon/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://hawthornetheatre.com/event/haiden-henderson-2/hawthorne-theatre/portland-oregon/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://hawthornetheatre.com/event/haiden-henderson-merch-package-upgrade-entry-ticket-not-included/hawthorne-lounge/portland-oregon/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://hawthornetheatre.com/event/haken-in-a-fever-dream-tour/hawthorne-theatre/portland-oregon/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://hawthornetheatre.com/event/heated-dance-party-the-ultimate-rivalry-night/hawthorne-theatre/portland-oregon/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://hawthornetheatre.com/event/kaitlin-butts-the-hello-honky-tonk-tour/hawthorne-theatre/portland-oregon/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://hawthornetheatre.com/event/kawaii-rave-2/hawthorne-theatre/portland-oregon/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://hawthornetheatre.com/event/lady-radiator-2/hawthorne-theatre/portland-oregon/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://hawthornetheatre.com/event/macseal/hawthorne-theatre/portland-oregon/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://hawthornetheatre.com/event/merkules-2/hawthorne-theatre/portland-oregon/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://hawthornetheatre.com/event/mod-sun-dont-be-a-poet-tour/hawthorne-theatre/portland-oregon/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://hawthornetheatre.com/event/moon-walker-that-handsome-devil-with-human-zoo/hawthorne-theatre/portland-oregon/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://hawthornetheatre.com/event/narrow-head/hawthorne-theatre/portland-oregon/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://hawthornetheatre.com/event/nile-coroner/hawthorne-theatre/portland-oregon/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://hawthornetheatre.com/event/point-north/hawthorne-theatre/portland-oregon/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://hawthornetheatre.com/event/rev3rent/hawthorne-theatre/portland-oregon/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://hawthornetheatre.com/event/sawyer-hill-3/hawthorne-theatre/portland-oregon/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://hawthornetheatre.com/event/shayfer-james-distress-call-andromeda-tour-2027/hawthorne-theatre/portland-oregon/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://hawthornetheatre.com/event/sim-hooman-after-all-world-tour/hawthorne-theatre/portland-oregon/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://hawthornetheatre.com/event/stomach-book/hawthorne-theatre/portland-oregon/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://hawthornetheatre.com/event/the-barbarians-of-california/hawthorne-theatre/portland-oregon/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://hawthornetheatre.com/event/the-lemonheads-the-love-chant-tour/hawthorne-theatre/portland-oregon/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://hawthornetheatre.com/event/the-trl-party-the-ultimate-2000s-throwback-party/hawthorne-theatre/portland-oregon/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://hawthornetheatre.com/event/tx2-2/hawthorne-theatre/portland-oregon/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://hawthornetheatre.com/event/tyr-dynazty/hawthorne-theatre/portland-oregon/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://hawthornetheatre.com/event/warlord-colossus/hawthorne-theatre/portland-oregon/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://wonderballroom.com/event/rescheduled-moved-to-hawthorne-theatre-sim-hooman-world-tour/wonder-ballroom/portland-oregon/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "Free"
+  },
+  "https://www.crystalballroompdx.com/events/273672-2nd-annual-dry-january-fest/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$28"
+  },
+  "https://www.crystalballroompdx.com/events/276749-portlands-folk-festival/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/276751-portlands-folk-festival/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/276943-blondshell/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/277040-nothing-but-thieves/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/277132-fkj/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/277205-sylvan-esso/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/277206-sylvan-esso/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/277966-saint-levant/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/278187-the-mary-wallopers/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/278431-2000s-new-years-eve-y2k-ball/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/278493-lambrini-girls/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/278536-fruition/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/278583-the-interrupters/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/278647-la-roux/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/278693-alan-walker/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/278967-dj-meredith-marks/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/279010-braxton-keith/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/279011-ninajirachi/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/279034-super-diamond-the-neil-diamond-tribute/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/279149-trampled-by-turtles/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/279180-the-elovaters/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/279373-ricky-montgomery-the-monty-tour/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/279466-brakence/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/279493-an-evening-with-they-might-be-giants/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/279495-an-evening-with-they-might-be-giants/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/279496-an-evening-with-they-might-be-giants/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/279530-enjambre/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/279578-4th-annual-celebration-of-the-1968-grateful-dead-concerts/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/279805-2000s-cupids-ball/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/280043-haute-freddy/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/280097-noga-erez/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/280191-chiodos/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/280197-grace-potter-the-trespassers/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/280198-dirtwire/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/280220-tori-kelly/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/280282-battle-of-the-mcmenamins-bands/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/280316-haute-freddy/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/280336-mike-gordon/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/280339-abbie-gamboa/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/280351-the-27th-annual-portland-erotic-ball/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/280458-elbow/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/280462-mcmenamins-history-ball/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$54.83"
+  },
+  "https://www.crystalballroompdx.com/events/280606-joshua-slone/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/280683-line-em-up-queer-line-dancing/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/280776-the-portland-record-show/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/280787-the-hellp/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/281002-decadent-80s-dance-party/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/281008-hits-and-shts-of-the-20th-century/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/281017-crystal-blocks-113th-birthday-bash/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.danteslive.com/tm-event/all-out-album-release-with-not-heer-any-more-album-release/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$14.94"
+  },
+  "https://www.danteslive.com/tm-event/angelmaker-with-mental-cruelty-netherwalker-thus-spoke-zarathustra/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$32.42"
+  },
+  "https://www.danteslive.com/tm-event/baz-moto-followed-by-sinferbno-cabaret/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$21.09"
+  },
+  "https://www.danteslive.com/tm-event/beyond-creation-the-aura-15th-anniversary-tour-with-decrepit-birth-vulvodynia/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$32.42"
+  },
+  "https://www.danteslive.com/tm-event/black-hearts/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$31.39–$273.44"
+  },
+  "https://www.danteslive.com/tm-event/chronic-illness-with-when-empires-fall-conjuring-up-monsterz-object-unto-earth/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$17.00"
+  },
+  "https://www.danteslive.com/tm-event/coven-6669-with-damage-overdose-battle-cattle-imperiosus/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$14.94"
+  },
+  "https://www.danteslive.com/tm-event/cypress-jones-with-the-westicana-collective/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$21.09"
+  },
+  "https://www.danteslive.com/tm-event/dalaran-with-stunt-drummer-the-misery-science-the-grenades/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$17.00"
+  },
+  "https://www.danteslive.com/tm-event/david-j-bauhaus-love-rockets-paul-wallfisch-swans-little-annie-with-dusty-gannon/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$42.72–$58.17"
+  },
+  "https://www.danteslive.com/tm-event/dominique-the-diamonds-with-satan-es-real/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$21.09"
+  },
+  "https://www.danteslive.com/tm-event/emo-vs-pop-punk-myspace-music-video-party-2/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$21.09"
+  },
+  "https://www.danteslive.com/tm-event/escape-from-the-zoo-with-special-guests/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$25.21"
+  },
+  "https://www.danteslive.com/tm-event/extermination-dismemberment-with-organectomy-vomit-forth-necroticgorebeast/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$29.85"
+  },
+  "https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$2.08"
+  },
+  "https://www.danteslive.com/tm-event/jason-joshua-with-special-guest/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.danteslive.com/tm-event/jeffrey-nothing-with-sister-kill-cycle-guests/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$24.18"
+  },
+  "https://www.danteslive.com/tm-event/jerry-joseph/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$31.39–$160.14"
+  },
+  "https://www.danteslive.com/tm-event/karaoke-from-hell/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$8.26"
+  },
+  "https://www.danteslive.com/tm-event/korpiklaani-with-trollfest-nine-treasures/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$37.57"
+  },
+  "https://www.danteslive.com/tm-event/mouthfeel-with-lexi-nevermind-and-male-biter/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$17.00"
+  },
+  "https://www.danteslive.com/tm-event/mustard-plug-with-the-planet-smashers-the-venomous-pinks/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$32.42"
+  },
+  "https://www.danteslive.com/tm-event/popsmear/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$14.94"
+  },
+  "https://www.danteslive.com/tm-event/primer-55-with-guests/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$23.15"
+  },
+  "https://www.danteslive.com/tm-event/reverend-horton-heat-with-special-guest/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.danteslive.com/tm-event/seven-spires-with-aether-realm-lords-of-the-trident/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$32.42"
+  },
+  "https://www.danteslive.com/tm-event/sinferno-cabaret-17/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$13.91–$313.61"
+  },
+  "https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop-3/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$1.05"
+  },
+  "https://www.danteslive.com/tm-event/the-briefs-with-the-darts-the-upkeeps/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.danteslive.com/tm-event/the-drowns-with-guests/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$24.18"
+  },
+  "https://www.danteslive.com/tm-event/the-mummies/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$29.85"
+  },
+  "https://www.danteslive.com/tm-event/toody-cole-her-band-with-special-guests/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$24.70"
+  },
+  "https://www.danteslive.com/tm-event/trha-with-saidan-barbelith/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$25.21"
+  },
+  "https://www.danteslive.com/tm-event/wacken-metal-battle/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$24.18"
+  },
+  "https://www.danteslive.com/tm-event/western-standard-time-ska-orchestra-with-the-cascadians-weekend-kids/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$32.42"
+  },
+  "https://www.danteslive.com/tm-event/winterfest-2027-day-1/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.danteslive.com/tm-event/winterfest-2027-day-2/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/adam-moezinia-folk-element-trio/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24–$206.49"
+  },
+  "https://www.jacklondonrevue.com/tm-event/an-evening-with-trio-subtonic/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$21.09–$172.50"
+  },
+  "https://www.jacklondonrevue.com/tm-event/avishai-cohen-big-vicious-early-show/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$31.39–$237.39"
+  },
+  "https://www.jacklondonrevue.com/tm-event/avishai-cohen-big-vicious-late-show/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$31.39–$237.39"
+  },
+  "https://www.jacklondonrevue.com/tm-event/bang-bang-experience/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24–$206.49"
+  },
+  "https://www.jacklondonrevue.com/tm-event/big-g-and-the-funky-fellas/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24–$206.49"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-10/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-11/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-12/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-13/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-14/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-19/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-2/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-20/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-21/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-22/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-23/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-24/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-25/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-26/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-27/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-28/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-29/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-30/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-31/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-32/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-33/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-34/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-35/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-36/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-37/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-38/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-39/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-40/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-41/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-42/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-43/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-44/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-45/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-46/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-47/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-48/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-49/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-50/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-51/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-52/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-53/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-54/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-55/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-56/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-57/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-58/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-59/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-60/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-61/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-7/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-8/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue-9/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/burly-q-revue/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/charlie-ballantine/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24–$206.49"
+  },
+  "https://www.jacklondonrevue.com/tm-event/chuck-israels-jazz-orch-jazz-titan-thursdays-2/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$31.39–$237.39"
+  },
+  "https://www.jacklondonrevue.com/tm-event/chuck-israels-jazz-orch-jazz-titan-thursdays-3/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$31.39–$237.39"
+  },
+  "https://www.jacklondonrevue.com/tm-event/chuck-israels-jazz-orch-jazz-titan-thursdays-4/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$31.39–$237.39"
+  },
+  "https://www.jacklondonrevue.com/tm-event/dylan-chambers/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24–$206.49"
+  },
+  "https://www.jacklondonrevue.com/tm-event/early-show-black-tie-white-noise-low-with-the-christopher-brown-quartet/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$31.39–$237.39"
+  },
+  "https://www.jacklondonrevue.com/tm-event/early-show-delfeayo-marsalis/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$41.69–$299.19"
+  },
+  "https://www.jacklondonrevue.com/tm-event/gata-galactica-w-dj-papi/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24–$160.14"
+  },
+  "https://www.jacklondonrevue.com/tm-event/gnoss/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24–$206.49"
+  },
+  "https://www.jacklondonrevue.com/tm-event/grandifolia/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/henry-ivie-gardner/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$21.09–$172.50"
+  },
+  "https://www.jacklondonrevue.com/tm-event/holiday-hangover/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/hot-8-brass-band/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$36.54–$268.29"
+  },
+  "https://www.jacklondonrevue.com/tm-event/iron-prophecy-bob-marley-b-day-bash/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$24.18"
+  },
+  "https://www.jacklondonrevue.com/tm-event/jeff-lorber-early-show/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$40.40–$291.47"
+  },
+  "https://www.jacklondonrevue.com/tm-event/jeff-lorber-late-show/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$40.40–$291.47"
+  },
+  "https://www.jacklondonrevue.com/tm-event/jeffrey-lewis-the-voltage/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/jerry-joseph/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24–$206.49"
+  },
+  "https://www.jacklondonrevue.com/tm-event/kahil-elzabar-ethnic-heritage-ensemble-black-history-month-tour-early-show/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$31.39–$237.39"
+  },
+  "https://www.jacklondonrevue.com/tm-event/kahil-elzabar-ethnic-heritage-ensemble-black-history-month-tour-late-show/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$31.39–$237.39"
+  },
+  "https://www.jacklondonrevue.com/tm-event/knats-with-special-guests-tba/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24–$206.49"
+  },
+  "https://www.jacklondonrevue.com/tm-event/kneebody-early-show/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$40.40–$291.47"
+  },
+  "https://www.jacklondonrevue.com/tm-event/kneebody-late-show/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$40.40–$291.47"
+  },
+  "https://www.jacklondonrevue.com/tm-event/kota-dosa-with-special-guests-tba/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/kyle-smith/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24–$129.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/late-show-black-tie-white-noise-low-with-the-christopher-brown-quartet/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$31.39–$237.39"
+  },
+  "https://www.jacklondonrevue.com/tm-event/late-show-delfeayo-marsalis/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$41.69–$299.19"
+  },
+  "https://www.jacklondonrevue.com/tm-event/le-chat-nouveau/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24–$206.49"
+  },
+  "https://www.jacklondonrevue.com/tm-event/luis-j-gomez/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$36.54–$268.29"
+  },
+  "https://www.jacklondonrevue.com/tm-event/matt-mayhall-aaron-arntz/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$21.09–$172.50"
+  },
+  "https://www.jacklondonrevue.com/tm-event/mbrascatu/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/mel-brown-b3-organ-group-jazz-titan-thursdays-12/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24–$206.49"
+  },
+  "https://www.jacklondonrevue.com/tm-event/mel-brown-b3-organ-group-jazz-titan-thursdays-2/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24–$206.49"
+  },
+  "https://www.jacklondonrevue.com/tm-event/mel-brown-b3-organ-group-jazz-titan-thursdays-3/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24–$206.49"
+  },
+  "https://www.jacklondonrevue.com/tm-event/mel-brown-b3-organ-group-jazz-titan-thursdays-9/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$31.39–$237.39"
+  },
+  "https://www.jacklondonrevue.com/tm-event/mel-brown-b3-organ-group-jazz-titan-thursdays/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24–$206.49"
+  },
+  "https://www.jacklondonrevue.com/tm-event/mouse-powell/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24"
+  },
+  "https://www.jacklondonrevue.com/tm-event/olli-soikkeli-django-trio/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24–$206.49"
+  },
+  "https://www.jacklondonrevue.com/tm-event/quube-featuring-chad-wackerman-jimmy-haslip-alex-machacek-and-steve-hunt/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$31.39–$237.39"
+  },
+  "https://www.jacklondonrevue.com/tm-event/reverend-horton-heat-with-special-guest/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$69.50"
+  },
+  "https://www.jacklondonrevue.com/tm-event/rose-tinted-a-tribute-to-j-dilla/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24–$206.49"
+  },
+  "https://www.jacklondonrevue.com/tm-event/sgt-splendor-duo-feat-kate-vargas-and-eric-mcfadden/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$23.15"
+  },
+  "https://www.jacklondonrevue.com/tm-event/silent-night-naughty-night-holiday-burlesque/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$31.39"
+  },
+  "https://www.jacklondonrevue.com/tm-event/storyville-confidential-east-coast-nye/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$41.69–$422.79"
+  },
+  "https://www.jacklondonrevue.com/tm-event/storyville-confidential-west-coast-nye/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$41.69–$422.79"
+  },
+  "https://www.jacklondonrevue.com/tm-event/stu-hamm-the-travelling-companion-solo-tour/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$31.39–$237.39"
+  },
+  "https://www.jacklondonrevue.com/tm-event/the-chris-mccarthy-quartet/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24–$206.49"
+  },
+  "https://www.jacklondonrevue.com/tm-event/the-mike-dillon-band-feat-brad-haas/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$28.30"
+  },
+  "https://www.jacklondonrevue.com/tm-event/the-sean-holmes-band/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$26.24–$206.49"
+  },
+  "https://www.jacklondonrevue.com/tm-event/tinsley-ellis/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$31.39–$237.39"
+  },
+  "https://www.jacklondonrevue.com/tm-event/vincen-garcia/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$31.39–$237.39"
+  },
+  "https://www.mcmenamins.com/events/278563-tanael-joachim": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.mcmenamins.com/events/278879-new-years-eve-with-garcia-birthday-band": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.mcmenamins.com/events/279123-alex-sampson": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.mcmenamins.com/events/279124-keo": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.mcmenamins.com/events/279176-biamp-portland-jazz-festival-presented-by-pdx-jazz-stumptown-sirens-jazz-orchestra": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.mcmenamins.com/events/279388-44phantom": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.mcmenamins.com/events/279396-victoryland": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.mcmenamins.com/events/279408-sarah-julia": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.mcmenamins.com/events/279440-alt-bloom": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.mcmenamins.com/events/279997-grieves": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.mcmenamins.com/events/280042-the-backfires": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.mcmenamins.com/events/280292-whole-lotta-love-burlesque-tribute-to-led-zeppelin": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.mcmenamins.com/events/280476-the-garcia-project": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.mcmenamins.com/events/280680-indie-rock-night-a-fundraiser-for-pirc": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.mcmenamins.com/events/280984-jakki-and-the-pink-smudge-with-fatal-femmes": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.mcmenamins.com/events/280985-bachapalooza-2027": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.mcmenamins.com/events/280996-under-the-rug": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.mcmenamins.com/events/281042-wanted-the-outlaws": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.mcmenamins.com/events/281104-stop-making-sense": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$10"
+  },
+  "https://www.mcmenamins.com/events/281106-purple-rain": {
+   "checked": "2026-12-25",
+   "movie": true,
+   "price": "$10"
+  },
+  "https://www.startheaterportland.com/tm-event/actors/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$30.36"
+  },
+  "https://www.startheaterportland.com/tm-event/amanti/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$45.00–$100.00"
+  },
+  "https://www.startheaterportland.com/tm-event/beach-weather/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$32.42"
+  },
+  "https://www.startheaterportland.com/tm-event/butcher-brown/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$37.57"
+  },
+  "https://www.startheaterportland.com/tm-event/caiola/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$35.00"
+  },
+  "https://www.startheaterportland.com/tm-event/charlie-hunter-ella-feingold/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$37.57"
+  },
+  "https://www.startheaterportland.com/tm-event/chervonas-20th-anniversary-old-new-year/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$44.78–$420.73"
+  },
+  "https://www.startheaterportland.com/tm-event/church-of-hive-2/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$6.20"
+  },
+  "https://www.startheaterportland.com/tm-event/church-of-hive-3/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$6.20"
+  },
+  "https://www.startheaterportland.com/tm-event/church-of-hive-4/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$6.20"
+  },
+  "https://www.startheaterportland.com/tm-event/church-of-hive/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$6.20"
+  },
+  "https://www.startheaterportland.com/tm-event/ebk-young-joc/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$23.15–$84.95"
+  },
+  "https://www.startheaterportland.com/tm-event/flirt-season-starring-cuuhraig/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$41.69–$46.84"
+  },
+  "https://www.startheaterportland.com/tm-event/forager/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$27.27"
+  },
+  "https://www.startheaterportland.com/tm-event/forever-grey-ssleeping-desiress/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$27.27"
+  },
+  "https://www.startheaterportland.com/tm-event/girl-ultra/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$31.39"
+  },
+  "https://www.startheaterportland.com/tm-event/glow-job-2027-glow-hard-or-glow-home-night-1/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$51.99"
+  },
+  "https://www.startheaterportland.com/tm-event/glow-job-2027-glow-hard-or-glow-home-night-2/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$59.20"
+  },
+  "https://www.startheaterportland.com/tm-event/gyedu-bley-ambolley/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$32.42"
+  },
+  "https://www.startheaterportland.com/tm-event/hans-williams/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$30.36"
+  },
+  "https://www.startheaterportland.com/tm-event/haunt-me-with-midi-memory-stare-away/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$27.27"
+  },
+  "https://www.startheaterportland.com/tm-event/headless-horseman-cervello-elettronico/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$32.42"
+  },
+  "https://www.startheaterportland.com/tm-event/honeydrome-dopamean-earkiller-redfishbluefish/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.startheaterportland.com/tm-event/horse-lords-mariam-rezaei/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$32.42"
+  },
+  "https://www.startheaterportland.com/tm-event/jerry-joseph/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$25.21"
+  },
+  "https://www.startheaterportland.com/tm-event/jose-james-sings-sinatra-2/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$37.57"
+  },
+  "https://www.startheaterportland.com/tm-event/kashd-out-w-cydeways/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$32.42"
+  },
+  "https://www.startheaterportland.com/tm-event/last-exit-for-the-lost-a-tribute-to-fields-of-the-nephilim/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$25.21"
+  },
+  "https://www.startheaterportland.com/tm-event/life-of-agony-performing-songs-from-river-runs-red-ugly-with-murphys-law-guest/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$40.15"
+  },
+  "https://www.startheaterportland.com/tm-event/lizzy-and-the-triggermen-a-night-of-resistance-swing/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$35.51–$45.81"
+  },
+  "https://www.startheaterportland.com/tm-event/lydia-lunch/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$22.12"
+  },
+  "https://www.startheaterportland.com/tm-event/midwinter-indulgence/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$30.36–$179.71"
+  },
+  "https://www.startheaterportland.com/tm-event/mother-nye-drag-extravaganza-starring-raja/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$31.39–$51.99"
+  },
+  "https://www.startheaterportland.com/tm-event/nb-ridaz/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$33.45–$90.10"
+  },
+  "https://www.startheaterportland.com/tm-event/neros-day-at-disneyland/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$27.27–$32.42"
+  },
+  "https://www.startheaterportland.com/tm-event/nervosa-with-castrator-anger-within/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$32.42"
+  },
+  "https://www.startheaterportland.com/tm-event/okonski/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$33.45"
+  },
+  "https://www.startheaterportland.com/tm-event/reverend-horton-heat-with-special-guest/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$12.88–$55.60"
+  },
+  "https://www.startheaterportland.com/tm-event/shabaka/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$37.57"
+  },
+  "https://www.startheaterportland.com/tm-event/sml-night-1/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$45.55"
+  },
+  "https://www.startheaterportland.com/tm-event/sml-night-2/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$45.55"
+  },
+  "https://www.startheaterportland.com/tm-event/sungazer/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$37.57"
+  },
+  "https://www.startheaterportland.com/tm-event/tdj/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$32.42–$37.57"
+  },
+  "https://www.startheaterportland.com/tm-event/the-liminanas-with-native-sun/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$35.51"
+  },
+  "https://www.startheaterportland.com/tm-event/ultra-hive/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.startheaterportland.com/tm-event/unto-others-with-pallbearer-wayfarer-saidan/": {
+   "checked": "2026-12-25",
+   "movie": false,
+   "price": "$32.42"
+  }
+ }
+}
