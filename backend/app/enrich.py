@@ -54,7 +54,7 @@ _KEYWORDS = [  # checked first: these titles describe a night, not a band
     ("Open Mic", r"open mic"),
     ("Burlesque & Drag", r"burlesque|burly|drag|cabaret"),
     ("Tribute & Covers", r"tribute|covers?\b|experience\b"),
-    ("Dance / DJ", r"\bdj\b|\bdjs\b|dance|rave|disco|emo nite|club night|party|\bball\b"),
+    ("Dance / DJ", r"\bdj\b|\bdjs\b|dance|\brave\b|disco(~| party| night| spa)|emo nite|club night|party|\bball\b"),
     ("Jazz & Blues", r"\bjazz\b|\bblues\b"),
     ("Metal", r"\bmetal\b"),
     ("Punk", r"\bpunk\b"),
@@ -85,7 +85,7 @@ def headliner(title: str) -> str | None:
     t = re.split(r"\s+(?:w/|with\b|feat\.?|ft\.|featuring\b|\+|//|\||–|—|-)\s*|\s*[:(\[,]", t, maxsplit=1, flags=re.I)[0]
     t = t.strip(" .!*\"'")
     if not t or len(t) > 45 or re.search(
-            r"karaoke|open mic|\bnight\b|party|\bdj\b|disco|dance|rave|happy hour|burlesque|tribute|festival|\bfest\b|\bnye\b|new year|trivia", t, re.I):
+            r"karaoke|open mic|\bnight\b|party|\bdj\b|disco(~| party| night)|dance (party|night)|\brave\b|happy hour|burlesque|tribute|festival|\bfest\b|\bnye\b|new year|trivia", t, re.I):
         return None
     return t
 
