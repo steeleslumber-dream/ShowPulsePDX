@@ -1,0 +1,79 @@
+name: Update and publish
+
+on:
+  schedule:
+    - cron: "17 13 * * *"   # daily, about 5am in Portland
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      post_url:    { description: "Add a post: its link (leave blank to scrape venues)", required: false }
+      caption:     { description: "Post caption", required: false }
+      account:     { description: "Venue name or account", required: false }
+      image_url:   { description: "Flyer image URL", required: false }
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.13" }
+
+      - name: Test
+        run: |
+          pip install -r backend/requirements.txt
+          cd backend && python -m pytest -q
+
+      - name: Scrape venues
+        if: github.event_name != 'push' && !inputs.post_url
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          pip install playwright && playwright install --with-deps chromium
+          cd backend && python export.py
+
+      - name: Add social post
+        if: inputs.post_url
+        env:   # passed as variables, never pasted into the script
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          POST_URL: ${{ inputs.post_url }}
+          POST_CAPTION: ${{ inputs.caption }}
+          POST_ACCOUNT: ${{ inputs.account }}
+          POST_IMAGE_URL: ${{ inputs.image_url }}
+        run: cd backend && python export.py --post
+
+      - name: Save data
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/events.json
+          git diff --cached --quiet || { git commit -m "Update shows" && git pull --rebase && git push; }
+
+      - uses: actions/setup-node@v7
+        with: { node-version: 24 }
+      - name: Build site
+        env:
+          VITE_STATIC: "1"
+        run: |
+          mkdir -p frontend/public/data && cp data/events.json frontend/public/data/
+          cd frontend && npm ci && npm run build
+
+      - uses: actions/upload-pages-artifact@v4
+        with: { path: frontend/dist }
+      - id: deploy
+        uses: actions/deploy-pages@v4
