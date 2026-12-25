@@ -1,7 +1,7 @@
 """Scraper adapters. Each returns a list of EventIn-shaped dicts for one venue.
 
-Order tried: schema.org JSON-LD (free, exact) -> LLM reading the page text (needs ANTHROPIC_API_KEY).
-To add a site-specific adapter, write `def mine(venue, html) -> list[dict]` and put it in CUSTOM.
+Order tried: the venue's reader in sites.py, or schema.org JSON-LD (both free) -> LLM reading the page
+text, only if those find nothing and ANTHROPIC_API_KEY is set.
 """
 import json
 import re
@@ -15,6 +15,7 @@ from bs4 import BeautifulSoup
 from ..config import PACIFIC
 from ..llm import parse_social_post
 from ..venues import Venue
+from . import sites
 
 USER_AGENT = "PDXShowPulse/1.0 (personal show calendar)"
 
@@ -118,14 +119,17 @@ def parse_with_llm(venue: Venue, html: str) -> list[dict]:
     return events
 
 
-CUSTOM: dict = {}  # venue_id -> parser function
-
-
 def scrape(venue: Venue, render: bool = False, use_llm: bool = True) -> list[dict]:
     html = fetch(venue.calendar_url, render)
-    if venue.id in CUSTOM:
-        return CUSTOM[venue.id](venue, html)
-    events = parse_jsonld(venue, html)
-    if not events and use_llm:
+    if venue.id in sites.READERS:
+        events = sites.read(venue, html)
+        for url in sites.next_pages(venue, html):
+            try:
+                events += sites.read(venue, fetch(url))
+            except (httpx.HTTPError, PermissionError):
+                break  # keep what the earlier pages gave
+    else:
+        events = parse_jsonld(venue, html)
+    if not events and use_llm:  # site changed, or no reader: optional paid fallback
         events = parse_with_llm(venue, html)
     return events

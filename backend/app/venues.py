@@ -16,8 +16,8 @@ class Venue:
 VENUES: tuple[Venue, ...] = (
     Venue("mississippi-studios", "Mississippi Studios", "https://www.mississippistudios.com/", ("mississippistudios",)),
     Venue("polaris-hall", "Polaris Hall", "https://www.polarishall.com/", ("polarishall",)),
-    Venue("hawthorne-theatre", "Hawthorne Theatre", "https://hawthornetheatre.com/", ("hawthorne theater", "hawthornetheatre")),
-    Venue("wonder-ballroom", "Wonder Ballroom", "https://www.wonderballroom.com/", ("wonderballroom",)),
+    Venue("hawthorne-theatre", "Hawthorne Theatre", "https://hawthornetheatre.com/events/", ("hawthorne theater", "hawthornetheatre")),
+    Venue("wonder-ballroom", "Wonder Ballroom", "https://wonderballroom.com/events/", ("wonderballroom",)),
     Venue("revolution-hall", "Revolution Hall", "https://www.revolutionhall.com/", ("rev hall", "revolutionhall", "show bar at revolution hall")),
     Venue("the-get-down", "The Get Down", "https://thegetdownpdx.com/calendar", ("get down", "thegetdownpdx", "the get down pdx")),
     Venue("twilight-cafe", "Twilight Cafe & Bar", "https://www.twilightcafeandbar.com/", ("twilight cafe", "twilight cafe and bar", "the twilight")),
@@ -29,7 +29,7 @@ VENUES: tuple[Venue, ...] = (
     Venue("crystal-ballroom", "McMenamins Crystal Ballroom", "https://www.crystalballroompdx.com/", ("crystal ballroom",)),
     Venue("jack-london-revue", "The Jack London Revue", "https://www.jacklondonrevue.com/", ("jack london revue", "jack london")),
     Venue("aladdin-theater", "Aladdin Theater", "https://www.aladdin-theater.com/", ("aladdin theatre", "aladdin")),
-    Venue("blackwater-bar", "Blackwater Bar", "https://blackwaterpdx.com/", ("black water", "black water bar", "blackwater", "blackwaterpdx")),
+    Venue("blackwater-bar", "Blackwater Bar", "https://bar.blackwaterpdx.com/", ("black water", "black water bar", "blackwater", "blackwaterpdx")),
 )
 
 VENUES_BY_ID = {v.id: v for v in VENUES}

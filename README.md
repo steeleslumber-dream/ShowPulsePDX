@@ -9,7 +9,7 @@ Actions scrapes daily and Pages serves the result. No server or database.
    `.github` folder is included).
 2. Settings > Pages > Source: **GitHub Actions**.
 3. Optional, billed by Anthropic: Settings > Secrets and variables > Actions, add `ANTHROPIC_API_KEY`.
-   Without it only calendars with schema.org data are read, and posts can't be added.
+   The venue calendars are read without it; it is only needed to add posts and as a fallback.
 4. Actions > **Update and publish** > Run workflow. The run summary lists what each venue returned.
 
 To add an Instagram post, run the same workflow and fill in its link, caption and flyer URL.
@@ -40,8 +40,8 @@ Tests: `cd backend && python -m pytest`.
 Each venue page is read as schema.org JSON-LD, falling back to the LLM (which costs API credit).
 **They have not been run against the live sites.** On first run, dry-run each venue and check the
 output against its site. Fix URLs in `app/venues.py`; use `--render` for JavaScript calendars
-(`pip install playwright && playwright install chromium`); or add a parser to `CUSTOM` in
-`app/scrapers/base.py`. Paginated calendars only yield their first page. Check each site's terms.
+(`pip install playwright && playwright install chromium`); or add a parser to `READERS` in
+`app/scrapers/sites.py`. Paginated calendars only yield their first page. Check each site's terms.
 To keep it fresh, run the command daily with cron or your host's scheduler.
 
 **JSON API**
