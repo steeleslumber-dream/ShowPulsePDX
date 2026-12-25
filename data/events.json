@@ -1,1 +1,549 @@
-{"updated_at":null,"events":[]}
+{
+ "updated_at": "2026-12-25T05:07:25+00:00",
+ "events": [
+  {
+   "dedup_key": "twilight-cafe|2026-12-31|understatementoftheyearanyepoppunkdanceparty",
+   "venue_id": "twilight-cafe",
+   "title": "Understatement of the Year (Pop-Punk Covers)-A NYE Pop-Punk Dance Party!",
+   "date": "2026-12-31",
+   "time": null,
+   "price": "$15.51",
+   "age_limit": "21+ Ages",
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.twilightcafeandbar.com/",
+   "source_urls": [
+    "https://www.twilightcafeandbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "the-get-down|2027-01-01|djbrownie",
+   "venue_id": "the-get-down",
+   "title": "DJ Brownie (of The Disco Biscuits)",
+   "date": "2027-01-01",
+   "time": "23:00",
+   "price": "$17",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://thegetdownpdx.com/calendar",
+   "source_urls": [
+    "https://thegetdownpdx.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "twilight-cafe|2027-01-03|conjurer",
+   "venue_id": "twilight-cafe",
+   "title": "Conjurer w/ Armed for Apocalypse & Guest",
+   "date": "2027-01-03",
+   "time": null,
+   "price": null,
+   "age_limit": "All Ages",
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.twilightcafeandbar.com/",
+   "source_urls": [
+    "https://www.twilightcafeandbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "twilight-cafe|2027-01-05|twilightopenmicnighthostedbyjessbushnell",
+   "venue_id": "twilight-cafe",
+   "title": "Twilight Open Mic Night-Hosted by Jess Bushnell",
+   "date": "2027-01-05",
+   "time": null,
+   "price": null,
+   "age_limit": "21+ Ages",
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.twilightcafeandbar.com/",
+   "source_urls": [
+    "https://www.twilightcafeandbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "twilight-cafe|2027-01-06|wickedwednesday",
+   "venue_id": "twilight-cafe",
+   "title": "Wicked Wednesday w/ DJ Barbie Saint & DJ Speedo",
+   "date": "2027-01-06",
+   "time": null,
+   "price": null,
+   "age_limit": "21+ Ages",
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.twilightcafeandbar.com/",
+   "source_urls": [
+    "https://www.twilightcafeandbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "the-get-down|2027-01-09|eldridgegravyandthecourtsupreme",
+   "venue_id": "the-get-down",
+   "title": "Eldridge Gravy & the Court Supreme",
+   "date": "2027-01-09",
+   "time": "20:00",
+   "price": "$20",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://thegetdownpdx.com/calendar",
+   "source_urls": [
+    "https://thegetdownpdx.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "twilight-cafe|2027-01-09|cumbianight",
+   "venue_id": "twilight-cafe",
+   "title": "Cumbia Night!!!",
+   "date": "2027-01-09",
+   "time": null,
+   "price": null,
+   "age_limit": "21+ Ages",
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.twilightcafeandbar.com/",
+   "source_urls": [
+    "https://www.twilightcafeandbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "the-get-down|2027-01-13|4x20scomedyshow",
+   "venue_id": "the-get-down",
+   "title": "The 4 x 20s Comedy Show (seated show)",
+   "date": "2027-01-13",
+   "time": "19:30",
+   "price": "$12.06",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://thegetdownpdx.com/calendar",
+   "source_urls": [
+    "https://thegetdownpdx.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "the-get-down|2027-01-14|zanethomasrecordsaspecial",
+   "venue_id": "the-get-down",
+   "title": "Zane Thomas Records a Special",
+   "date": "2027-01-14",
+   "time": "18:00",
+   "price": "$20",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://thegetdownpdx.com/calendar",
+   "source_urls": [
+    "https://thegetdownpdx.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "the-get-down|2027-01-15|onewayout",
+   "venue_id": "the-get-down",
+   "title": "One Way Out",
+   "date": "2027-01-15",
+   "time": "20:00",
+   "price": "$15",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://thegetdownpdx.com/calendar",
+   "source_urls": [
+    "https://thegetdownpdx.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "the-get-down|2027-01-16|danny",
+   "venue_id": "the-get-down",
+   "title": "D A N N Y",
+   "date": "2027-01-16",
+   "time": "21:00",
+   "price": "$23",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://thegetdownpdx.com/calendar",
+   "source_urls": [
+    "https://thegetdownpdx.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "the-get-down|2027-01-22|freewheneverandmidpak",
+   "venue_id": "the-get-down",
+   "title": "Free Whenever & Midpak",
+   "date": "2027-01-22",
+   "time": "20:00",
+   "price": "$15",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://thegetdownpdx.com/calendar",
+   "source_urls": [
+    "https://thegetdownpdx.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "the-get-down|2027-01-23|comebacktoearthmacmillerlivebandtribute",
+   "venue_id": "the-get-down",
+   "title": "Come Back To Earth: Mac Miller Live Band Tribute",
+   "date": "2027-01-23",
+   "time": "20:30",
+   "price": "$23",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://thegetdownpdx.com/calendar",
+   "source_urls": [
+    "https://thegetdownpdx.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "the-get-down|2027-01-28|champagnebubblebath",
+   "venue_id": "the-get-down",
+   "title": "Champagne Bubblebath",
+   "date": "2027-01-28",
+   "time": "20:00",
+   "price": "$20",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://thegetdownpdx.com/calendar",
+   "source_urls": [
+    "https://thegetdownpdx.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "twilight-cafe|2027-01-28|shanea",
+   "venue_id": "twilight-cafe",
+   "title": "Shanea w/ Cooler King, Scratching Tongues, Poptimism",
+   "date": "2027-01-28",
+   "time": null,
+   "price": "$13.39",
+   "age_limit": "21+ Ages",
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.twilightcafeandbar.com/",
+   "source_urls": [
+    "https://www.twilightcafeandbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "the-get-down|2027-01-29|spongesandskiitour",
+   "venue_id": "the-get-down",
+   "title": "The Sponges & SkiiTour",
+   "date": "2027-01-29",
+   "time": "21:00",
+   "price": "$28",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://thegetdownpdx.com/calendar",
+   "source_urls": [
+    "https://thegetdownpdx.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "the-get-down|2027-01-31|talibkweli",
+   "venue_id": "the-get-down",
+   "title": "Talib Kweli",
+   "date": "2027-01-31",
+   "time": "20:00",
+   "price": "$40",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://thegetdownpdx.com/calendar",
+   "source_urls": [
+    "https://thegetdownpdx.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "the-get-down|2027-02-03|honeybear",
+   "venue_id": "the-get-down",
+   "title": "Honeybear",
+   "date": "2027-02-03",
+   "time": "20:00",
+   "price": "$20",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://thegetdownpdx.com/calendar",
+   "source_urls": [
+    "https://thegetdownpdx.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "the-get-down|2027-02-04|santiandtugce",
+   "venue_id": "the-get-down",
+   "title": "Santi & Tuğçe",
+   "date": "2027-02-04",
+   "time": "20:00",
+   "price": "$20",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://thegetdownpdx.com/calendar",
+   "source_urls": [
+    "https://thegetdownpdx.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "the-get-down|2027-02-05|northmississippiallstars",
+   "venue_id": "the-get-down",
+   "title": "North Mississippi Allstars",
+   "date": "2027-02-05",
+   "time": "20:00",
+   "price": "$32",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://thegetdownpdx.com/calendar",
+   "source_urls": [
+    "https://thegetdownpdx.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "the-get-down|2027-02-06|dumbnathanfielderrave",
+   "venue_id": "the-get-down",
+   "title": "\"Dumb\" Nathan Fielder Rave",
+   "date": "2027-02-06",
+   "time": "22:00",
+   "price": "$15",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://thegetdownpdx.com/calendar",
+   "source_urls": [
+    "https://thegetdownpdx.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "the-get-down|2027-02-11|sideboob",
+   "venue_id": "the-get-down",
+   "title": "Sideboob (Night 1 - All Ages)",
+   "date": "2027-02-11",
+   "time": "19:00",
+   "price": "$30",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://thegetdownpdx.com/calendar",
+   "source_urls": [
+    "https://thegetdownpdx.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "the-get-down|2027-02-12|sideboob",
+   "venue_id": "the-get-down",
+   "title": "Sideboob (Night 2 - 21+)",
+   "date": "2027-02-12",
+   "time": "21:00",
+   "price": "$30",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://thegetdownpdx.com/calendar",
+   "source_urls": [
+    "https://thegetdownpdx.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "twilight-cafe|2027-02-13|scottpilgrimvsthedanceflooranightofdancepunkelectroclashindietronic",
+   "venue_id": "twilight-cafe",
+   "title": "Scott Pilgrim vs. The Dance Floor-A night of Dance-Punk, Electroclash, Indietronic",
+   "date": "2027-02-13",
+   "time": null,
+   "price": "$10.20",
+   "age_limit": "21+ Ages",
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.twilightcafeandbar.com/",
+   "source_urls": [
+    "https://www.twilightcafeandbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "twilight-cafe|2027-02-17|ebenezerandthescrooges",
+   "venue_id": "twilight-cafe",
+   "title": "Ebenezer & The Scrooges w/ Jeshua Marshal, BAE",
+   "date": "2027-02-17",
+   "time": null,
+   "price": null,
+   "age_limit": "21+ Ages",
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.twilightcafeandbar.com/",
+   "source_urls": [
+    "https://www.twilightcafeandbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "the-get-down|2027-02-19|superfuture",
+   "venue_id": "the-get-down",
+   "title": "Super Future (Night 1)",
+   "date": "2027-02-19",
+   "time": "21:00",
+   "price": "$25",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://thegetdownpdx.com/calendar",
+   "source_urls": [
+    "https://thegetdownpdx.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "the-get-down|2027-02-25|youshouldbedancingbeegeestribute",
+   "venue_id": "the-get-down",
+   "title": "You Should Be Dancing - Bee Gees Tribute",
+   "date": "2027-02-25",
+   "time": "19:30",
+   "price": "$30",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://thegetdownpdx.com/calendar",
+   "source_urls": [
+    "https://thegetdownpdx.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "the-get-down|2027-02-27|onhell",
+   "venue_id": "the-get-down",
+   "title": "ONHELL + Friends Throw a Party",
+   "date": "2027-02-27",
+   "time": "21:00",
+   "price": "$22",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://thegetdownpdx.com/calendar",
+   "source_urls": [
+    "https://thegetdownpdx.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "the-get-down|2027-03-02|duskdept",
+   "venue_id": "the-get-down",
+   "title": "Dusk Dept.",
+   "date": "2027-03-02",
+   "time": "20:00",
+   "price": "$10",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://thegetdownpdx.com/calendar",
+   "source_urls": [
+    "https://thegetdownpdx.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "the-get-down|2027-03-25|dogpark",
+   "venue_id": "the-get-down",
+   "title": "Dogpark",
+   "date": "2027-03-25",
+   "time": "20:00",
+   "price": "$23",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://thegetdownpdx.com/calendar",
+   "source_urls": [
+    "https://thegetdownpdx.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "the-get-down|2027-04-02|babesincanyonwhispersandechoestour",
+   "venue_id": "the-get-down",
+   "title": "Babes In Canyon - Whispers & Echoes Tour",
+   "date": "2027-04-02",
+   "time": "20:00",
+   "price": "$25",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://thegetdownpdx.com/calendar",
+   "source_urls": [
+    "https://thegetdownpdx.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "the-get-down|2027-04-08|floozies",
+   "venue_id": "the-get-down",
+   "title": "The Floozies (Night 1)",
+   "date": "2027-04-08",
+   "time": "21:00",
+   "price": "$30",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://thegetdownpdx.com/calendar",
+   "source_urls": [
+    "https://thegetdownpdx.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "twilight-cafe|2027-04-24|transpanic",
+   "venue_id": "twilight-cafe",
+   "title": "Trans Panic w/ Lizz Shine & The HRT, Juliet & the East",
+   "date": "2027-04-24",
+   "time": null,
+   "price": "$15.51",
+   "age_limit": "21+ Ages",
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.twilightcafeandbar.com/",
+   "source_urls": [
+    "https://www.twilightcafeandbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "the-get-down|2027-04-29|henge",
+   "venue_id": "the-get-down",
+   "title": "HENGE (Night 1)",
+   "date": "2027-04-29",
+   "time": "20:00",
+   "price": "$25",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://thegetdownpdx.com/calendar",
+   "source_urls": [
+    "https://thegetdownpdx.com/calendar"
+   ],
+   "is_demo": false
+  }
+ ]
+}
