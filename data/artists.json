@@ -329,11 +329,6 @@
   "artist": "Steam Powered Giraffe",
   "genre": "Pop"
  },
- "blackwater-bar|2026-12-24|buriedalivepunk": {
-  "apple": null,
-  "artist": null,
-  "genre": "Dance / DJ"
- },
  "blackwater-bar|2026-12-25|lastfridayhappyhourdjparty": {
   "apple": null,
   "artist": null,
@@ -355,6 +350,11 @@
   "genre": "Dance / DJ"
  },
  "blackwater-bar|2027-01-14|buriedalivepunk": {
+  "apple": null,
+  "artist": null,
+  "genre": "Dance / DJ"
+ },
+ "blackwater-bar|2027-01-17|reggaenightdjs3rdsundays": {
   "apple": null,
   "artist": null,
   "genre": "Dance / DJ"
@@ -648,6 +648,11 @@
   "apple": "https://music.apple.com/us/artist/chronic-illness/1606481739",
   "artist": "CHRONIC ILLNESS",
   "genre": "Metal"
+ },
+ "dantes|2027-01-03|arthurbuezofollowedbysinfernocabaret": {
+  "apple": null,
+  "artist": null,
+  "genre": "Burlesque & Drag"
  },
  "dantes|2027-01-07|dalaran": {
   "apple": "https://music.apple.com/us/artist/dalaran/1878854941",
@@ -1647,6 +1652,11 @@
  "jack-london-revue|2027-03-04|chuckisraelsjazzorchjazztitanthursdays": {
   "apple": null,
   "artist": "CHUCK ISRAELS JAZZ ORCH",
+  "genre": "Jazz & Blues"
+ },
+ "jack-london-revue|2027-03-05|kneebodyearlyshow": {
+  "apple": "https://music.apple.com/us/artist/kneebody/54832380",
+  "artist": "Kneebody",
   "genre": "Jazz & Blues"
  },
  "jack-london-revue|2027-03-05|kneebodylateshow": {
@@ -2899,6 +2909,11 @@
   "artist": "Shanea",
   "genre": "Pop"
  },
+ "twilight-cafe|2027-02-12|benefitforbayanpeacemission": {
+  "apple": null,
+  "artist": "Benefit for BAYAN Peace Mission",
+  "genre": null
+ },
  "twilight-cafe|2027-02-13|scottpilgrimvsthedanceflooranightofdancepunkelectroclashindietronic": {
   "apple": null,
   "artist": null,
@@ -2907,6 +2922,11 @@
  "twilight-cafe|2027-02-17|ebenezerandthescrooges": {
   "apple": "https://music.apple.com/us/artist/ebenezer-and-the-scrooges/1502853311",
   "artist": "Ebenezer & The Scrooges",
+  "genre": "Rock"
+ },
+ "twilight-cafe|2027-03-18|lesserdemons": {
+  "apple": "https://music.apple.com/us/artist/lesser-demons/1505527051",
+  "artist": "Lesser Demons",
   "genre": "Rock"
  },
  "twilight-cafe|2027-04-24|transpanic": {

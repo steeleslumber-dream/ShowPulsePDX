@@ -172,6 +172,10 @@
    "apple": "https://music.apple.com/us/artist/beach-weather/585770082",
    "genre": "Indie & Alternative"
   },
+  "benefitforbayanpeacemission": {
+   "apple": null,
+   "genre": null
+  },
   "biggandthefunkyfellas": {
    "apple": null,
    "genre": null
@@ -1047,6 +1051,10 @@
   "leomiddea": {
    "apple": "https://music.apple.com/us/artist/leo-middea/980727000",
    "genre": null
+  },
+  "lesserdemons": {
+   "apple": "https://music.apple.com/us/artist/lesser-demons/1505527051",
+   "genre": "Rock"
   },
   "lesslight": {
    "apple": null,
@@ -2347,6 +2355,11 @@
    "checked": "2026-12-25",
    "movie": false,
    "price": "$32.42"
+  },
+  "https://www.danteslive.com/tm-event/arthur-buezo-followed-by-sinferno-cabaret/": {
+   "checked": "2026-12-26",
+   "movie": false,
+   "price": "$21.09"
   },
   "https://www.danteslive.com/tm-event/baz-moto-followed-by-sinferbno-cabaret/": {
    "checked": "2026-12-25",

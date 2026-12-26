@@ -1,22 +1,6 @@
 {
- "updated_at": "2026-12-25T19:21:49+00:00",
+ "updated_at": "2026-12-26T13:52:23+00:00",
  "events": [
-  {
-   "dedup_key": "blackwater-bar|2026-12-24|buriedalivepunk",
-   "venue_id": "blackwater-bar",
-   "title": "BURIED ALIVE : PUNK + METAL THURSDAYS W/ DJ KEET BEAT & DJ SHANE DAMAGE",
-   "date": "2026-12-24",
-   "time": null,
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://bar.blackwaterpdx.com/",
-   "source_urls": [
-    "https://bar.blackwaterpdx.com/"
-   ],
-   "is_demo": false
-  },
   {
    "dedup_key": "jack-london-revue|2026-12-25|silentnightnaughtynightholidayburlesque",
    "venue_id": "jack-london-revue",
@@ -818,6 +802,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "dantes|2027-01-03|arthurbuezofollowedbysinfernocabaret",
+   "venue_id": "dantes",
+   "title": "ARTHUR BUEZO followed by Sinferno Cabaret",
+   "date": "2027-01-03",
+   "time": "20:30",
+   "price": "$21.09",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.danteslive.com/tm-event/arthur-buezo-followed-by-sinferno-cabaret/",
+   "source_urls": [
+    "https://www.danteslive.com/tm-event/arthur-buezo-followed-by-sinferno-cabaret/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "star-theater|2027-01-03|churchofhive",
    "venue_id": "star-theater",
    "title": "CHURCH OF HIVE",
@@ -978,22 +978,6 @@
    "is_demo": false
   },
   {
-   "dedup_key": "dantes|2027-01-07|dalaran",
-   "venue_id": "dantes",
-   "title": "DALARAN with Stunt Drummer, The Misery Science, & The Grenades&",
-   "date": "2027-01-07",
-   "time": "20:00",
-   "price": "$17.00",
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.danteslive.com/tm-event/dalaran-with-stunt-drummer-the-misery-science-the-grenades/",
-   "source_urls": [
-    "https://www.danteslive.com/tm-event/dalaran-with-stunt-drummer-the-misery-science-the-grenades/"
-   ],
-   "is_demo": false
-  },
-  {
    "dedup_key": "mississippi-studios|2027-01-07|jacquelinehyde",
    "venue_id": "mississippi-studios",
    "title": "Jacqueline Hyde (EP Release)",
@@ -1006,6 +990,22 @@
    "source_url": "https://www.etix.com/ticket/p/59417770/jacqueline-hyde-ep-release-portland-mississippi-studios",
    "source_urls": [
     "https://www.etix.com/ticket/p/59417770/jacqueline-hyde-ep-release-portland-mississippi-studios"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "dantes|2027-01-07|dalaran",
+   "venue_id": "dantes",
+   "title": "DALARAN with Stunt Drummer, & The Misery Science",
+   "date": "2027-01-07",
+   "time": "20:30",
+   "price": "$17.00",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.danteslive.com/tm-event/dalaran-with-stunt-drummer-the-misery-science-the-grenades/",
+   "source_urls": [
+    "https://www.danteslive.com/tm-event/dalaran-with-stunt-drummer-the-misery-science-the-grenades/"
    ],
    "is_demo": false
   },
@@ -1511,7 +1511,7 @@
    "title": "Zane Thomas Records a Special",
    "date": "2027-01-14",
    "time": "18:00",
-   "price": "$20",
+   "price": "$23",
    "age_limit": null,
    "event_type": "music",
    "source": "website",
@@ -1998,6 +1998,22 @@
    "source_url": "https://www.startheaterportland.com/tm-event/church-of-hive-4/",
    "source_urls": [
     "https://www.startheaterportland.com/tm-event/church-of-hive-4/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "blackwater-bar|2027-01-17|reggaenightdjs3rdsundays",
+   "venue_id": "blackwater-bar",
+   "title": "REGGAE NIGHT DJS : 3RD SUNDAYS",
+   "date": "2027-01-17",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://bar.blackwaterpdx.com/",
+   "source_urls": [
+    "https://bar.blackwaterpdx.com/"
    ],
    "is_demo": false
   },
@@ -4162,6 +4178,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "twilight-cafe|2027-02-12|benefitforbayanpeacemission",
+   "venue_id": "twilight-cafe",
+   "title": "Benefit for BAYAN Peace Mission w/ Scratching Tongues, Cosmic Threats, Hey There",
+   "date": "2027-02-12",
+   "time": null,
+   "price": null,
+   "age_limit": "21+ Ages",
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.twilightcafeandbar.com/",
+   "source_urls": [
+    "https://www.twilightcafeandbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "revolution-hall|2027-02-13|frankiequinonesgoodvibesonlytour",
    "venue_id": "revolution-hall",
    "title": "Frankie Quiñones - Good Vibes Only Tour",
@@ -5716,6 +5748,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "jack-london-revue|2027-03-05|kneebodyearlyshow",
+   "venue_id": "jack-london-revue",
+   "title": "Kneebody – Early Show",
+   "date": "2027-03-05",
+   "time": "19:30",
+   "price": "$40.40–$291.47",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.jacklondonrevue.com/tm-event/kneebody-early-show/",
+   "source_urls": [
+    "https://www.jacklondonrevue.com/tm-event/kneebody-early-show/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "aladdin-theater|2027-03-05|vincentlima",
    "venue_id": "aladdin-theater",
    "title": "Vincent Lima",
@@ -6496,6 +6544,22 @@
    "source_url": "https://wonderballroom.com/event/sophia-stel-the-greatest-tour-of-all-time/wonder-ballroom/portland-oregon/",
    "source_urls": [
     "https://wonderballroom.com/event/sophia-stel-the-greatest-tour-of-all-time/wonder-ballroom/portland-oregon/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "twilight-cafe|2027-03-18|lesserdemons",
+   "venue_id": "twilight-cafe",
+   "title": "Lesser Demons w/ Ray Ramano, Goodtime Cowboy",
+   "date": "2027-03-18",
+   "time": null,
+   "price": "$13.39",
+   "age_limit": "21+ Ages",
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.twilightcafeandbar.com/",
+   "source_urls": [
+    "https://www.twilightcafeandbar.com/"
    ],
    "is_demo": false
   },
