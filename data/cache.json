@@ -1272,6 +1272,10 @@
    "apple": "https://music.apple.com/us/artist/nb-ridaz/66275821",
    "genre": "Hip-Hop & R&B"
   },
+  "neighborhoodbrats": {
+   "apple": "https://music.apple.com/us/artist/neighborhood-brats/428059392",
+   "genre": "Punk"
+  },
   "nerosdayatdisneyland": {
    "apple": "https://music.apple.com/us/artist/neros-day-at-disneyland/213009945",
    "genre": null
@@ -1319,6 +1323,10 @@
   "nothingbutthieves": {
    "apple": "https://music.apple.com/us/artist/nothing-but-thieves/524830875",
    "genre": "Indie & Alternative"
+  },
+  "obedient": {
+   "apple": "https://music.apple.com/us/artist/obedient/1660966812",
+   "genre": "Punk"
   },
   "okonski": {
    "apple": "https://music.apple.com/us/artist/okonski/1653495191",
@@ -1495,6 +1503,10 @@
   "saintlevant": {
    "apple": "https://music.apple.com/us/artist/saint-levant/1592125003",
    "genre": "Hip-Hop & R&B"
+  },
+  "samadams": {
+   "apple": "https://music.apple.com/us/artist/sama-dams/474945570",
+   "genre": "Rock"
   },
   "samburchfield": {
    "apple": "https://music.apple.com/us/artist/sam-burchfield/814526180",
@@ -1763,6 +1775,10 @@
   "undertherug": {
    "apple": "https://music.apple.com/us/artist/under-the-rug/1353163309",
    "genre": "Indie & Alternative"
+  },
+  "unsheathedglory": {
+   "apple": "https://music.apple.com/us/artist/unsheathed-glory/1606807592",
+   "genre": null
   },
   "untoothers": {
    "apple": "https://music.apple.com/us/artist/unto-others/1454443863",

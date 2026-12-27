@@ -1,54 +1,6 @@
 {
- "updated_at": "2026-12-26T13:52:23+00:00",
+ "updated_at": "2026-12-27T13:54:33+00:00",
  "events": [
-  {
-   "dedup_key": "jack-london-revue|2026-12-25|silentnightnaughtynightholidayburlesque",
-   "venue_id": "jack-london-revue",
-   "title": "Silent Night, Naughty Night – Holiday Burlesque",
-   "date": "2026-12-25",
-   "time": "20:00",
-   "price": "$31.39",
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.jacklondonrevue.com/tm-event/silent-night-naughty-night-holiday-burlesque/",
-   "source_urls": [
-    "https://www.jacklondonrevue.com/tm-event/silent-night-naughty-night-holiday-burlesque/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "dantes|2026-12-25|hotwaxdiscoglammetalpunkhiphop",
-   "venue_id": "dantes",
-   "title": "HOTWAX disco~glam~metal~punk~hiphop",
-   "date": "2026-12-25",
-   "time": "23:55",
-   "price": "$2.08",
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop/",
-   "source_urls": [
-    "https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "blackwater-bar|2026-12-25|lastfridayhappyhourdjparty",
-   "venue_id": "blackwater-bar",
-   "title": "LAST FRIDAY HAPPY HOUR DJ PARTY",
-   "date": "2026-12-25",
-   "time": null,
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://bar.blackwaterpdx.com/",
-   "source_urls": [
-    "https://bar.blackwaterpdx.com/"
-   ],
-   "is_demo": false
-  },
   {
    "dedup_key": "jack-london-revue|2026-12-26|holidayhangover",
    "venue_id": "jack-london-revue",
@@ -770,6 +722,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "blackwater-bar|2027-01-02|fakedustlevelverdantforcezerosanity",
+   "venue_id": "blackwater-bar",
+   "title": "FAKE DUST / LEVEL / VERDANT FORCE / ZERO SANITY",
+   "date": "2027-01-02",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://bar.blackwaterpdx.com/",
+   "source_urls": [
+    "https://bar.blackwaterpdx.com/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "high-water-mark|2027-01-02|fixintodie",
    "venue_id": "high-water-mark",
    "title": "FIXIN TO DIE",
@@ -846,6 +814,22 @@
    "source_url": "https://www.twilightcafeandbar.com/",
    "source_urls": [
     "https://www.twilightcafeandbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "blackwater-bar|2027-01-03|obedientfopomiraclemax",
+   "venue_id": "blackwater-bar",
+   "title": "OBEDIENT // FO/PO // MIRACLE MAX",
+   "date": "2027-01-03",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://bar.blackwaterpdx.com/",
+   "source_urls": [
+    "https://bar.blackwaterpdx.com/"
    ],
    "is_demo": false
   },
@@ -1122,6 +1106,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "blackwater-bar|2027-01-08|neighborhoodbratssweatsneerbrutepauses",
+   "venue_id": "blackwater-bar",
+   "title": "NEIGHBORHOOD BRATS (CA) / SWEAT (CA)  / SNEER BRUTE / PAUSES",
+   "date": "2027-01-08",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://bar.blackwaterpdx.com/",
+   "source_urls": [
+    "https://bar.blackwaterpdx.com/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "holocene|2027-01-09|rhythmisadanceranearlyevening90sdancepartyhostedbysnap",
    "venue_id": "holocene",
    "title": "RHYTHM IS A DANCER: An early evening 90s Dance Party hosted by SNAP!",
@@ -1358,6 +1358,22 @@
    "source_url": "https://www.highwatermarklounge.com/",
    "source_urls": [
     "https://www.highwatermarklounge.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "blackwater-bar|2027-01-09|unsheathedglorytalesfromtheoldgrove",
+   "venue_id": "blackwater-bar",
+   "title": "UNSHEATHED GLORY (MA) / TALES FROM THE OLD GROVE W/ MOSSY OUBILETTE / MOSS HELM / CURSE JAR + SOUNDSCAPES BY MALFET",
+   "date": "2027-01-09",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://bar.blackwaterpdx.com/",
+   "source_urls": [
+    "https://bar.blackwaterpdx.com/"
    ],
    "is_demo": false
   },
@@ -3250,6 +3266,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "mississippi-studios|2027-01-31|samadams",
+   "venue_id": "mississippi-studios",
+   "title": "Sama Dams",
+   "date": "2027-01-31",
+   "time": "20:00",
+   "price": null,
+   "age_limit": "Ages 21 and up",
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.etix.com/ticket/p/77003683/sama-dams-portland-mississippi-studios",
+   "source_urls": [
+    "https://www.etix.com/ticket/p/77003683/sama-dams-portland-mississippi-studios"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "the-get-down|2027-01-31|talibkweli",
    "venue_id": "the-get-down",
    "title": "Talib Kweli",
@@ -3508,7 +3540,7 @@
   {
    "dedup_key": "star-theater|2027-02-05|honeydromedopameanearkillerredfishbluefish",
    "venue_id": "star-theater",
-   "title": "Honeydrome, Dopamean, Earkiller, Redfishbluefish",
+   "title": "Honeydrome, DopaMean, Earkiller, RedfishBluefish",
    "date": "2027-02-05",
    "time": "19:00",
    "price": null,

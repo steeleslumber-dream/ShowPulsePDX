@@ -329,11 +329,6 @@
   "artist": "Steam Powered Giraffe",
   "genre": "Pop"
  },
- "blackwater-bar|2026-12-25|lastfridayhappyhourdjparty": {
-  "apple": null,
-  "artist": null,
-  "genre": "Dance / DJ"
- },
  "blackwater-bar|2026-12-26|djsmoothhopperator": {
   "apple": null,
   "artist": null,
@@ -344,10 +339,30 @@
   "artist": null,
   "genre": "Dance / DJ"
  },
+ "blackwater-bar|2027-01-02|fakedustlevelverdantforcezerosanity": {
+  "apple": null,
+  "artist": null,
+  "genre": null
+ },
+ "blackwater-bar|2027-01-03|obedientfopomiraclemax": {
+  "apple": "https://music.apple.com/us/artist/obedient/1660966812",
+  "artist": "OBEDIENT",
+  "genre": "Punk"
+ },
  "blackwater-bar|2027-01-07|buriedalivepunk": {
   "apple": null,
   "artist": null,
   "genre": "Dance / DJ"
+ },
+ "blackwater-bar|2027-01-08|neighborhoodbratssweatsneerbrutepauses": {
+  "apple": "https://music.apple.com/us/artist/neighborhood-brats/428059392",
+  "artist": "NEIGHBORHOOD BRATS",
+  "genre": "Punk"
+ },
+ "blackwater-bar|2027-01-09|unsheathedglorytalesfromtheoldgrove": {
+  "apple": "https://music.apple.com/us/artist/unsheathed-glory/1606807592",
+  "artist": "UNSHEATHED GLORY",
+  "genre": null
  },
  "blackwater-bar|2027-01-14|buriedalivepunk": {
   "apple": null,
@@ -605,11 +620,6 @@
   "genre": "Folk & Country"
  },
  "crystal-ballroom|2027-10-30|27thannualportlanderoticball": {
-  "apple": null,
-  "artist": null,
-  "genre": "Dance / DJ"
- },
- "dantes|2026-12-25|hotwaxdiscoglammetalpunkhiphop": {
   "apple": null,
   "artist": null,
   "genre": "Dance / DJ"
@@ -1404,11 +1414,6 @@
   "artist": "Boogie Belgique",
   "genre": "Electronic"
  },
- "jack-london-revue|2026-12-25|silentnightnaughtynightholidayburlesque": {
-  "apple": null,
-  "artist": null,
-  "genre": "Burlesque & Drag"
- },
  "jack-london-revue|2026-12-26|burlyqrevue": {
   "apple": null,
   "artist": null,
@@ -2148,6 +2153,11 @@
   "apple": "https://music.apple.com/us/artist/cytrus/1462321449",
   "artist": "Cytrus",
   "genre": "Electronic"
+ },
+ "mississippi-studios|2027-01-31|samadams": {
+  "apple": "https://music.apple.com/us/artist/sama-dams/474945570",
+  "artist": "Sama Dams",
+  "genre": "Rock"
  },
  "polaris-hall|2026-12-31|newyearseve": {
   "apple": null,
