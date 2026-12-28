@@ -2,11 +2,12 @@ import { useCallback, useEffect, useState } from 'react'
 import useSaved from './useSaved.js'
 import newSince from './newSince.js'
 import EventList from './components/EventList.jsx'
+import CalendarView from './components/CalendarView.jsx'
 import VenueSheet from './components/VenueSheet.jsx'
 import Brand from './components/Brand.jsx'
 import { getEvents, getVenues } from './api.js'
 
-const WHEN = [['tonight', 'Tonight'], ['weekend', 'This Weekend'], ['all', 'All Upcoming']]
+const WHEN = [['tonight', 'Tonight'], ['weekend', 'Weekend'], ['all', 'Upcoming'], ['calendar', 'Calendar']]
 const TYPES = ['music'] // art tracking is off for now
 
 function load() {
@@ -28,7 +29,8 @@ export default function App() {
   const [newOnly, setNewOnly] = useState(false)
   const [since] = useState(newSince)
   const words = query.toLowerCase().split(/\s+/).filter(Boolean)
-  const anyDate = words.length > 0 || newOnly // search and "Just added" look through every date
+  const calendar = when === 'calendar'
+  const anyDate = calendar || words.length > 0 || newOnly // these look through every date
 
   useEffect(() => {
     try { localStorage.setItem('filters', JSON.stringify({ when, selected })) } catch { /* private mode */ }
@@ -64,6 +66,7 @@ export default function App() {
     const text = `${e.title} ${e.venue}`.toLowerCase()
     return words.every(w => text.includes(w))
   }
+  const View = calendar ? CalendarView : EventList
   const events = data?.events.filter(e => matches(e) && (savedOnly
     ? saved.has(e.id)
     : (!genre || e.genre === genre) && (!newOnly || Date.parse(e.added) > since)))
@@ -73,7 +76,7 @@ export default function App() {
     <div className="mx-auto min-h-dvh max-w-xl pb-16">
       <Brand />
       <header className="sticky top-0 z-10 space-y-3 border-b border-white/10 bg-navy/95 px-4 pb-3 pt-[max(0.75rem,env(safe-area-inset-top))] backdrop-blur">
-        <div className="grid grid-cols-3 gap-1 rounded-xl bg-white/5 p-1" role="group" aria-label="When">
+        <div className="grid grid-cols-4 gap-1 rounded-xl bg-white/5 p-1" role="group" aria-label="When">
           {WHEN.map(([id, label]) => (
             <button key={id} onClick={() => setWhen(id)} aria-pressed={when === id}
               className={`min-h-11 rounded-lg text-sm font-semibold ${when === id ? 'bg-linear-to-r from-pulse-pink to-pulse-cyan text-navy' : 'text-zinc-400'}`}>
@@ -120,7 +123,7 @@ export default function App() {
             Sample data: entries marked DEMO are made up.
           </p>
         )}
-        <EventList events={events} today={data?.today} onReset={reset} saved={saved} onSave={toggleSaved}
+        <View events={events} today={data?.today} onReset={reset} saved={saved} onSave={toggleSaved}
           empty={savedOnly && !saved.size ? 'No saved shows yet. Tap ♡ on a show to keep it here.'
             : newOnly ? 'Nothing new since your last visit. New shows are picked up each morning.' : undefined} />
         {data?.updatedAt && (
