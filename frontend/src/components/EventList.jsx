@@ -27,18 +27,18 @@ function Card({ e, saved, onSave }) {
   const meta = [clock(e.time), e.age_limit].filter(Boolean).join(' · ')
   const links = listenLinks(e)
   return (
-    <li className={`rounded-xl border-l-4 bg-white/5 px-4 py-3 ${art ? 'border-teal-300' : 'border-fuchsia-400'}`}>
+    <li className={`rounded-xl border-l-4 bg-white/5 px-4 py-3 ${art ? 'border-pulse-cyan' : 'border-pulse-pink'}`}>
       <div className="flex items-start justify-between gap-2">
         <h3 className="min-w-0 break-words text-lg font-bold leading-snug">{e.title}</h3>
         <button onClick={() => onSave(e.id)} aria-pressed={saved} aria-label={`${saved ? 'Unsave' : 'Save'} ${e.title}`}
-          className={`-mr-2 -mt-2 size-11 shrink-0 text-2xl ${saved ? 'text-rose-400' : 'text-zinc-500'}`}>
+          className={`-mr-2 -mt-2 size-11 shrink-0 text-2xl ${saved ? 'text-pulse-pink' : 'text-zinc-500'}`}>
           {saved ? '♥' : '♡'}
         </button>
       </div>
       <p className="text-sm text-zinc-300">{e.venue}{e.genre && <span className="text-zinc-500"> · {e.genre}</span>}</p>
       {meta && <p className="text-sm text-zinc-500">{meta}</p>}
       <div className="mt-1 flex items-center justify-between gap-3">
-        <span className={`text-base font-bold ${e.price ? 'text-amber-300' : 'text-zinc-500'}`}>{e.price || 'Price not listed'}</span>
+        <span className={`text-base font-bold ${e.price ? 'text-pulse-cyan' : 'text-zinc-500'}`}>{e.price || 'Price not listed'}</span>
         {e.source_url && <a href={e.source_url} {...outside} className="flex min-h-11 items-center rounded-full border border-white/20 px-4 text-sm font-semibold">Show info ↗</a>}
       </div>
       {links && (
@@ -64,7 +64,7 @@ export default function EventList({ events, today, onReset, saved, onSave, empty
   const days = events.reduce((map, e) => map.set(e.date, [...(map.get(e.date) || []), e]), new Map())
   return [...days].map(([date, list]) => (
     <section key={date} className="mt-6">
-      <h2 className="mb-2 text-xs font-bold uppercase tracking-widest text-amber-300">{dayLabel(date, today)}</h2>
+      <h2 className="mb-2 text-xs font-bold uppercase tracking-widest text-pulse-cyan">{dayLabel(date, today)}</h2>
       <ul className="space-y-2">{list.map(e => <Card key={e.id} e={e} saved={saved.has(e.id)} onSave={onSave} />)}</ul>
     </section>
   ))
