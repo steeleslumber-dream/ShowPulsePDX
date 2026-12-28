@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { icsHref, share } from '../actions.js'
+import { appleHref, googleHref, share } from '../actions.js'
 
 const asDate = iso => new Date(`${iso}T12:00:00`) // noon avoids time-zone day shifts
 
@@ -30,6 +30,7 @@ function Card({ e, saved, onSave }) {
   const meta = [clock(e.time), e.age_limit].filter(Boolean).join(' · ')
   const links = listenLinks(e)
   const [copied, setCopied] = useState(false)
+  const [picking, setPicking] = useState(false)
   const onShare = async () => {
     if (await share(e) === 'copied') {
       setCopied(true)
@@ -53,9 +54,15 @@ function Card({ e, saved, onSave }) {
         {e.source_url && <a href={e.source_url} {...outside} className="flex min-h-11 items-center rounded-full border border-white/20 px-4 text-sm font-semibold">Show info ↗</a>}
       </div>
       <div className="mt-2 flex gap-2">
-        <a href={icsHref(e)} download={`show-${e.date}.ics`} className={action}>+ Calendar</a>
+        <button onClick={() => setPicking(v => !v)} aria-expanded={picking} className={action}>+ Calendar</button>
         <button onClick={onShare} className={action}>{copied ? 'Copied ✓' : 'Share'}</button>
       </div>
+      {picking && (
+        <div className="mt-2 flex gap-2">
+          <a href={googleHref(e)} {...outside} onClick={() => setPicking(false)} className={`${action} border border-pulse-cyan/50`}>Google</a>
+          <a href={appleHref(e)} onClick={() => setPicking(false)} className={`${action} border border-pulse-cyan/50`}>Apple</a>
+        </div>
+      )}
       {links && (
         <p className="flex flex-wrap items-center gap-x-4 text-sm">
           <span className="text-zinc-500">Listen:</span>
