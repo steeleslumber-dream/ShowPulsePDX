@@ -5,7 +5,7 @@ import EventList from './components/EventList.jsx'
 import CalendarView from './components/CalendarView.jsx'
 import VenueSheet from './components/VenueSheet.jsx'
 import Brand from './components/Brand.jsx'
-import { getEvents, getVenues } from './api.js'
+import { filterEvents, getEvents, getVenues } from './api.js'
 
 const WHEN = [['tonight', 'Tonight'], ['weekend', 'Weekend'], ['all', 'Upcoming'], ['calendar', 'Calendar']]
 const TYPES = ['music'] // art tracking is off for now
@@ -52,24 +52,28 @@ export default function App() {
     setError(false)
     const filters = savedOnly // saved shows ignore the other filters
       ? { when: 'all', venues: [], types: TYPES }
-      : { when: anyDate ? 'all' : when, venues: selected, types: TYPES }
+      : { when: 'all', venues: selected, types: TYPES } // every date, so each tab can show its count
     getEvents(filters, controller.signal)
       .then(setData)
       .catch(e => e.name !== 'AbortError' && setError(true))
     return () => controller.abort()
-  }, [when, selected, savedOnly, anyDate, tick])
+  }, [selected, savedOnly, tick])
 
   const closeSheet = useCallback(() => setSheet(false), [])
-  const genres = [...new Set((data?.events || []).map(e => e.genre).filter(Boolean))].sort()
+  const inRange = range => filterEvents(data?.events || [], { when: range, venues: [], types: TYPES }, data?.today)
+  const ranged = data && (savedOnly || anyDate ? data.events : inRange(when))
+  const genres = [...new Set((ranged || []).map(e => e.genre).filter(Boolean))].sort()
   if (genre && !genres.includes(genre)) genres.unshift(genre)
   const matches = e => {
     const text = `${e.title} ${e.venue}`.toLowerCase()
     return words.every(w => text.includes(w))
   }
   const View = calendar ? CalendarView : EventList
-  const events = data?.events.filter(e => matches(e) && (savedOnly
-    ? saved.has(e.id)
-    : (!genre || e.genre === genre) && (!newOnly || Date.parse(e.added) > since)))
+  const passes = e => (!genre || e.genre === genre) && (!newOnly || Date.parse(e.added) > since)
+  const events = ranged?.filter(e => matches(e) && (savedOnly ? saved.has(e.id) : passes(e)))
+  // How many shows each tab holds under the current filters.
+  const counts = data && !savedOnly ? Object.fromEntries(['tonight', 'weekend', 'all']
+    .map(range => [range, inRange(range).filter(e => matches(e) && passes(e)).length])) : {}
   const reset = () => { setWhen('all'); setSelected([]); setGenre(''); setSavedOnly(false); setQuery(''); setNewOnly(false) }
 
   return (
@@ -79,8 +83,9 @@ export default function App() {
         <div className="grid grid-cols-4 gap-1 rounded-xl bg-white/5 p-1" role="group" aria-label="When">
           {WHEN.map(([id, label]) => (
             <button key={id} onClick={() => setWhen(id)} aria-pressed={when === id}
-              className={`min-h-11 rounded-lg text-sm font-semibold ${when === id ? 'bg-linear-to-r from-pulse-pink to-pulse-cyan text-navy' : 'text-zinc-400'}`}>
+              className={`flex min-h-11 flex-col items-center justify-center rounded-lg text-sm font-semibold leading-tight ${when === id ? 'bg-linear-to-r from-pulse-pink to-pulse-cyan text-navy' : 'text-zinc-400'}`}>
               {label}
+              {counts[id] !== undefined && <span className="text-[11px] font-normal tabular-nums opacity-70">{counts[id].toLocaleString('en-US')}</span>}
             </button>
           ))}
         </div>
