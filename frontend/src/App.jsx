@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useState } from 'react'
 import useSaved from './useSaved.js'
+import newSince from './newSince.js'
 import EventList from './components/EventList.jsx'
 import VenueSheet from './components/VenueSheet.jsx'
 import Brand from './components/Brand.jsx'
@@ -23,6 +24,11 @@ export default function App() {
   const [genre, setGenre] = useState('')
   const [savedOnly, setSavedOnly] = useState(false)
   const [saved, toggleSaved] = useSaved()
+  const [query, setQuery] = useState('')
+  const [newOnly, setNewOnly] = useState(false)
+  const [since] = useState(newSince)
+  const words = query.toLowerCase().split(/\s+/).filter(Boolean)
+  const anyDate = words.length > 0 || newOnly // search and "Just added" look through every date
 
   useEffect(() => {
     try { localStorage.setItem('filters', JSON.stringify({ when, selected })) } catch { /* private mode */ }
@@ -44,18 +50,24 @@ export default function App() {
     setError(false)
     const filters = savedOnly // saved shows ignore the other filters
       ? { when: 'all', venues: [], types: TYPES }
-      : { when, venues: selected, types: TYPES }
+      : { when: anyDate ? 'all' : when, venues: selected, types: TYPES }
     getEvents(filters, controller.signal)
       .then(setData)
       .catch(e => e.name !== 'AbortError' && setError(true))
     return () => controller.abort()
-  }, [when, selected, savedOnly, tick])
+  }, [when, selected, savedOnly, anyDate, tick])
 
   const closeSheet = useCallback(() => setSheet(false), [])
   const genres = [...new Set((data?.events || []).map(e => e.genre).filter(Boolean))].sort()
   if (genre && !genres.includes(genre)) genres.unshift(genre)
-  const events = data?.events.filter(e => savedOnly ? saved.has(e.id) : !genre || e.genre === genre)
-  const reset = () => { setWhen('all'); setSelected([]); setGenre(''); setSavedOnly(false) }
+  const matches = e => {
+    const text = `${e.title} ${e.venue}`.toLowerCase()
+    return words.every(w => text.includes(w))
+  }
+  const events = data?.events.filter(e => matches(e) && (savedOnly
+    ? saved.has(e.id)
+    : (!genre || e.genre === genre) && (!newOnly || Date.parse(e.added) > since)))
+  const reset = () => { setWhen('all'); setSelected([]); setGenre(''); setSavedOnly(false); setQuery(''); setNewOnly(false) }
 
   return (
     <div className="mx-auto min-h-dvh max-w-xl pb-16">
@@ -68,6 +80,16 @@ export default function App() {
               {label}
             </button>
           ))}
+        </div>
+
+        <div className="flex gap-2">
+          <input type="search" value={query} onChange={e => setQuery(e.target.value)} placeholder="Search bands or venues"
+            aria-label="Search bands or venues" enterKeyHint="search"
+            className="min-h-11 min-w-0 flex-1 rounded-full border border-white/10 bg-white/5 px-4 text-base placeholder:text-zinc-500" />
+          <button onClick={() => setNewOnly(v => !v)} aria-pressed={newOnly} disabled={savedOnly}
+            className={`min-h-11 whitespace-nowrap rounded-full border px-3 text-sm font-semibold disabled:opacity-40 ${newOnly ? 'border-pulse-cyan bg-pulse-cyan/15 text-pulse-cyan' : 'border-white/10'}`}>
+            Just added
+          </button>
         </div>
 
         <div className="flex gap-2">
@@ -99,7 +121,8 @@ export default function App() {
           </p>
         )}
         <EventList events={events} today={data?.today} onReset={reset} saved={saved} onSave={toggleSaved}
-          empty={savedOnly ? 'No saved shows yet. Tap ♡ on a show to keep it here.' : undefined} />
+          empty={savedOnly && !saved.size ? 'No saved shows yet. Tap ♡ on a show to keep it here.'
+            : newOnly ? 'Nothing new since your last visit. New shows are picked up each morning.' : undefined} />
         {data?.updatedAt && (
           <p className="mt-8 text-center text-xs text-zinc-500">
             Updated {new Date(data.updatedAt).toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}. Check the venue before you go.

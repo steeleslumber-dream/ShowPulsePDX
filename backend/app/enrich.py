@@ -7,7 +7,7 @@ import json
 import re
 import time
 import unicodedata
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 import httpx
@@ -167,10 +167,18 @@ def enrich(data_dir: Path, max_pages: int = 500, max_artists: int = 600, pause: 
             extras[e["dedup_key"]] = {"artist": name, "apple": hit.get("apple"),
                                       "genre": keyword_genre(e["title"]) or hit.get("genre")}
 
+    # When each show was first seen, for "Just added". The very first run is the baseline, not "new".
+    first_run = "seen" not in cache
+    seen_at = cache.setdefault("seen", {})
+    now = "" if first_run else datetime.now(timezone.utc).isoformat(timespec="seconds")
+    for e in data["events"]:
+        added = seen_at.setdefault(e["dedup_key"], now)
+        extras.setdefault(e["dedup_key"], {})["added"] = added
+
     events_path.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n")
     _write(cache_path, cache)
     _write(data_dir / "artists.json", extras)
     total = len(data["events"])
     return [f"Prices: {sum(bool(e['price']) for e in data['events'])} of {total} shows ({fetched} pages read)",
-            f"Genres: {sum(bool(x['genre']) for x in extras.values())} of {total}; "
-            f"Apple Music links: {sum(bool(x['apple']) for x in extras.values())} ({looked} bands looked up)"]
+            f"Genres: {sum(bool(x.get('genre')) for x in extras.values())} of {total}; "
+            f"Apple Music links: {sum(bool(x.get('apple')) for x in extras.values())} ({looked} bands looked up)"]

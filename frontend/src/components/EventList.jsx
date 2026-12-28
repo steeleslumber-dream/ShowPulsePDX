@@ -1,3 +1,6 @@
+import { useState } from 'react'
+import { icsHref, share } from '../actions.js'
+
 const asDate = iso => new Date(`${iso}T12:00:00`) // noon avoids time-zone day shifts
 
 function dayLabel(iso, today) {
@@ -26,6 +29,14 @@ function Card({ e, saved, onSave }) {
   const art = e.event_type === 'art'
   const meta = [clock(e.time), e.age_limit].filter(Boolean).join(' · ')
   const links = listenLinks(e)
+  const [copied, setCopied] = useState(false)
+  const onShare = async () => {
+    if (await share(e) === 'copied') {
+      setCopied(true)
+      setTimeout(() => setCopied(false), 2000)
+    }
+  }
+  const action = 'flex min-h-11 flex-1 items-center justify-center rounded-full bg-white/5 px-3 text-sm font-semibold'
   return (
     <li className={`rounded-xl border-l-4 bg-white/5 px-4 py-3 ${art ? 'border-pulse-cyan' : 'border-pulse-pink'}`}>
       <div className="flex items-start justify-between gap-2">
@@ -40,6 +51,10 @@ function Card({ e, saved, onSave }) {
       <div className="mt-1 flex items-center justify-between gap-3">
         <span className={`text-base font-bold ${e.price ? 'text-pulse-cyan' : 'text-zinc-500'}`}>{e.price || 'Price not listed'}</span>
         {e.source_url && <a href={e.source_url} {...outside} className="flex min-h-11 items-center rounded-full border border-white/20 px-4 text-sm font-semibold">Show info ↗</a>}
+      </div>
+      <div className="mt-2 flex gap-2">
+        <a href={icsHref(e)} download={`show-${e.date}.ics`} className={action}>+ Calendar</a>
+        <button onClick={onShare} className={action}>{copied ? 'Copied ✓' : 'Share'}</button>
       </div>
       {links && (
         <p className="flex flex-wrap items-center gap-x-4 text-sm">
