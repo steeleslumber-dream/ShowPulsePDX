@@ -1,118 +1,6 @@
 {
- "updated_at": "2026-12-27T13:54:33+00:00",
+ "updated_at": "2026-12-28T14:20:27+00:00",
  "events": [
-  {
-   "dedup_key": "jack-london-revue|2026-12-26|holidayhangover",
-   "venue_id": "jack-london-revue",
-   "title": "HOLIDAY HANGOVER",
-   "date": "2026-12-26",
-   "time": "19:00",
-   "price": "$26.24",
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.jacklondonrevue.com/tm-event/holiday-hangover/",
-   "source_urls": [
-    "https://www.jacklondonrevue.com/tm-event/holiday-hangover/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "holocene|2026-12-26|snap90sdancepartyuglysweaterparty",
-   "venue_id": "holocene",
-   "title": "SNAP! '90s Dance Party!: Ugly Sweater Party",
-   "date": "2026-12-26",
-   "time": "20:00",
-   "price": "Free – $13.15",
-   "age_limit": "21+",
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.holocene.org/events/2026-12-26-snap-90s-dance-party-ugly-sweater-party",
-   "source_urls": [
-    "https://www.holocene.org/events/2026-12-26-snap-90s-dance-party-ugly-sweater-party"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "dantes|2026-12-26|cypressjones",
-   "venue_id": "dantes",
-   "title": "CYPRESS JONES with The Westicana Collective",
-   "date": "2026-12-26",
-   "time": "21:00",
-   "price": "$21.09",
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.danteslive.com/tm-event/cypress-jones-with-the-westicana-collective/",
-   "source_urls": [
-    "https://www.danteslive.com/tm-event/cypress-jones-with-the-westicana-collective/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "jack-london-revue|2026-12-26|burlyqrevue",
-   "venue_id": "jack-london-revue",
-   "title": "BURLY-Q REVUE",
-   "date": "2026-12-26",
-   "time": "22:30",
-   "price": "$26.24",
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-7/",
-   "source_urls": [
-    "https://www.jacklondonrevue.com/tm-event/burly-q-revue-7/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "dantes|2026-12-26|smashdiscoglammetalpunkhiphop",
-   "venue_id": "dantes",
-   "title": "SMASH disco~glam~metal~punk-hiphop",
-   "date": "2026-12-26",
-   "time": "23:30",
-   "price": "$1.05",
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop-3/",
-   "source_urls": [
-    "https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop-3/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "high-water-mark|2026-12-26|djautismkitty",
-   "venue_id": "high-water-mark",
-   "title": "DJ AUTISM KITTY",
-   "date": "2026-12-26",
-   "time": null,
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.highwatermarklounge.com/",
-   "source_urls": [
-    "https://www.highwatermarklounge.com/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "blackwater-bar|2026-12-26|djsmoothhopperator",
-   "venue_id": "blackwater-bar",
-   "title": "DJ SMOOTH HOPPERATOR",
-   "date": "2026-12-26",
-   "time": null,
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://bar.blackwaterpdx.com/",
-   "source_urls": [
-    "https://bar.blackwaterpdx.com/"
-   ],
-   "is_demo": false
-  },
   {
    "dedup_key": "dantes|2026-12-27|bazmotofollowedbysinferbnocabaret",
    "venue_id": "dantes",
@@ -1364,7 +1252,7 @@
   {
    "dedup_key": "blackwater-bar|2027-01-09|unsheathedglorytalesfromtheoldgrove",
    "venue_id": "blackwater-bar",
-   "title": "UNSHEATHED GLORY (MA) / TALES FROM THE OLD GROVE W/ MOSSY OUBILETTE / MOSS HELM / CURSE JAR + SOUNDSCAPES BY MALFET",
+   "title": "UNSHEATHED GLORY (WA) / TALES FROM THE OLD GROVE W/ MOSSY OUBILETTE / MOSS HELM / CURSE JAR + SOUNDSCAPES BY MALFET",
    "date": "2027-01-09",
    "time": null,
    "price": null,
@@ -2526,6 +2414,22 @@
    "source_url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-9/",
    "source_urls": [
     "https://www.jacklondonrevue.com/tm-event/burly-q-revue-9/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "high-water-mark|2027-01-23|ils",
+   "venue_id": "high-water-mark",
+   "title": "ILS",
+   "date": "2027-01-23",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.highwatermarklounge.com/",
+   "source_urls": [
+    "https://www.highwatermarklounge.com/"
    ],
    "is_demo": false
   },
@@ -4596,7 +4500,7 @@
   {
    "dedup_key": "dantes|2027-02-18|jeffreynothing",
    "venue_id": "dantes",
-   "title": "JEFFREY NOTHING with Sister Kill Cycle & Guests",
+   "title": "JEFFREY NOTHING with Sister Kill Cycle, Particle Son, & Leader-1",
    "date": "2027-02-18",
    "time": "19:30",
    "price": "$24.18",
@@ -7015,7 +6919,7 @@
   {
    "dedup_key": "dantes|2027-03-27|primer55",
    "venue_id": "dantes",
-   "title": "PRIMER 55 with guests",
+   "title": "PRIMER 55 with Dear Assasin & guests",
    "date": "2027-03-27",
    "time": "19:30",
    "price": "$23.15",

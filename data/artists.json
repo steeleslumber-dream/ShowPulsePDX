@@ -395,12 +395,6 @@
   "artist": "Steam Powered Giraffe",
   "genre": "Pop"
  },
- "blackwater-bar|2026-12-26|djsmoothhopperator": {
-  "added": "",
-  "apple": null,
-  "artist": null,
-  "genre": "Dance / DJ"
- },
  "blackwater-bar|2026-12-31|nyedjparty": {
   "added": "",
   "apple": null,
@@ -744,18 +738,6 @@
   "genre": "Folk & Country"
  },
  "crystal-ballroom|2027-10-30|27thannualportlanderoticball": {
-  "added": "",
-  "apple": null,
-  "artist": null,
-  "genre": "Dance / DJ"
- },
- "dantes|2026-12-26|cypressjones": {
-  "added": "",
-  "apple": "https://music.apple.com/us/artist/cypress-jones/1343451647",
-  "artist": "CYPRESS JONES",
-  "genre": "Hip-Hop & R&B"
- },
- "dantes|2026-12-26|smashdiscoglammetalpunkhiphop": {
   "added": "",
   "apple": null,
   "artist": null,
@@ -1217,12 +1199,6 @@
   "artist": "TX2",
   "genre": "Rock"
  },
- "high-water-mark|2026-12-26|djautismkitty": {
-  "added": "",
-  "apple": null,
-  "artist": null,
-  "genre": "Dance / DJ"
- },
  "high-water-mark|2026-12-27|paintfightwrastleinthecastle": {
   "added": "",
   "apple": null,
@@ -1319,6 +1295,12 @@
   "artist": "GREAT FALLS",
   "genre": "Rock"
  },
+ "high-water-mark|2027-01-23|ils": {
+  "added": "2026-12-28T14:20:31+00:00",
+  "apple": "https://music.apple.com/us/artist/ils/1440111249",
+  "artist": "ILS",
+  "genre": "Electronic"
+ },
  "high-water-mark|2027-01-27|shadypinesopenmic": {
   "added": "",
   "apple": null,
@@ -1360,12 +1342,6 @@
   "apple": "https://music.apple.com/us/artist/runner-and-bobby/1472934528",
   "artist": "RUNNER AND BOBBY",
   "genre": "Indie & Alternative"
- },
- "holocene|2026-12-26|snap90sdancepartyuglysweaterparty": {
-  "added": "",
-  "apple": null,
-  "artist": null,
-  "genre": "Dance / DJ"
  },
  "holocene|2026-12-31|newyearnewdivanyediscospa": {
   "added": "",
@@ -1696,18 +1672,6 @@
   "apple": "https://music.apple.com/us/artist/boogie-belgique/559809769",
   "artist": "Boogie Belgique",
   "genre": "Electronic"
- },
- "jack-london-revue|2026-12-26|burlyqrevue": {
-  "added": "",
-  "apple": null,
-  "artist": null,
-  "genre": "Burlesque & Drag"
- },
- "jack-london-revue|2026-12-26|holidayhangover": {
-  "added": "",
-  "apple": null,
-  "artist": "HOLIDAY HANGOVER",
-  "genre": null
  },
  "jack-london-revue|2026-12-29|seanholmesband": {
   "added": "",

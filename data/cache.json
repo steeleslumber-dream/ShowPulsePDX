@@ -836,6 +836,10 @@
    "apple": "https://music.apple.com/us/artist/iceage/406846711",
    "genre": "Rock"
   },
+  "ils": {
+   "apple": "https://music.apple.com/us/artist/ils/1440111249",
+   "genre": "Electronic"
+  },
   "immersion": {
    "apple": "https://music.apple.com/us/artist/immersion/279459678",
    "genre": "Indie & Alternative"
@@ -3654,6 +3658,7 @@
   "high-water-mark|2027-01-16|sandbath": "",
   "high-water-mark|2027-01-19|kjjessiconkaraokenightfree": "",
   "high-water-mark|2027-01-22|greatfalls": "",
+  "high-water-mark|2027-01-23|ils": "2026-12-28T14:20:31+00:00",
   "high-water-mark|2027-01-27|shadypinesopenmic": "",
   "high-water-mark|2027-01-28|henderfestiii": "",
   "high-water-mark|2027-01-29|xsuns": "",
