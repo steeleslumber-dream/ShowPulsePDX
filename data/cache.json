@@ -432,6 +432,10 @@
    "apple": "https://books.apple.com/us/author/dara-o-briain/id269058438",
    "genre": null
   },
+  "darkoz": {
+   "apple": "https://music.apple.com/us/artist/dark-oz/301608845",
+   "genre": "Rock"
+  },
   "darlingside": {
    "apple": "https://music.apple.com/us/artist/darlingside/254259212",
    "genre": "Indie & Alternative"
@@ -575,6 +579,10 @@
   "escapefromthezoo": {
    "apple": "https://music.apple.com/us/artist/escape-from-the-zoo/979284053",
    "genre": "Punk"
+  },
+  "essieandthehum": {
+   "apple": "https://music.apple.com/us/artist/essie-and-the-hum/1854802300",
+   "genre": "Rock"
   },
   "exterminationdismemberment": {
    "apple": "https://music.apple.com/us/artist/extermination-dismemberment/702881302",
@@ -1256,6 +1264,10 @@
    "apple": "https://music.apple.com/us/artist/mustard-plug/6834637",
    "genre": "Indie & Alternative"
   },
+  "myriads": {
+   "apple": "https://music.apple.com/us/artist/myriads/1744605628",
+   "genre": "Rock"
+  },
   "narrowhead": {
    "apple": "https://music.apple.com/us/artist/narrow-head/973218344",
    "genre": "Indie & Alternative"
@@ -1364,6 +1376,10 @@
    "apple": null,
    "genre": null
   },
+  "pantryboys": {
+   "apple": null,
+   "genre": null
+  },
   "parisjackson": {
    "apple": "https://music.apple.com/us/artist/paris-jackson/442691924",
    "genre": "Indie & Alternative"
@@ -1371,6 +1387,10 @@
   "peeldreammagazine": {
    "apple": "https://music.apple.com/us/artist/peel-dream-magazine/1412170457",
    "genre": "Indie & Alternative"
+  },
+  "peoplesjam": {
+   "apple": null,
+   "genre": null
   },
   "picnicatthecemeterytour": {
    "apple": null,
@@ -1391,6 +1411,10 @@
   "popsmear": {
    "apple": "https://music.apple.com/us/artist/pop-smear/436901329",
    "genre": "Electronic"
+  },
+  "popularfront": {
+   "apple": "https://music.apple.com/us/artist/popular-front/6804084702",
+   "genre": null
   },
   "portlandlovesukgarage": {
    "apple": null,
@@ -1556,6 +1580,10 @@
    "apple": "https://music.apple.com/us/artist/seven-spires/1244070141",
    "genre": "Metal"
   },
+  "sevlezu": {
+   "apple": "https://music.apple.com/us/artist/sev-lezu/6789400347",
+   "genre": null
+  },
   "sgtsplendorduo": {
    "apple": null,
    "genre": null
@@ -1696,6 +1724,10 @@
    "apple": "https://music.apple.com/us/artist/tara-clerkin-trio/1496979363",
    "genre": "Indie & Alternative"
   },
+  "tatasfortoys": {
+   "apple": null,
+   "genre": null
+  },
   "tdj": {
    "apple": "https://music.apple.com/us/artist/tdj/1531397710",
    "genre": "Electronic"
@@ -1759,6 +1791,10 @@
   "truewidow": {
    "apple": "https://music.apple.com/us/artist/true-widow/288059117",
    "genre": "Indie & Alternative"
+  },
+  "twerkdusoleil8": {
+   "apple": null,
+   "genre": null
   },
   "tx2": {
    "apple": "https://music.apple.com/us/artist/tx2/1136613368",
@@ -2535,6 +2571,11 @@
    "checked": "2026-12-25",
    "movie": false,
    "price": "$25.21"
+  },
+  "https://www.danteslive.com/tm-event/twerk-du-soleil-8/": {
+   "checked": "2026-12-29",
+   "movie": false,
+   "price": "$26.24–$314.64"
   },
   "https://www.danteslive.com/tm-event/wacken-metal-battle/": {
    "checked": "2026-12-25",
@@ -3504,6 +3545,7 @@
   "aladdin-theater|2027-05-27|johnsplithoff2027tour": "",
   "aladdin-theater|2027-06-05|oldgodsofappalachiavoicesinthedarktour": "",
   "aladdin-theater|2027-07-29|steampoweredgiraffe": "",
+  "aladdin-theater|2027-12-17|tatasfortoys": "2026-12-29T14:10:57+00:00",
   "blackwater-bar|2026-12-26|djsmoothhopperator": "",
   "blackwater-bar|2026-12-31|nyedjparty": "",
   "blackwater-bar|2027-01-02|fakedustlevelverdantforcezerosanity": "",
@@ -3594,6 +3636,7 @@
   "dantes|2027-02-20|reverendhortonheat": "",
   "dantes|2027-02-26|emovspoppunkmyspacemusicvideoparty": "",
   "dantes|2027-03-05|angelmaker": "",
+  "dantes|2027-03-06|twerkdusoleil8": "2026-12-29T14:10:57+00:00",
   "dantes|2027-03-10|exterminationdismemberment": "",
   "dantes|2027-03-12|jasonjoshua": "",
   "dantes|2027-03-27|primer55": "",
@@ -3659,6 +3702,7 @@
   "high-water-mark|2027-01-19|kjjessiconkaraokenightfree": "",
   "high-water-mark|2027-01-22|greatfalls": "",
   "high-water-mark|2027-01-23|ils": "2026-12-28T14:20:31+00:00",
+  "high-water-mark|2027-01-24|sevlezu": "2026-12-29T14:10:57+00:00",
   "high-water-mark|2027-01-27|shadypinesopenmic": "",
   "high-water-mark|2027-01-28|henderfestiii": "",
   "high-water-mark|2027-01-29|xsuns": "",
@@ -3693,6 +3737,8 @@
   "holocene|2027-02-03|starchamberglassrabbithayleylynnandthevillains": "",
   "holocene|2027-02-04|romare": "",
   "holocene|2027-02-06|clubcarterjayzandbeyonceclubnight": "",
+  "holocene|2027-02-07|essieandthehumchippednailpolishpillowspiders": "2026-12-29T14:10:57+00:00",
+  "holocene|2027-02-10|myriadsmealwormfrecks": "2026-12-29T14:10:57+00:00",
   "holocene|2027-02-11|parisjackson": "",
   "holocene|2027-02-13|jacquesgreene": "",
   "holocene|2027-02-14|citypopvalentinesjapaneseboogiejjazzandnewwavenight": "",
@@ -3925,6 +3971,7 @@
   "revolution-hall|2026-12-31|thediscobiscuitsnye": "",
   "revolution-hall|2027-01-01|discobiscuits": "",
   "revolution-hall|2027-01-02|discobiscuits": "",
+  "revolution-hall|2027-01-06|peoplesjam": "2026-12-29T14:10:57+00:00",
   "revolution-hall|2027-01-09|80svideodanceattackvjkittyroxbirthdaybash": "",
   "revolution-hall|2027-01-09|dogsinapile": "",
   "revolution-hall|2027-01-16|garciabirthdayband": "",
@@ -3935,6 +3982,7 @@
   "revolution-hall|2027-01-30|badsunsdisappearhereatenyearcelebration": "",
   "revolution-hall|2027-01-31|lotus": "",
   "revolution-hall|2027-02-03|celebratingthe100thbirthdayofstangetzandantoniocarlosjobim": "",
+  "revolution-hall|2027-02-03|peoplesjam": "2026-12-29T14:10:57+00:00",
   "revolution-hall|2027-02-04|brandyclarktakeflightworldtour": "",
   "revolution-hall|2027-02-05|michaelshannonandjasonnarducyandfriendsplayremsdocument": "",
   "revolution-hall|2027-02-06|michaelshannonandjasonnarducyandfriendsplayremsdocument": "",
@@ -3950,11 +3998,13 @@
   "star-theater|2026-12-31|mothernyedragextravaganzastarringraja": "",
   "star-theater|2027-01-02|jerryjosephandthejackmormons": "",
   "star-theater|2027-01-03|churchofhive": "",
+  "star-theater|2027-01-03|churchofhivedarkdanceparty": "2026-12-29T14:10:57+00:00",
   "star-theater|2027-01-09|ultrahive": "",
   "star-theater|2027-01-10|churchofhive": "",
   "star-theater|2027-01-16|chervonas20thanniversaryoldnewyear": "",
   "star-theater|2027-01-17|churchofhive": "",
   "star-theater|2027-01-17|midwinterindulgence": "",
+  "star-theater|2027-01-24|churchofhive": "2026-12-29T14:10:57+00:00",
   "star-theater|2027-01-24|lydialunch": "",
   "star-theater|2027-01-29|nbridaz": "",
   "star-theater|2027-01-30|ebkyoungjoc": "",
@@ -4022,6 +4072,10 @@
   "twilight-cafe|2027-01-05|twilightopenmicnighthostedbyjessbushnell": "",
   "twilight-cafe|2027-01-06|wickedwednesday": "",
   "twilight-cafe|2027-01-09|cumbianight": "",
+  "twilight-cafe|2027-01-15|darkoz": "2026-12-29T14:10:57+00:00",
+  "twilight-cafe|2027-01-16|pantryboys": "2026-12-29T14:10:57+00:00",
+  "twilight-cafe|2027-01-21|nochedereggaetony2k": "2026-12-29T14:10:57+00:00",
+  "twilight-cafe|2027-01-22|popularfront": "2026-12-29T14:10:57+00:00",
   "twilight-cafe|2027-01-28|shanea": "",
   "twilight-cafe|2027-02-12|benefitforbayanpeacemission": "",
   "twilight-cafe|2027-02-13|scottpilgrimvsthedanceflooranightofdancepunkelectroclashindietronic": "",

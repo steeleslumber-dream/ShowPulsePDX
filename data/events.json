@@ -1,70 +1,6 @@
 {
- "updated_at": "2026-12-28T14:20:27+00:00",
+ "updated_at": "2026-12-29T14:10:25+00:00",
  "events": [
-  {
-   "dedup_key": "dantes|2026-12-27|bazmotofollowedbysinferbnocabaret",
-   "venue_id": "dantes",
-   "title": "BAZ MOTO followed by Sinferbno Cabaret",
-   "date": "2026-12-27",
-   "time": "20:00",
-   "price": "$21.09",
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.danteslive.com/tm-event/baz-moto-followed-by-sinferbno-cabaret/",
-   "source_urls": [
-    "https://www.danteslive.com/tm-event/baz-moto-followed-by-sinferbno-cabaret/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "star-theater|2026-12-27|churchofhiveskullyaurora",
-   "venue_id": "star-theater",
-   "title": "CHURCH OF HIVE : SKULLY : AURORA",
-   "date": "2026-12-27",
-   "time": "21:00",
-   "price": "$6.20",
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.startheaterportland.com/tm-event/church-of-hive/",
-   "source_urls": [
-    "https://www.startheaterportland.com/tm-event/church-of-hive/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "dantes|2026-12-27|sinfernocabaret",
-   "venue_id": "dantes",
-   "title": "SINFERNO CABARET",
-   "date": "2026-12-27",
-   "time": "22:00",
-   "price": "$13.91–$313.61",
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.danteslive.com/tm-event/sinferno-cabaret-17/",
-   "source_urls": [
-    "https://www.danteslive.com/tm-event/sinferno-cabaret-17/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "high-water-mark|2026-12-27|paintfightwrastleinthecastle",
-   "venue_id": "high-water-mark",
-   "title": "Paint Fight! - Wrastle in the Castle",
-   "date": "2026-12-27",
-   "time": null,
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.highwatermarklounge.com/",
-   "source_urls": [
-    "https://www.highwatermarklounge.com/"
-   ],
-   "is_demo": false
-  },
   {
    "dedup_key": "dantes|2026-12-28|karaokefromhell",
    "venue_id": "dantes",
@@ -391,7 +327,7 @@
    "title": "Understatement of the Year (Pop-Punk Covers)-A NYE Pop-Punk Dance Party!",
    "date": "2026-12-31",
    "time": null,
-   "price": "$15.51",
+   "price": "$18.70",
    "age_limit": "21+ Ages",
    "event_type": "music",
    "source": "website",
@@ -674,9 +610,9 @@
    "is_demo": false
   },
   {
-   "dedup_key": "star-theater|2027-01-03|churchofhive",
+   "dedup_key": "star-theater|2027-01-03|churchofhivedarkdanceparty",
    "venue_id": "star-theater",
-   "title": "CHURCH OF HIVE",
+   "title": "CHURCH OF HIVE : DARK DANCE PARTY",
    "date": "2027-01-03",
    "time": "21:00",
    "price": "$6.20",
@@ -782,6 +718,22 @@
    "source_url": "https://www.twilightcafeandbar.com/",
    "source_urls": [
     "https://www.twilightcafeandbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "revolution-hall|2027-01-06|peoplesjam",
+   "venue_id": "revolution-hall",
+   "title": "The People's Jam (FREE)",
+   "date": "2027-01-06",
+   "time": "19:30",
+   "price": null,
+   "age_limit": "Ages 21 and up",
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.etix.com/ticket/p/95676374/the-peoples-jam-free-portland-show-bar-at-revolution-hall",
+   "source_urls": [
+    "https://www.etix.com/ticket/p/95676374/the-peoples-jam-free-portland-show-bar-at-revolution-hall"
    ],
    "is_demo": false
   },
@@ -1650,6 +1602,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "twilight-cafe|2027-01-15|darkoz",
+   "venue_id": "twilight-cafe",
+   "title": "Dark Oz w/ Barely Man Enough, Dartgun & The Vignettes, Doombia",
+   "date": "2027-01-15",
+   "time": null,
+   "price": null,
+   "age_limit": "21+ Ages",
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.twilightcafeandbar.com/",
+   "source_urls": [
+    "https://www.twilightcafeandbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "high-water-mark|2027-01-15|fatalstate",
    "venue_id": "high-water-mark",
    "title": "FATAL STATE",
@@ -1838,6 +1806,22 @@
    "source_url": "https://www.highwatermarklounge.com/",
    "source_urls": [
     "https://www.highwatermarklounge.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "twilight-cafe|2027-01-16|pantryboys",
+   "venue_id": "twilight-cafe",
+   "title": "The Pantry Boys w/ Thee Daywalkers, Bull Thistle",
+   "date": "2027-01-16",
+   "time": null,
+   "price": "$13.39",
+   "age_limit": "21+ Ages",
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.twilightcafeandbar.com/",
+   "source_urls": [
+    "https://www.twilightcafeandbar.com/"
    ],
    "is_demo": false
   },
@@ -2098,6 +2082,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "twilight-cafe|2027-01-21|nochedereggaetony2k",
+   "venue_id": "twilight-cafe",
+   "title": "Noche de Reggaeton Y2K w/ NIKKI WILD MIND & DJs Josefina del Norte & Lissex",
+   "date": "2027-01-21",
+   "time": null,
+   "price": null,
+   "age_limit": "21+ Ages",
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.twilightcafeandbar.com/",
+   "source_urls": [
+    "https://www.twilightcafeandbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "holocene|2027-01-22|leabertuccimarcusfischer",
    "venue_id": "holocene",
    "title": "Lea Bertucci // Marcus Fischer",
@@ -2238,6 +2238,22 @@
    "source_url": "https://www.highwatermarklounge.com/",
    "source_urls": [
     "https://www.highwatermarklounge.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "twilight-cafe|2027-01-22|popularfront",
+   "venue_id": "twilight-cafe",
+   "title": "Popular Front w/ Equalize, Chained Heat, Carny Cumm",
+   "date": "2027-01-22",
+   "time": null,
+   "price": null,
+   "age_limit": "21+ Ages",
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.twilightcafeandbar.com/",
+   "source_urls": [
+    "https://www.twilightcafeandbar.com/"
    ],
    "is_demo": false
   },
@@ -2462,6 +2478,38 @@
    "source_url": "https://www.startheaterportland.com/tm-event/lydia-lunch/",
    "source_urls": [
     "https://www.startheaterportland.com/tm-event/lydia-lunch/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "star-theater|2027-01-24|churchofhive",
+   "venue_id": "star-theater",
+   "title": "CHURCH OF HIVE",
+   "date": "2027-01-24",
+   "time": "21:00",
+   "price": "$6.20",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.startheaterportland.com/tm-event/church-of-hive/",
+   "source_urls": [
+    "https://www.startheaterportland.com/tm-event/church-of-hive/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "high-water-mark|2027-01-24|sevlezu",
+   "venue_id": "high-water-mark",
+   "title": "SEV LEZU",
+   "date": "2027-01-24",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.highwatermarklounge.com/",
+   "source_urls": [
+    "https://www.highwatermarklounge.com/"
    ],
    "is_demo": false
   },
@@ -3282,6 +3330,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "revolution-hall|2027-02-03|peoplesjam",
+   "venue_id": "revolution-hall",
+   "title": "The People's Jam (FREE)",
+   "date": "2027-02-03",
+   "time": "19:30",
+   "price": null,
+   "age_limit": "Ages 21 and up",
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.etix.com/ticket/p/66400691/the-peoples-jam-free-portland-show-bar-at-revolution-hall",
+   "source_urls": [
+    "https://www.etix.com/ticket/p/66400691/the-peoples-jam-free-portland-show-bar-at-revolution-hall"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "aladdin-theater|2027-02-03|falcoandbookplayjerrygarcia",
    "venue_id": "aladdin-theater",
    "title": "Falco & Book Play Jerry Garcia",
@@ -3778,6 +3842,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "holocene|2027-02-07|essieandthehumchippednailpolishpillowspiders",
+   "venue_id": "holocene",
+   "title": "Essie and the Hum (single release show) // Chipped Nail Polish // Pillow Spiders",
+   "date": "2027-02-07",
+   "time": "19:00",
+   "price": "$15.43",
+   "age_limit": "21+",
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.holocene.org/events/2027-02-07-essie-and-the-hum-single-release-show-chipped-nail-polish-pillow-spiders",
+   "source_urls": [
+    "https://www.holocene.org/events/2027-02-07-essie-and-the-hum-single-release-show-chipped-nail-polish-pillow-spiders"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "star-theater|2027-02-07|hauntme",
    "venue_id": "star-theater",
    "title": "HAUNT ME with Midi Memory & Stare Away",
@@ -3854,6 +3934,22 @@
    "source_url": "https://wonderballroom.com/event/wolves-in-the-throne-room/wonder-ballroom/portland-oregon/",
    "source_urls": [
     "https://wonderballroom.com/event/wolves-in-the-throne-room/wonder-ballroom/portland-oregon/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "holocene|2027-02-10|myriadsmealwormfrecks",
+   "venue_id": "holocene",
+   "title": "Myriads (single release show) // mealworm (EP release show) // Frecks",
+   "date": "2027-02-10",
+   "time": "19:00",
+   "price": "$15.43",
+   "age_limit": "21+",
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.holocene.org/events/2027-02-10-myriads-single-release-show-mealworm-ep-release-show-frecks",
+   "source_urls": [
+    "https://www.holocene.org/events/2027-02-10-myriads-single-release-show-mealworm-ep-release-show-frecks"
    ],
    "is_demo": false
   },
@@ -4487,7 +4583,7 @@
    "title": "Ebenezer & The Scrooges w/ Jeshua Marshal, BAE",
    "date": "2027-02-17",
    "time": null,
-   "price": null,
+   "price": "$11.26",
    "age_limit": "21+ Ages",
    "event_type": "music",
    "source": "website",
@@ -5840,6 +5936,22 @@
    "source_url": "https://wonderballroom.com/event/strongboi-headline-tour-2027/wonder-ballroom/portland-oregon/",
    "source_urls": [
     "https://wonderballroom.com/event/strongboi-headline-tour-2027/wonder-ballroom/portland-oregon/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "dantes|2027-03-06|twerkdusoleil8",
+   "venue_id": "dantes",
+   "title": "TWERK DU SOLEIL 8",
+   "date": "2027-03-06",
+   "time": "20:30",
+   "price": "$26.24–$314.64",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.danteslive.com/tm-event/twerk-du-soleil-8/",
+   "source_urls": [
+    "https://www.danteslive.com/tm-event/twerk-du-soleil-8/"
    ],
    "is_demo": false
   },
@@ -9777,6 +9889,22 @@
    "source_url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-60/",
    "source_urls": [
     "https://www.jacklondonrevue.com/tm-event/burly-q-revue-60/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "aladdin-theater|2027-12-17|tatasfortoys",
+   "venue_id": "aladdin-theater",
+   "title": "TATAS for TOYS",
+   "date": "2027-12-17",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.etix.com/ticket/p/57147742/tatas-for-toys-portland-aladdin-theater",
+   "source_urls": [
+    "https://www.etix.com/ticket/p/57147742/tatas-for-toys-portland-aladdin-theater"
    ],
    "is_demo": false
   },

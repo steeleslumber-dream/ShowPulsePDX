@@ -395,6 +395,12 @@
   "artist": "Steam Powered Giraffe",
   "genre": "Pop"
  },
+ "aladdin-theater|2027-12-17|tatasfortoys": {
+  "added": "2026-12-29T14:10:57+00:00",
+  "apple": null,
+  "artist": "TATAS for TOYS",
+  "genre": null
+ },
  "blackwater-bar|2026-12-31|nyedjparty": {
   "added": "",
   "apple": null,
@@ -743,18 +749,6 @@
   "artist": null,
   "genre": "Dance / DJ"
  },
- "dantes|2026-12-27|bazmotofollowedbysinferbnocabaret": {
-  "added": "",
-  "apple": null,
-  "artist": null,
-  "genre": "Burlesque & Drag"
- },
- "dantes|2026-12-27|sinfernocabaret": {
-  "added": "",
-  "apple": null,
-  "artist": null,
-  "genre": "Burlesque & Drag"
- },
  "dantes|2026-12-28|karaokefromhell": {
   "added": "",
   "apple": null,
@@ -916,6 +910,12 @@
   "apple": "https://music.apple.com/us/artist/angelmaker/987766441",
   "artist": "ANGELMAKER",
   "genre": "Metal"
+ },
+ "dantes|2027-03-06|twerkdusoleil8": {
+  "added": "2026-12-29T14:10:57+00:00",
+  "apple": null,
+  "artist": "TWERK DU SOLEIL 8",
+  "genre": null
  },
  "dantes|2027-03-10|exterminationdismemberment": {
   "added": "",
@@ -1199,12 +1199,6 @@
   "artist": "TX2",
   "genre": "Rock"
  },
- "high-water-mark|2026-12-27|paintfightwrastleinthecastle": {
-  "added": "",
-  "apple": null,
-  "artist": "Paint Fight",
-  "genre": null
- },
  "high-water-mark|2026-12-29|kjjessiconkaraokenightfree": {
   "added": "",
   "apple": null,
@@ -1300,6 +1294,12 @@
   "apple": "https://music.apple.com/us/artist/ils/1440111249",
   "artist": "ILS",
   "genre": "Electronic"
+ },
+ "high-water-mark|2027-01-24|sevlezu": {
+  "added": "2026-12-29T14:10:57+00:00",
+  "apple": "https://music.apple.com/us/artist/sev-lezu/6789400347",
+  "artist": "SEV LEZU",
+  "genre": null
  },
  "high-water-mark|2027-01-27|shadypinesopenmic": {
   "added": "",
@@ -1498,6 +1498,18 @@
   "apple": null,
   "artist": null,
   "genre": "Dance / DJ"
+ },
+ "holocene|2027-02-07|essieandthehumchippednailpolishpillowspiders": {
+  "added": "2026-12-29T14:10:57+00:00",
+  "apple": "https://music.apple.com/us/artist/essie-and-the-hum/1854802300",
+  "artist": "Essie and the Hum",
+  "genre": "Rock"
+ },
+ "holocene|2027-02-10|myriadsmealwormfrecks": {
+  "added": "2026-12-29T14:10:57+00:00",
+  "apple": "https://music.apple.com/us/artist/myriads/1744605628",
+  "artist": "Myriads",
+  "genre": "Rock"
  },
  "holocene|2027-02-11|parisjackson": {
   "added": "",
@@ -2879,6 +2891,12 @@
   "artist": "The Disco Biscuits",
   "genre": "Rock"
  },
+ "revolution-hall|2027-01-06|peoplesjam": {
+  "added": "2026-12-29T14:10:57+00:00",
+  "apple": null,
+  "artist": "The People's Jam",
+  "genre": null
+ },
  "revolution-hall|2027-01-09|80svideodanceattackvjkittyroxbirthdaybash": {
   "added": "",
   "apple": null,
@@ -2937,6 +2955,12 @@
   "added": "",
   "apple": null,
   "artist": null,
+  "genre": null
+ },
+ "revolution-hall|2027-02-03|peoplesjam": {
+  "added": "2026-12-29T14:10:57+00:00",
+  "apple": null,
+  "artist": "The People's Jam",
   "genre": null
  },
  "revolution-hall|2027-02-04|brandyclarktakeflightworldtour": {
@@ -3005,12 +3029,6 @@
   "artist": "CHARLIE BERENS",
   "genre": "Hip-Hop & R&B"
  },
- "star-theater|2026-12-27|churchofhiveskullyaurora": {
-  "added": "",
-  "apple": null,
-  "artist": "CHURCH OF HIVE",
-  "genre": null
- },
  "star-theater|2026-12-31|mothernyedragextravaganzastarringraja": {
   "added": "",
   "apple": null,
@@ -3023,11 +3041,11 @@
   "artist": "JERRY JOSEPH & THE JACKMORMONS",
   "genre": "Rock"
  },
- "star-theater|2027-01-03|churchofhive": {
-  "added": "",
+ "star-theater|2027-01-03|churchofhivedarkdanceparty": {
+  "added": "2026-12-29T14:10:57+00:00",
   "apple": null,
-  "artist": "CHURCH OF HIVE",
-  "genre": null
+  "artist": null,
+  "genre": "Dance / DJ"
  },
  "star-theater|2027-01-09|ultrahive": {
   "added": "",
@@ -3057,6 +3075,12 @@
   "added": "",
   "apple": null,
   "artist": "Midwinter Indulgence",
+  "genre": null
+ },
+ "star-theater|2027-01-24|churchofhive": {
+  "added": "2026-12-29T14:10:57+00:00",
+  "apple": null,
+  "artist": "CHURCH OF HIVE",
   "genre": null
  },
  "star-theater|2027-01-24|lydialunch": {
@@ -3459,6 +3483,30 @@
   "added": "",
   "apple": null,
   "artist": null,
+  "genre": null
+ },
+ "twilight-cafe|2027-01-15|darkoz": {
+  "added": "2026-12-29T14:10:57+00:00",
+  "apple": "https://music.apple.com/us/artist/dark-oz/301608845",
+  "artist": "Dark Oz",
+  "genre": "Rock"
+ },
+ "twilight-cafe|2027-01-16|pantryboys": {
+  "added": "2026-12-29T14:10:57+00:00",
+  "apple": null,
+  "artist": "The Pantry Boys",
+  "genre": null
+ },
+ "twilight-cafe|2027-01-21|nochedereggaetony2k": {
+  "added": "2026-12-29T14:10:57+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": "Dance / DJ"
+ },
+ "twilight-cafe|2027-01-22|popularfront": {
+  "added": "2026-12-29T14:10:57+00:00",
+  "apple": "https://music.apple.com/us/artist/popular-front/6804084702",
+  "artist": "Popular Front",
   "genre": null
  },
  "twilight-cafe|2027-01-28|shanea": {
