@@ -749,17 +749,17 @@
   "artist": null,
   "genre": "Dance / DJ"
  },
- "dantes|2026-12-28|karaokefromhell": {
-  "added": "",
-  "apple": null,
-  "artist": null,
-  "genre": "Karaoke"
- },
  "dantes|2026-12-31|jerryjosephandthejackmormons": {
   "added": "",
   "apple": "https://music.apple.com/us/artist/jerry-joseph-and-the-jackmormons/5916005",
   "artist": "JERRY JOSEPH & THE JACKMORMONS",
   "genre": "Rock"
+ },
+ "dantes|2027-01-01|hotwaxdiscoglammetalpunkhiphop": {
+  "added": "2026-12-30T14:09:22+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": "Dance / DJ"
  },
  "dantes|2027-01-02|chronicillness": {
   "added": "",
@@ -767,11 +767,29 @@
   "artist": "CHRONIC ILLNESS",
   "genre": "Metal"
  },
+ "dantes|2027-01-02|smashdiscoglammetalpunkhiphop": {
+  "added": "2026-12-30T14:09:22+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": "Dance / DJ"
+ },
  "dantes|2027-01-03|arthurbuezofollowedbysinfernocabaret": {
   "added": "",
   "apple": null,
   "artist": null,
   "genre": "Burlesque & Drag"
+ },
+ "dantes|2027-01-03|sinfernocabaret": {
+  "added": "2026-12-30T14:09:22+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": "Burlesque & Drag"
+ },
+ "dantes|2027-01-04|karaokefromhell": {
+  "added": "2026-12-30T14:09:22+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": "Karaoke"
  },
  "dantes|2027-01-07|dalaran": {
   "added": "",
@@ -779,11 +797,23 @@
   "artist": "DALARAN",
   "genre": null
  },
+ "dantes|2027-01-08|hotwaxdiscoglammetalpunkhiphop": {
+  "added": "2026-12-30T14:09:22+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": "Dance / DJ"
+ },
  "dantes|2027-01-08|winterfest2027day1": {
   "added": "",
   "apple": null,
   "artist": "WINTERFEST 2027",
   "genre": null
+ },
+ "dantes|2027-01-09|smashdiscoglammetalpunkhiphop": {
+  "added": "2026-12-30T14:09:22+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": "Dance / DJ"
  },
  "dantes|2027-01-09|winterfest2027day2": {
   "added": "",
@@ -797,11 +827,23 @@
   "artist": "POPSMEAR",
   "genre": "Electronic"
  },
+ "dantes|2027-01-15|hotwaxdiscoglammetalpunkhiphop": {
+  "added": "2026-12-30T14:09:22+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": "Dance / DJ"
+ },
  "dantes|2027-01-15|mustardplug": {
   "added": "",
   "apple": "https://music.apple.com/us/artist/mustard-plug/6834637",
   "artist": "MUSTARD PLUG",
   "genre": "Indie & Alternative"
+ },
+ "dantes|2027-01-16|smashdiscoglammetalpunkhiphop": {
+  "added": "2026-12-30T14:09:22+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": "Dance / DJ"
  },
  "dantes|2027-01-16|wackenmetalbattle": {
   "added": "",
@@ -827,6 +869,18 @@
   "artist": "ALL OUT",
   "genre": null
  },
+ "dantes|2027-01-22|hotwaxdiscoglammetalpunkhiphop": {
+  "added": "2026-12-30T14:09:22+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": "Dance / DJ"
+ },
+ "dantes|2027-01-23|smashdiscoglammetalpunkhiphop": {
+  "added": "2026-12-30T14:09:22+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": "Dance / DJ"
+ },
  "dantes|2027-01-23|westernstandardtime": {
   "added": "",
   "apple": "https://music.apple.com/us/artist/western-standard-time/1790897429",
@@ -845,6 +899,12 @@
   "artist": "THE DROWNS",
   "genre": "Rock"
  },
+ "dantes|2027-01-29|hotwaxdiscoglammetalpunkhiphop": {
+  "added": "2026-12-30T14:09:22+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": "Dance / DJ"
+ },
  "dantes|2027-01-29|trha": {
   "added": "",
   "apple": "https://music.apple.com/us/artist/trh%C3%A4/1644092047",
@@ -857,11 +917,23 @@
   "artist": "COVEN 6669",
   "genre": null
  },
+ "dantes|2027-01-30|smashdiscoglammetalpunkhiphop": {
+  "added": "2026-12-30T14:09:22+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": "Dance / DJ"
+ },
  "dantes|2027-02-04|briefsandthedarts": {
   "added": "",
   "apple": null,
   "artist": "THE BRIEFS & THE DARTS",
   "genre": null
+ },
+ "dantes|2027-02-05|hotwaxdiscoglammetalpunkhiphop": {
+  "added": "2026-12-30T14:09:22+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": "Dance / DJ"
  },
  "dantes|2027-02-05|mummies": {
   "added": "",
@@ -869,17 +941,35 @@
   "artist": "THE MUMMIES",
   "genre": "Indie & Alternative"
  },
+ "dantes|2027-02-06|smashdiscoglammetalpunkhiphop": {
+  "added": "2026-12-30T14:09:22+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": "Dance / DJ"
+ },
  "dantes|2027-02-06|toodycoleandherband": {
   "added": "",
   "apple": null,
   "artist": "TOODY COLE & HER BAND",
   "genre": null
  },
+ "dantes|2027-02-12|hotwaxdiscoglammetalpunkhiphop": {
+  "added": "2026-12-30T14:09:22+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": "Dance / DJ"
+ },
  "dantes|2027-02-13|blackhearts": {
   "added": "",
   "apple": "https://music.apple.com/us/artist/black-hearts/1758556551",
   "artist": "BLACK HEARTS",
   "genre": "Hip-Hop & R&B"
+ },
+ "dantes|2027-02-13|smashdiscoglammetalpunkhiphop": {
+  "added": "2026-12-30T14:09:22+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": "Dance / DJ"
  },
  "dantes|2027-02-17|beyondcreationtheaura15thanniversarytour": {
   "added": "",
@@ -893,14 +983,38 @@
   "artist": "JEFFREY NOTHING",
   "genre": "Metal"
  },
+ "dantes|2027-02-19|hotwaxdiscoglammetalpunkhiphop": {
+  "added": "2026-12-30T14:09:22+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": "Dance / DJ"
+ },
  "dantes|2027-02-20|reverendhortonheat": {
   "added": "",
   "apple": "https://music.apple.com/us/artist/the-reverend-horton-heat/105453",
   "artist": "REVEREND HORTON HEAT",
   "genre": "Rock"
  },
+ "dantes|2027-02-20|smashdiscoglammetalpunkhiphop": {
+  "added": "2026-12-30T14:09:22+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": "Dance / DJ"
+ },
  "dantes|2027-02-26|emovspoppunkmyspacemusicvideoparty": {
   "added": "",
+  "apple": null,
+  "artist": null,
+  "genre": "Dance / DJ"
+ },
+ "dantes|2027-02-26|hotwaxdiscoglammetalpunkhiphop": {
+  "added": "2026-12-30T14:09:22+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": "Dance / DJ"
+ },
+ "dantes|2027-02-27|smashdiscoglammetalpunkhiphop": {
+  "added": "2026-12-30T14:09:22+00:00",
   "apple": null,
   "artist": null,
   "genre": "Dance / DJ"
@@ -1300,6 +1414,12 @@
   "apple": "https://music.apple.com/us/artist/sev-lezu/6789400347",
   "artist": "SEV LEZU",
   "genre": null
+ },
+ "high-water-mark|2027-01-26|kjjessiconkaraokenightfree": {
+  "added": "2026-12-30T14:09:22+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": "Karaoke"
  },
  "high-water-mark|2027-01-27|shadypinesopenmic": {
   "added": "",
@@ -1751,12 +1871,6 @@
   "artist": "GRANDIFOLIA",
   "genre": "Indie & Alternative"
  },
- "jack-london-revue|2027-01-10|burlyqrevue": {
-  "added": "",
-  "apple": null,
-  "artist": null,
-  "genre": "Burlesque & Drag"
- },
  "jack-london-revue|2027-01-14|melbrownb3organgroupjazztitanthursdays": {
   "added": "",
   "apple": "https://music.apple.com/us/artist/mel-brown-b-3-organ-group/1067471254",
@@ -1894,6 +2008,12 @@
   "apple": "https://music.apple.com/us/artist/mouse-powell/567485340",
   "artist": "Mouse Powell",
   "genre": "Hip-Hop & R&B"
+ },
+ "jack-london-revue|2027-02-14|ifuwereminevalentinesparty": {
+  "added": "2026-12-30T14:09:22+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": "Dance / DJ"
  },
  "jack-london-revue|2027-02-18|reverendhortonheat": {
   "added": "",
@@ -2951,6 +3071,12 @@
   "artist": "Lotus",
   "genre": "Rock"
  },
+ "revolution-hall|2027-02-02|lowbarchorale": {
+  "added": "2026-12-30T14:09:22+00:00",
+  "apple": null,
+  "artist": "The Low Bar Chorale",
+  "genre": null
+ },
  "revolution-hall|2027-02-03|celebratingthe100thbirthdayofstangetzandantoniocarlosjobim": {
   "added": "",
   "apple": null,
@@ -3041,11 +3167,11 @@
   "artist": "JERRY JOSEPH & THE JACKMORMONS",
   "genre": "Rock"
  },
- "star-theater|2027-01-03|churchofhivedarkdanceparty": {
-  "added": "2026-12-29T14:10:57+00:00",
+ "star-theater|2027-01-03|churchofhiveskullysinead": {
+  "added": "2026-12-30T14:09:22+00:00",
   "apple": null,
-  "artist": null,
-  "genre": "Dance / DJ"
+  "artist": "CHURCH OF HIVE",
+  "genre": null
  },
  "star-theater|2027-01-09|ultrahive": {
   "added": "",
@@ -3100,6 +3226,12 @@
   "apple": "https://music.apple.com/us/artist/ebk-young-joc/1473852857",
   "artist": "EBK YOUNG JOC",
   "genre": "Hip-Hop & R&B"
+ },
+ "star-theater|2027-02-04|jordantsamoryitrinitysoundz": {
+  "added": "2026-12-30T14:09:22+00:00",
+  "apple": "https://music.apple.com/us/artist/jordan-t/618278567",
+  "artist": "Jordan T",
+  "genre": "World & Latin"
  },
  "star-theater|2027-02-05|honeydromedopameanearkillerredfishbluefish": {
   "added": "",

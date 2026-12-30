@@ -1,22 +1,6 @@
 {
- "updated_at": "2026-12-29T14:10:25+00:00",
+ "updated_at": "2026-12-30T14:09:04+00:00",
  "events": [
-  {
-   "dedup_key": "dantes|2026-12-28|karaokefromhell",
-   "venue_id": "dantes",
-   "title": "KARAOKE FROM HELL",
-   "date": "2026-12-28",
-   "time": "21:00",
-   "price": "$8.26",
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.danteslive.com/tm-event/karaoke-from-hell/",
-   "source_urls": [
-    "https://www.danteslive.com/tm-event/karaoke-from-hell/"
-   ],
-   "is_demo": false
-  },
   {
    "dedup_key": "jack-london-revue|2026-12-29|seanholmesband",
    "venue_id": "jack-london-revue",
@@ -180,7 +164,7 @@
   {
    "dedup_key": "dantes|2026-12-31|jerryjosephandthejackmormons",
    "venue_id": "dantes",
-   "title": "JERRY JOSEPH & THE JACKMORMONS",
+   "title": "JERRY JOSEPH & THE JACKMORMONS with Brooklyn Dell And The Revelators",
    "date": "2026-12-31",
    "time": "21:00",
    "price": "$31.39–$160.14",
@@ -402,6 +386,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "dantes|2027-01-01|hotwaxdiscoglammetalpunkhiphop",
+   "venue_id": "dantes",
+   "title": "HOTWAX disco~glam~metal~punk~hiphop",
+   "date": "2027-01-01",
+   "time": "23:55",
+   "price": "$2.08",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop/",
+   "source_urls": [
+    "https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "high-water-mark|2027-01-01|noahtheghost",
    "venue_id": "high-water-mark",
    "title": "NOAHTHEGHOST",
@@ -530,6 +530,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "dantes|2027-01-02|smashdiscoglammetalpunkhiphop",
+   "venue_id": "dantes",
+   "title": "SMASH disco~glam~metal~punk-hiphop",
+   "date": "2027-01-02",
+   "time": "23:55",
+   "price": "$1.05",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop/",
+   "source_urls": [
+    "https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "crystal-ballroom|2027-01-02|2ndannualdryjanuaryfest",
    "venue_id": "crystal-ballroom",
    "title": "2nd Annual Dry January Fest",
@@ -610,9 +626,9 @@
    "is_demo": false
   },
   {
-   "dedup_key": "star-theater|2027-01-03|churchofhivedarkdanceparty",
+   "dedup_key": "star-theater|2027-01-03|churchofhiveskullysinead",
    "venue_id": "star-theater",
-   "title": "CHURCH OF HIVE : DARK DANCE PARTY",
+   "title": "CHURCH OF HIVE : SKULLY : SINEAD",
    "date": "2027-01-03",
    "time": "21:00",
    "price": "$6.20",
@@ -622,6 +638,22 @@
    "source_url": "https://www.startheaterportland.com/tm-event/church-of-hive-2/",
    "source_urls": [
     "https://www.startheaterportland.com/tm-event/church-of-hive-2/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "dantes|2027-01-03|sinfernocabaret",
+   "venue_id": "dantes",
+   "title": "SINFERNO CABARET",
+   "date": "2027-01-03",
+   "time": "21:00",
+   "price": "$13.91–$313.61",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.danteslive.com/tm-event/sinferno-cabaret/",
+   "source_urls": [
+    "https://www.danteslive.com/tm-event/sinferno-cabaret/"
    ],
    "is_demo": false
   },
@@ -654,6 +686,22 @@
    "source_url": "https://bar.blackwaterpdx.com/",
    "source_urls": [
     "https://bar.blackwaterpdx.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "dantes|2027-01-04|karaokefromhell",
+   "venue_id": "dantes",
+   "title": "KARAOKE FROM HELL",
+   "date": "2027-01-04",
+   "time": "21:00",
+   "price": "$8.26",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.danteslive.com/tm-event/karaoke-from-hell/",
+   "source_urls": [
+    "https://www.danteslive.com/tm-event/karaoke-from-hell/"
    ],
    "is_demo": false
   },
@@ -914,6 +962,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "dantes|2027-01-08|hotwaxdiscoglammetalpunkhiphop",
+   "venue_id": "dantes",
+   "title": "HOTWAX disco~glam~metal~punk~hiphop",
+   "date": "2027-01-08",
+   "time": "23:55",
+   "price": "$2.08",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop-2/",
+   "source_urls": [
+    "https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop-2/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "crystal-ballroom|2027-01-08|battleofthemcmenaminsbands",
    "venue_id": "crystal-ballroom",
    "title": "Battle of the McMenamins Bands",
@@ -1170,6 +1234,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "dantes|2027-01-09|smashdiscoglammetalpunkhiphop",
+   "venue_id": "dantes",
+   "title": "SMASH disco~glam~metal~punk-hiphop",
+   "date": "2027-01-09",
+   "time": "23:55",
+   "price": "$1.05",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop-2/",
+   "source_urls": [
+    "https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop-2/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "twilight-cafe|2027-01-09|cumbianight",
    "venue_id": "twilight-cafe",
    "title": "Cumbia Night!!!",
@@ -1230,22 +1310,6 @@
    "source_url": "https://www.startheaterportland.com/tm-event/church-of-hive-3/",
    "source_urls": [
     "https://www.startheaterportland.com/tm-event/church-of-hive-3/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "jack-london-revue|2027-01-10|burlyqrevue",
-   "venue_id": "jack-london-revue",
-   "title": "BURLY-Q REVUE",
-   "date": "2027-01-10",
-   "time": "22:30",
-   "price": "$26.24",
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-11/",
-   "source_urls": [
-    "https://www.jacklondonrevue.com/tm-event/burly-q-revue-11/"
    ],
    "is_demo": false
   },
@@ -1586,6 +1650,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "dantes|2027-01-15|hotwaxdiscoglammetalpunkhiphop",
+   "venue_id": "dantes",
+   "title": "HOTWAX disco~glam~metal~punk~hiphop",
+   "date": "2027-01-15",
+   "time": "23:55",
+   "price": "$2.08",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop-4/",
+   "source_urls": [
+    "https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop-4/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "crystal-ballroom|2027-01-15|djmeredithmarks",
    "venue_id": "crystal-ballroom",
    "title": "DJ Meredith Marks",
@@ -1774,6 +1854,22 @@
    "source_url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-8/",
    "source_urls": [
     "https://www.jacklondonrevue.com/tm-event/burly-q-revue-8/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "dantes|2027-01-16|smashdiscoglammetalpunkhiphop",
+   "venue_id": "dantes",
+   "title": "SMASH disco~glam~metal~punk-hiphop",
+   "date": "2027-01-16",
+   "time": "23:55",
+   "price": "$1.05",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop-3/",
+   "source_urls": [
+    "https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop-3/"
    ],
    "is_demo": false
   },
@@ -2068,7 +2164,7 @@
   {
    "dedup_key": "dantes|2027-01-21|mouthfeel",
    "venue_id": "dantes",
-   "title": "MOUTHFEEL with Lexi Nevermind and Male Biter",
+   "title": "MOUTHFEEL with Lexi Nevermind, Tragic lovers, and Male Biter",
    "date": "2027-01-21",
    "time": "21:00",
    "price": "$17.00",
@@ -2222,6 +2318,22 @@
    "source_url": "https://www.etix.com/ticket/p/71666833/tapers-choice-portland-mississippi-studios",
    "source_urls": [
     "https://www.etix.com/ticket/p/71666833/tapers-choice-portland-mississippi-studios"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "dantes|2027-01-22|hotwaxdiscoglammetalpunkhiphop",
+   "venue_id": "dantes",
+   "title": "HOTWAX disco~glam~metal~punk~hiphop",
+   "date": "2027-01-22",
+   "time": "23:55",
+   "price": "$2.08",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop-5/",
+   "source_urls": [
+    "https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop-5/"
    ],
    "is_demo": false
   },
@@ -2434,6 +2546,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "dantes|2027-01-23|smashdiscoglammetalpunkhiphop",
+   "venue_id": "dantes",
+   "title": "SMASH disco~glam~metal~punk-hiphop",
+   "date": "2027-01-23",
+   "time": "23:55",
+   "price": "$1.05",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop-4/",
+   "source_urls": [
+    "https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop-4/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "high-water-mark|2027-01-23|ils",
    "venue_id": "high-water-mark",
    "title": "ILS",
@@ -2542,6 +2670,22 @@
    "source_url": "https://www.etix.com/ticket/p/39215187/sam-burton-portland-mississippi-studios",
    "source_urls": [
     "https://www.etix.com/ticket/p/39215187/sam-burton-portland-mississippi-studios"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "high-water-mark|2027-01-26|kjjessiconkaraokenightfree",
+   "venue_id": "high-water-mark",
+   "title": "KJ JESSICON – Karaoke Night - Free!",
+   "date": "2027-01-26",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.highwatermarklounge.com/",
+   "source_urls": [
+    "https://www.highwatermarklounge.com/"
    ],
    "is_demo": false
   },
@@ -2898,6 +3042,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "dantes|2027-01-29|hotwaxdiscoglammetalpunkhiphop",
+   "venue_id": "dantes",
+   "title": "HOTWAX disco~glam~metal~punk~hiphop",
+   "date": "2027-01-29",
+   "time": "23:55",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop-6/",
+   "source_urls": [
+    "https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop-6/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "crystal-ballroom|2027-01-29|portlandsfolkfestival",
    "venue_id": "crystal-ballroom",
    "title": "Portland's Folk Festival",
@@ -3138,6 +3298,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "dantes|2027-01-30|smashdiscoglammetalpunkhiphop",
+   "venue_id": "dantes",
+   "title": "SMASH disco~glam~metal~punk-hiphop",
+   "date": "2027-01-30",
+   "time": "23:55",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop-5/",
+   "source_urls": [
+    "https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop-5/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "high-water-mark|2027-01-30|killmichael",
    "venue_id": "high-water-mark",
    "title": "KILL MICHAEL",
@@ -3298,6 +3474,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "revolution-hall|2027-02-02|lowbarchorale",
+   "venue_id": "revolution-hall",
+   "title": "The Low Bar Chorale",
+   "date": "2027-02-02",
+   "time": "19:30",
+   "price": null,
+   "age_limit": "Ages 21 and up",
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.etix.com/ticket/p/84046129/the-low-bar-chorale-portland-show-bar-at-revolution-hall",
+   "source_urls": [
+    "https://www.etix.com/ticket/p/84046129/the-low-bar-chorale-portland-show-bar-at-revolution-hall"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "revolution-hall|2027-02-03|celebratingthe100thbirthdayofstangetzandantoniocarlosjobim",
    "venue_id": "revolution-hall",
    "title": "Celebrating the 100th Birthday of Stan Getz and Antonio Carlos Jobim",
@@ -3438,6 +3630,22 @@
    "source_url": "https://www.etix.com/ticket/p/88534334/brandy-clarktake-flight-world-tour-portland-revolution-hall",
    "source_urls": [
     "https://www.etix.com/ticket/p/88534334/brandy-clarktake-flight-world-tour-portland-revolution-hall"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "star-theater|2027-02-04|jordantsamoryitrinitysoundz",
+   "venue_id": "star-theater",
+   "title": "Jordan T, Samory I, Trinity Soundz",
+   "date": "2027-02-04",
+   "time": "20:00",
+   "price": "$32.42",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.startheaterportland.com/tm-event/jordan-t-samory-i/",
+   "source_urls": [
+    "https://www.startheaterportland.com/tm-event/jordan-t-samory-i/"
    ],
    "is_demo": false
   },
@@ -3614,6 +3822,22 @@
    "source_url": "https://www.danteslive.com/tm-event/the-mummies/",
    "source_urls": [
     "https://www.danteslive.com/tm-event/the-mummies/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "dantes|2027-02-05|hotwaxdiscoglammetalpunkhiphop",
+   "venue_id": "dantes",
+   "title": "HOTWAX disco~glam~metal~punk~hiphop",
+   "date": "2027-02-05",
+   "time": "23:55",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop-7/",
+   "source_urls": [
+    "https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop-7/"
    ],
    "is_demo": false
   },
@@ -3806,6 +4030,22 @@
    "source_url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-12/",
    "source_urls": [
     "https://www.jacklondonrevue.com/tm-event/burly-q-revue-12/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "dantes|2027-02-06|smashdiscoglammetalpunkhiphop",
+   "venue_id": "dantes",
+   "title": "SMASH disco~glam~metal~punk-hiphop",
+   "date": "2027-02-06",
+   "time": "23:55",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop-6/",
+   "source_urls": [
+    "https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop-6/"
    ],
    "is_demo": false
   },
@@ -4194,6 +4434,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "dantes|2027-02-12|hotwaxdiscoglammetalpunkhiphop",
+   "venue_id": "dantes",
+   "title": "HOTWAX disco~glam~metal~punk~hiphop",
+   "date": "2027-02-12",
+   "time": "23:55",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop-8/",
+   "source_urls": [
+    "https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop-8/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "crystal-ballroom|2027-02-12|abbiegamboa",
    "venue_id": "crystal-ballroom",
    "title": "Abbie Gamboa",
@@ -4354,6 +4610,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "dantes|2027-02-13|smashdiscoglammetalpunkhiphop",
+   "venue_id": "dantes",
+   "title": "SMASH disco~glam~metal~punk-hiphop",
+   "date": "2027-02-13",
+   "time": "23:55",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop-7/",
+   "source_urls": [
+    "https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop-7/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "crystal-ballroom|2027-02-13|2000scupidsball",
    "venue_id": "crystal-ballroom",
    "title": "2000s Cupid’s Ball",
@@ -4398,6 +4670,22 @@
    "source_url": "https://www.etix.com/ticket/p/73375478/colin-mochrie-friends-valentines-day-show-portland-aladdin-theater",
    "source_urls": [
     "https://www.etix.com/ticket/p/73375478/colin-mochrie-friends-valentines-day-show-portland-aladdin-theater"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "jack-london-revue|2027-02-14|ifuwereminevalentinesparty",
+   "venue_id": "jack-london-revue",
+   "title": "IF U WERE MINE Valentines Party",
+   "date": "2027-02-14",
+   "time": "19:00",
+   "price": "$26.24–$206.49",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.jacklondonrevue.com/tm-event/if-u-were-mine-valentines-party/",
+   "source_urls": [
+    "https://www.jacklondonrevue.com/tm-event/if-u-were-mine-valentines-party/"
    ],
    "is_demo": false
   },
@@ -4770,6 +5058,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "dantes|2027-02-19|hotwaxdiscoglammetalpunkhiphop",
+   "venue_id": "dantes",
+   "title": "HOTWAX disco~glam~metal~punk~hiphop",
+   "date": "2027-02-19",
+   "time": "23:55",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop-9/",
+   "source_urls": [
+    "https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop-9/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "crystal-ballroom|2027-02-19|trampledbyturtles",
    "venue_id": "crystal-ballroom",
    "title": "Trampled by Turtles",
@@ -4944,6 +5248,22 @@
    "source_url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-14/",
    "source_urls": [
     "https://www.jacklondonrevue.com/tm-event/burly-q-revue-14/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "dantes|2027-02-20|smashdiscoglammetalpunkhiphop",
+   "venue_id": "dantes",
+   "title": "SMASH disco~glam~metal~punk-hiphop",
+   "date": "2027-02-20",
+   "time": "23:55",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop-8/",
+   "source_urls": [
+    "https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop-8/"
    ],
    "is_demo": false
   },
@@ -5364,6 +5684,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "dantes|2027-02-26|hotwaxdiscoglammetalpunkhiphop",
+   "venue_id": "dantes",
+   "title": "HOTWAX disco~glam~metal~punk~hiphop",
+   "date": "2027-02-26",
+   "time": "23:55",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop-10/",
+   "source_urls": [
+    "https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop-10/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "high-water-mark|2027-02-26|acephalix",
    "venue_id": "high-water-mark",
    "title": "ACEPHALIX",
@@ -5520,6 +5856,22 @@
    "source_url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-19/",
    "source_urls": [
     "https://www.jacklondonrevue.com/tm-event/burly-q-revue-19/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "dantes|2027-02-27|smashdiscoglammetalpunkhiphop",
+   "venue_id": "dantes",
+   "title": "SMASH disco~glam~metal~punk-hiphop",
+   "date": "2027-02-27",
+   "time": "23:55",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop-9/",
+   "source_urls": [
+    "https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop-9/"
    ],
    "is_demo": false
   },

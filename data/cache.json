@@ -932,6 +932,10 @@
    "apple": null,
    "genre": null
   },
+  "jordant": {
+   "apple": "https://music.apple.com/us/artist/jordan-t/618278567",
+   "genre": "World & Latin"
+  },
   "josejamessingssinatra": {
    "apple": null,
    "genre": null
@@ -2477,6 +2481,46 @@
    "movie": false,
    "price": "$29.85"
   },
+  "https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop-10/": {
+   "checked": "2026-12-30",
+   "movie": false,
+   "price": null
+  },
+  "https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop-2/": {
+   "checked": "2026-12-30",
+   "movie": false,
+   "price": "$2.08"
+  },
+  "https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop-4/": {
+   "checked": "2026-12-30",
+   "movie": false,
+   "price": "$2.08"
+  },
+  "https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop-5/": {
+   "checked": "2026-12-30",
+   "movie": false,
+   "price": "$2.08"
+  },
+  "https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop-6/": {
+   "checked": "2026-12-30",
+   "movie": false,
+   "price": null
+  },
+  "https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop-7/": {
+   "checked": "2026-12-30",
+   "movie": false,
+   "price": null
+  },
+  "https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop-8/": {
+   "checked": "2026-12-30",
+   "movie": false,
+   "price": null
+  },
+  "https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop-9/": {
+   "checked": "2026-12-30",
+   "movie": false,
+   "price": null
+  },
   "https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop/": {
    "checked": "2026-12-25",
    "movie": false,
@@ -2542,8 +2586,53 @@
    "movie": false,
    "price": "$13.91–$313.61"
   },
+  "https://www.danteslive.com/tm-event/sinferno-cabaret/": {
+   "checked": "2026-12-30",
+   "movie": false,
+   "price": "$13.91–$313.61"
+  },
+  "https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop-2/": {
+   "checked": "2026-12-30",
+   "movie": false,
+   "price": "$1.05"
+  },
   "https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop-3/": {
    "checked": "2026-12-25",
+   "movie": false,
+   "price": "$1.05"
+  },
+  "https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop-4/": {
+   "checked": "2026-12-30",
+   "movie": false,
+   "price": "$1.05"
+  },
+  "https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop-5/": {
+   "checked": "2026-12-30",
+   "movie": false,
+   "price": null
+  },
+  "https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop-6/": {
+   "checked": "2026-12-30",
+   "movie": false,
+   "price": null
+  },
+  "https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop-7/": {
+   "checked": "2026-12-30",
+   "movie": false,
+   "price": null
+  },
+  "https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop-8/": {
+   "checked": "2026-12-30",
+   "movie": false,
+   "price": null
+  },
+  "https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop-9/": {
+   "checked": "2026-12-30",
+   "movie": false,
+   "price": null
+  },
+  "https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop/": {
+   "checked": "2026-12-30",
    "movie": false,
    "price": "$1.05"
   },
@@ -2956,6 +3045,11 @@
    "checked": "2026-12-25",
    "movie": false,
    "price": "$36.54–$268.29"
+  },
+  "https://www.jacklondonrevue.com/tm-event/if-u-were-mine-valentines-party/": {
+   "checked": "2026-12-30",
+   "movie": false,
+   "price": "$26.24–$206.49"
   },
   "https://www.jacklondonrevue.com/tm-event/iron-prophecy-bob-marley-b-day-bash/": {
    "checked": "2026-12-25",
@@ -3372,6 +3466,11 @@
    "movie": false,
    "price": "$25.21"
   },
+  "https://www.startheaterportland.com/tm-event/jordan-t-samory-i/": {
+   "checked": "2026-12-30",
+   "movie": false,
+   "price": "$32.42"
+  },
   "https://www.startheaterportland.com/tm-event/jose-james-sings-sinatra-2/": {
    "checked": "2026-12-25",
    "movie": false,
@@ -3611,30 +3710,50 @@
   "dantes|2026-12-27|sinfernocabaret": "",
   "dantes|2026-12-28|karaokefromhell": "",
   "dantes|2026-12-31|jerryjosephandthejackmormons": "",
+  "dantes|2027-01-01|hotwaxdiscoglammetalpunkhiphop": "2026-12-30T14:09:22+00:00",
   "dantes|2027-01-02|chronicillness": "",
+  "dantes|2027-01-02|smashdiscoglammetalpunkhiphop": "2026-12-30T14:09:22+00:00",
   "dantes|2027-01-03|arthurbuezofollowedbysinfernocabaret": "",
+  "dantes|2027-01-03|sinfernocabaret": "2026-12-30T14:09:22+00:00",
+  "dantes|2027-01-04|karaokefromhell": "2026-12-30T14:09:22+00:00",
   "dantes|2027-01-07|dalaran": "",
+  "dantes|2027-01-08|hotwaxdiscoglammetalpunkhiphop": "2026-12-30T14:09:22+00:00",
   "dantes|2027-01-08|winterfest2027day1": "",
+  "dantes|2027-01-09|smashdiscoglammetalpunkhiphop": "2026-12-30T14:09:22+00:00",
   "dantes|2027-01-09|winterfest2027day2": "",
   "dantes|2027-01-13|popsmear": "",
+  "dantes|2027-01-15|hotwaxdiscoglammetalpunkhiphop": "2026-12-30T14:09:22+00:00",
   "dantes|2027-01-15|mustardplug": "",
+  "dantes|2027-01-16|smashdiscoglammetalpunkhiphop": "2026-12-30T14:09:22+00:00",
   "dantes|2027-01-16|wackenmetalbattle": "",
   "dantes|2027-01-19|dominiqueandthediamonds": "",
   "dantes|2027-01-21|mouthfeel": "",
   "dantes|2027-01-22|alloutalbumrelease": "",
+  "dantes|2027-01-22|hotwaxdiscoglammetalpunkhiphop": "2026-12-30T14:09:22+00:00",
+  "dantes|2027-01-23|smashdiscoglammetalpunkhiphop": "2026-12-30T14:09:22+00:00",
   "dantes|2027-01-23|westernstandardtime": "",
   "dantes|2027-01-26|escapefromthezoo": "",
   "dantes|2027-01-28|drowns": "",
+  "dantes|2027-01-29|hotwaxdiscoglammetalpunkhiphop": "2026-12-30T14:09:22+00:00",
   "dantes|2027-01-29|trha": "",
   "dantes|2027-01-30|coven6669": "",
+  "dantes|2027-01-30|smashdiscoglammetalpunkhiphop": "2026-12-30T14:09:22+00:00",
   "dantes|2027-02-04|briefsandthedarts": "",
+  "dantes|2027-02-05|hotwaxdiscoglammetalpunkhiphop": "2026-12-30T14:09:22+00:00",
   "dantes|2027-02-05|mummies": "",
+  "dantes|2027-02-06|smashdiscoglammetalpunkhiphop": "2026-12-30T14:09:22+00:00",
   "dantes|2027-02-06|toodycoleandherband": "",
+  "dantes|2027-02-12|hotwaxdiscoglammetalpunkhiphop": "2026-12-30T14:09:22+00:00",
   "dantes|2027-02-13|blackhearts": "",
+  "dantes|2027-02-13|smashdiscoglammetalpunkhiphop": "2026-12-30T14:09:22+00:00",
   "dantes|2027-02-17|beyondcreationtheaura15thanniversarytour": "",
   "dantes|2027-02-18|jeffreynothing": "",
+  "dantes|2027-02-19|hotwaxdiscoglammetalpunkhiphop": "2026-12-30T14:09:22+00:00",
   "dantes|2027-02-20|reverendhortonheat": "",
+  "dantes|2027-02-20|smashdiscoglammetalpunkhiphop": "2026-12-30T14:09:22+00:00",
   "dantes|2027-02-26|emovspoppunkmyspacemusicvideoparty": "",
+  "dantes|2027-02-26|hotwaxdiscoglammetalpunkhiphop": "2026-12-30T14:09:22+00:00",
+  "dantes|2027-02-27|smashdiscoglammetalpunkhiphop": "2026-12-30T14:09:22+00:00",
   "dantes|2027-03-05|angelmaker": "",
   "dantes|2027-03-06|twerkdusoleil8": "2026-12-29T14:10:57+00:00",
   "dantes|2027-03-10|exterminationdismemberment": "",
@@ -3703,6 +3822,7 @@
   "high-water-mark|2027-01-22|greatfalls": "",
   "high-water-mark|2027-01-23|ils": "2026-12-28T14:20:31+00:00",
   "high-water-mark|2027-01-24|sevlezu": "2026-12-29T14:10:57+00:00",
+  "high-water-mark|2027-01-26|kjjessiconkaraokenightfree": "2026-12-30T14:09:22+00:00",
   "high-water-mark|2027-01-27|shadypinesopenmic": "",
   "high-water-mark|2027-01-28|henderfestiii": "",
   "high-water-mark|2027-01-29|xsuns": "",
@@ -3805,6 +3925,7 @@
   "jack-london-revue|2027-02-12|vincengarcia": "",
   "jack-london-revue|2027-02-13|burlyqrevue": "",
   "jack-london-revue|2027-02-13|mousepowell": "",
+  "jack-london-revue|2027-02-14|ifuwereminevalentinesparty": "2026-12-30T14:09:22+00:00",
   "jack-london-revue|2027-02-18|reverendhortonheat": "",
   "jack-london-revue|2027-02-19|triosubtonic": "",
   "jack-london-revue|2027-02-20|burlyqrevue": "",
@@ -3981,6 +4102,7 @@
   "revolution-hall|2027-01-29|willametteweeksfunniestfive": "",
   "revolution-hall|2027-01-30|badsunsdisappearhereatenyearcelebration": "",
   "revolution-hall|2027-01-31|lotus": "",
+  "revolution-hall|2027-02-02|lowbarchorale": "2026-12-30T14:09:22+00:00",
   "revolution-hall|2027-02-03|celebratingthe100thbirthdayofstangetzandantoniocarlosjobim": "",
   "revolution-hall|2027-02-03|peoplesjam": "2026-12-29T14:10:57+00:00",
   "revolution-hall|2027-02-04|brandyclarktakeflightworldtour": "",
@@ -3999,6 +4121,7 @@
   "star-theater|2027-01-02|jerryjosephandthejackmormons": "",
   "star-theater|2027-01-03|churchofhive": "",
   "star-theater|2027-01-03|churchofhivedarkdanceparty": "2026-12-29T14:10:57+00:00",
+  "star-theater|2027-01-03|churchofhiveskullysinead": "2026-12-30T14:09:22+00:00",
   "star-theater|2027-01-09|ultrahive": "",
   "star-theater|2027-01-10|churchofhive": "",
   "star-theater|2027-01-16|chervonas20thanniversaryoldnewyear": "",
@@ -4008,6 +4131,7 @@
   "star-theater|2027-01-24|lydialunch": "",
   "star-theater|2027-01-29|nbridaz": "",
   "star-theater|2027-01-30|ebkyoungjoc": "",
+  "star-theater|2027-02-04|jordantsamoryitrinitysoundz": "2026-12-30T14:09:22+00:00",
   "star-theater|2027-02-05|honeydromedopameanearkillerredfishbluefish": "",
   "star-theater|2027-02-06|nerosdayatdisneyland": "",
   "star-theater|2027-02-07|hauntme": "",
