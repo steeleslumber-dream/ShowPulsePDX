@@ -1,38 +1,6 @@
 {
- "updated_at": "2026-12-30T14:09:04+00:00",
+ "updated_at": "2026-12-31T14:08:54+00:00",
  "events": [
-  {
-   "dedup_key": "jack-london-revue|2026-12-29|seanholmesband",
-   "venue_id": "jack-london-revue",
-   "title": "The Sean Holmes Band",
-   "date": "2026-12-29",
-   "time": "20:00",
-   "price": "$26.24–$206.49",
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.jacklondonrevue.com/tm-event/the-sean-holmes-band/",
-   "source_urls": [
-    "https://www.jacklondonrevue.com/tm-event/the-sean-holmes-band/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "high-water-mark|2026-12-29|kjjessiconkaraokenightfree",
-   "venue_id": "high-water-mark",
-   "title": "KJ JESSICON – Karaoke Night - Free!",
-   "date": "2026-12-29",
-   "time": null,
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.highwatermarklounge.com/",
-   "source_urls": [
-    "https://www.highwatermarklounge.com/"
-   ],
-   "is_demo": false
-  },
   {
    "dedup_key": "jack-london-revue|2026-12-30|jerryjosephandthejackmormons",
    "venue_id": "jack-london-revue",
@@ -503,7 +471,7 @@
    "title": "CUMBIATRON: THE CUMBIA RAVE",
    "date": "2027-01-02",
    "time": "21:00",
-   "price": "$13.15 – $19.17",
+   "price": "$13.15 – $31.84",
    "age_limit": "21+",
    "event_type": "music",
    "source": "website",
@@ -546,22 +514,6 @@
    "is_demo": false
   },
   {
-   "dedup_key": "crystal-ballroom|2027-01-02|2ndannualdryjanuaryfest",
-   "venue_id": "crystal-ballroom",
-   "title": "2nd Annual Dry January Fest",
-   "date": "2027-01-02",
-   "time": null,
-   "price": "$28",
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.crystalballroompdx.com/events/273672-2nd-annual-dry-january-fest/",
-   "source_urls": [
-    "https://www.crystalballroompdx.com/events/273672-2nd-annual-dry-january-fest/"
-   ],
-   "is_demo": false
-  },
-  {
    "dedup_key": "blackwater-bar|2027-01-02|fakedustlevelverdantforcezerosanity",
    "venue_id": "blackwater-bar",
    "title": "FAKE DUST / LEVEL / VERDANT FORCE / ZERO SANITY",
@@ -590,6 +542,22 @@
    "source_url": "https://www.highwatermarklounge.com/",
    "source_urls": [
     "https://www.highwatermarklounge.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "crystal-ballroom|2027-01-02|nabeveragefest",
+   "venue_id": "crystal-ballroom",
+   "title": "NA Beverage Fest",
+   "date": "2027-01-02",
+   "time": null,
+   "price": "$28",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.crystalballroompdx.com/events/273672-na-beverage-fest/",
+   "source_urls": [
+    "https://www.crystalballroompdx.com/events/273672-na-beverage-fest/"
    ],
    "is_demo": false
   },
@@ -664,7 +632,7 @@
    "date": "2027-01-03",
    "time": null,
    "price": null,
-   "age_limit": "All Ages",
+   "age_limit": "21+ Ages",
    "event_type": "music",
    "source": "website",
    "source_url": "https://www.twilightcafeandbar.com/",
@@ -734,22 +702,6 @@
    "source_url": "https://www.highwatermarklounge.com/",
    "source_urls": [
     "https://www.highwatermarklounge.com/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "crystal-ballroom|2027-01-05|ninajirachi",
-   "venue_id": "crystal-ballroom",
-   "title": "Ninajirachi",
-   "date": "2027-01-05",
-   "time": null,
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.crystalballroompdx.com/events/279011-ninajirachi/",
-   "source_urls": [
-    "https://www.crystalballroompdx.com/events/279011-ninajirachi/"
    ],
    "is_demo": false
   },
@@ -990,6 +942,22 @@
    "source_url": "https://www.crystalballroompdx.com/events/280282-battle-of-the-mcmenamins-bands/",
    "source_urls": [
     "https://www.crystalballroompdx.com/events/280282-battle-of-the-mcmenamins-bands/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "twilight-cafe|2027-01-08|gossip5minutesindramaportlanddatingedition",
+   "venue_id": "twilight-cafe",
+   "title": "Gossip! 5 Minutes in Drama-Portland Dating Edition w/ Mx. Dahlia Belle, Nick Altishin, Danelle Porter",
+   "date": "2027-01-08",
+   "time": null,
+   "price": null,
+   "age_limit": "21+ Ages",
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.twilightcafeandbar.com/",
+   "source_urls": [
+    "https://www.twilightcafeandbar.com/"
    ],
    "is_demo": false
   },
@@ -3074,6 +3042,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "twilight-cafe|2027-01-29|sadboyunion",
+   "venue_id": "twilight-cafe",
+   "title": "Sad Boy Union w/ 3ST, Vicious Cycle, WALLCRAWLER",
+   "date": "2027-01-29",
+   "time": null,
+   "price": "$13.39",
+   "age_limit": "21+ Ages",
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.twilightcafeandbar.com/",
+   "source_urls": [
+    "https://www.twilightcafeandbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "high-water-mark|2027-01-29|xsuns",
    "venue_id": "high-water-mark",
    "title": "X SUNS",
@@ -3310,6 +3294,22 @@
    "source_url": "https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop-5/",
    "source_urls": [
     "https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop-5/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "twilight-cafe|2027-01-30|damag3",
+   "venue_id": "twilight-cafe",
+   "title": "DAMAG3 (Album Release Party)",
+   "date": "2027-01-30",
+   "time": null,
+   "price": "$21.89",
+   "age_limit": "21+ Ages",
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.twilightcafeandbar.com/",
+   "source_urls": [
+    "https://www.twilightcafeandbar.com/"
    ],
    "is_demo": false
   },
@@ -3858,6 +3858,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "twilight-cafe|2027-02-05|kingghidorah",
+   "venue_id": "twilight-cafe",
+   "title": "King Ghidorah w/ The Exploding Whales, The Misery Science, River City Ruin",
+   "date": "2027-02-05",
+   "time": null,
+   "price": null,
+   "age_limit": "21+ Ages",
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.twilightcafeandbar.com/",
+   "source_urls": [
+    "https://www.twilightcafeandbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "revolution-hall|2027-02-06|michaelshannonandjasonnarducyandfriendsplayremsdocument",
    "venue_id": "revolution-hall",
    "title": "Michael Shannon & Jason Narducy and Friends play R.E.M.’s Document",
@@ -4066,6 +4082,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "twilight-cafe|2027-02-06|nopefx",
+   "venue_id": "twilight-cafe",
+   "title": "NOpeFX (NOFX Tribute) w/ Me Last and the Takey Takeys (Me First and the Gimme Gimmes Tribute)",
+   "date": "2027-02-06",
+   "time": null,
+   "price": "$19.23",
+   "age_limit": "21+ Ages",
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.twilightcafeandbar.com/",
+   "source_urls": [
+    "https://www.twilightcafeandbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "jack-london-revue|2027-02-07|kahilelzabarethnicheritageensembleblackhistorymonthtourearlyshow",
    "venue_id": "jack-london-revue",
    "title": "Kahil El'Zabar – Ethnic Heritage Ensemble – Black History Month Tour – EARLY SHOW",
@@ -4174,6 +4206,22 @@
    "source_url": "https://wonderballroom.com/event/wolves-in-the-throne-room/wonder-ballroom/portland-oregon/",
    "source_urls": [
     "https://wonderballroom.com/event/wolves-in-the-throne-room/wonder-ballroom/portland-oregon/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "twilight-cafe|2027-02-09|possessedbypauljames",
+   "venue_id": "twilight-cafe",
+   "title": "Possessed by Paul James w/ Lightnin' Luke, Aage Birch",
+   "date": "2027-02-09",
+   "time": null,
+   "price": null,
+   "age_limit": "21+ Ages",
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.twilightcafeandbar.com/",
+   "source_urls": [
+    "https://www.twilightcafeandbar.com/"
    ],
    "is_demo": false
   },
@@ -4930,18 +4978,18 @@
    "is_demo": false
   },
   {
-   "dedup_key": "revolution-hall|2027-02-19|bouncingsoulsborntobetour",
+   "dedup_key": "revolution-hall|2027-02-19|thebouncingsoulsborntobetour",
    "venue_id": "revolution-hall",
-   "title": "THE BOUNCING SOULS 'Born To Be Tour' with The Suicide Machines",
+   "title": "SOLD OUT: THE BOUNCING SOULS 'Born To Be Tour' with The Suicide Machines",
    "date": "2027-02-19",
    "time": "19:00",
    "price": null,
    "age_limit": "All Ages",
    "event_type": "music",
    "source": "website",
-   "source_url": "https://www.etix.com/ticket/p/65714859/the-bouncing-souls-born-to-be-tourwith-the-suicide-machines-portland-revolution-hall",
+   "source_url": "https://www.etix.com/ticket/p/65714859/sold-outthe-bouncing-souls-born-to-be-tourwith-the-suicide-machines-portland-revolution-hall",
    "source_urls": [
-    "https://www.etix.com/ticket/p/65714859/the-bouncing-souls-born-to-be-tourwith-the-suicide-machines-portland-revolution-hall"
+    "https://www.etix.com/ticket/p/65714859/sold-outthe-bouncing-souls-born-to-be-tourwith-the-suicide-machines-portland-revolution-hall"
    ],
    "is_demo": false
   },
@@ -6976,6 +7024,22 @@
    "source_url": "https://www.jacklondonrevue.com/tm-event/kyle-smith/",
    "source_urls": [
     "https://www.jacklondonrevue.com/tm-event/kyle-smith/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "twilight-cafe|2027-03-19|loshackals",
+   "venue_id": "twilight-cafe",
+   "title": "Los Hackals w/ Diva Knievel, Complaint Department",
+   "date": "2027-03-19",
+   "time": null,
+   "price": null,
+   "age_limit": "21+ Ages",
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.twilightcafeandbar.com/",
+   "source_urls": [
+    "https://www.twilightcafeandbar.com/"
    ],
    "is_demo": false
   },

@@ -455,17 +455,11 @@
   "artist": null,
   "genre": "Dance / DJ"
  },
- "crystal-ballroom|2027-01-02|2ndannualdryjanuaryfest": {
-  "added": "",
+ "crystal-ballroom|2027-01-02|nabeveragefest": {
+  "added": "2026-12-31T14:09:12+00:00",
   "apple": null,
   "artist": null,
   "genre": null
- },
- "crystal-ballroom|2027-01-05|ninajirachi": {
-  "added": "",
-  "apple": "https://music.apple.com/us/artist/ninajirachi/1210938233",
-  "artist": "Ninajirachi",
-  "genre": "Electronic"
  },
  "crystal-ballroom|2027-01-08|battleofthemcmenaminsbands": {
   "added": "",
@@ -1313,12 +1307,6 @@
   "artist": "TX2",
   "genre": "Rock"
  },
- "high-water-mark|2026-12-29|kjjessiconkaraokenightfree": {
-  "added": "",
-  "apple": null,
-  "artist": null,
-  "genre": "Karaoke"
- },
  "high-water-mark|2026-12-30|freeshownatesbirthdayparty": {
   "added": "",
   "apple": null,
@@ -1804,12 +1792,6 @@
   "apple": "https://music.apple.com/us/artist/boogie-belgique/559809769",
   "artist": "Boogie Belgique",
   "genre": "Electronic"
- },
- "jack-london-revue|2026-12-29|seanholmesband": {
-  "added": "",
-  "apple": null,
-  "artist": "The Sean Holmes Band",
-  "genre": null
  },
  "jack-london-revue|2026-12-30|jerryjosephandthejackmormons": {
   "added": "",
@@ -3143,8 +3125,8 @@
   "artist": null,
   "genre": null
  },
- "revolution-hall|2027-02-19|bouncingsoulsborntobetour": {
-  "added": "",
+ "revolution-hall|2027-02-19|thebouncingsoulsborntobetour": {
+  "added": "2026-12-31T14:09:12+00:00",
   "apple": null,
   "artist": "THE BOUNCING SOULS 'Born To Be Tour",
   "genre": null
@@ -3611,6 +3593,12 @@
   "artist": null,
   "genre": "Dance / DJ"
  },
+ "twilight-cafe|2027-01-08|gossip5minutesindramaportlanddatingedition": {
+  "added": "2026-12-31T14:09:12+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": null
+ },
  "twilight-cafe|2027-01-09|cumbianight": {
   "added": "",
   "apple": null,
@@ -3647,6 +3635,36 @@
   "artist": "Shanea",
   "genre": "Pop"
  },
+ "twilight-cafe|2027-01-29|sadboyunion": {
+  "added": "2026-12-31T14:09:12+00:00",
+  "apple": "https://music.apple.com/us/artist/sad-boy-union/1687211883",
+  "artist": "Sad Boy Union",
+  "genre": "Punk"
+ },
+ "twilight-cafe|2027-01-30|damag3": {
+  "added": "2026-12-31T14:09:12+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": "Dance / DJ"
+ },
+ "twilight-cafe|2027-02-05|kingghidorah": {
+  "added": "2026-12-31T14:09:12+00:00",
+  "apple": "https://music.apple.com/us/artist/king-ghidorah/1596776792",
+  "artist": "King Ghidorah",
+  "genre": null
+ },
+ "twilight-cafe|2027-02-06|nopefx": {
+  "added": "2026-12-31T14:09:12+00:00",
+  "apple": null,
+  "artist": "NOpeFX",
+  "genre": "Tribute & Covers"
+ },
+ "twilight-cafe|2027-02-09|possessedbypauljames": {
+  "added": "2026-12-31T14:09:12+00:00",
+  "apple": "https://music.apple.com/us/artist/possessed-by-paul-james/215657498",
+  "artist": "Possessed by Paul James",
+  "genre": "Rock"
+ },
  "twilight-cafe|2027-02-12|benefitforbayanpeacemission": {
   "added": "",
   "apple": null,
@@ -3670,6 +3688,12 @@
   "apple": "https://music.apple.com/us/artist/lesser-demons/1505527051",
   "artist": "Lesser Demons",
   "genre": "Rock"
+ },
+ "twilight-cafe|2027-03-19|loshackals": {
+  "added": "2026-12-31T14:09:12+00:00",
+  "apple": null,
+  "artist": "Los Hackals",
+  "genre": null
  },
  "twilight-cafe|2027-04-24|transpanic": {
   "added": "",

@@ -972,6 +972,10 @@
    "apple": "https://music.apple.com/us/artist/kill-michael/1470897354",
    "genre": "Metal"
   },
+  "kingghidorah": {
+   "apple": "https://music.apple.com/us/artist/king-ghidorah/1596776792",
+   "genre": null
+  },
   "kjjessicon": {
    "apple": null,
    "genre": null
@@ -1105,6 +1109,10 @@
    "genre": "Jazz & Blues"
   },
   "localloveletter32": {
+   "apple": null,
+   "genre": null
+  },
+  "loshackals": {
    "apple": null,
    "genre": null
   },
@@ -1336,6 +1344,10 @@
    "apple": "https://music.apple.com/us/artist/nonbinary-girlfriend/1659101764",
    "genre": "Rock"
   },
+  "nopefx": {
+   "apple": null,
+   "genre": null
+  },
   "northmississippiallstars": {
    "apple": "https://music.apple.com/us/artist/north-mississippi-allstars/5116593",
    "genre": "Rock"
@@ -1431,6 +1443,10 @@
   "portvelvet": {
    "apple": "https://music.apple.com/us/artist/port-velvet/1782226185",
    "genre": "Indie & Alternative"
+  },
+  "possessedbypauljames": {
+   "apple": "https://music.apple.com/us/artist/possessed-by-paul-james/215657498",
+   "genre": "Rock"
   },
   "powerplant": {
    "apple": "https://music.apple.com/us/artist/powerplant/1434185281",
@@ -1531,6 +1547,10 @@
   "ryleywalker": {
    "apple": "https://music.apple.com/us/artist/ryley-walker/717374234",
    "genre": "Folk & Country"
+  },
+  "sadboyunion": {
+   "apple": "https://music.apple.com/us/artist/sad-boy-union/1687211883",
+   "genre": "Punk"
   },
   "saintlevant": {
    "apple": "https://music.apple.com/us/artist/saint-levant/1592125003",
@@ -2158,6 +2178,11 @@
   },
   "https://www.crystalballroompdx.com/events/273672-2nd-annual-dry-january-fest/": {
    "checked": "2026-12-25",
+   "movie": false,
+   "price": "$28"
+  },
+  "https://www.crystalballroompdx.com/events/273672-na-beverage-fest/": {
+   "checked": "2026-12-31",
    "movie": false,
    "price": "$28"
   },
@@ -3656,6 +3681,7 @@
   "blackwater-bar|2027-01-17|reggaenightdjs3rdsundays": "",
   "crystal-ballroom|2026-12-31|2000snewyearsevey2kball": "",
   "crystal-ballroom|2027-01-02|2ndannualdryjanuaryfest": "",
+  "crystal-ballroom|2027-01-02|nabeveragefest": "2026-12-31T14:09:12+00:00",
   "crystal-ballroom|2027-01-05|ninajirachi": "",
   "crystal-ballroom|2027-01-08|battleofthemcmenaminsbands": "",
   "crystal-ballroom|2027-01-15|djmeredithmarks": "",
@@ -4115,6 +4141,7 @@
   "revolution-hall|2027-02-15|andreagibsonsloveletterfromtheafterlife": "",
   "revolution-hall|2027-02-16|andreagibsonsloveletterfromtheafterlife": "",
   "revolution-hall|2027-02-19|bouncingsoulsborntobetour": "",
+  "revolution-hall|2027-02-19|thebouncingsoulsborntobetour": "2026-12-31T14:09:12+00:00",
   "revolution-hall|2027-02-20|charlieberensthelostandfoundtour": "",
   "star-theater|2026-12-27|churchofhiveskullyaurora": "",
   "star-theater|2026-12-31|mothernyedragextravaganzastarringraja": "",
@@ -4195,16 +4222,23 @@
   "twilight-cafe|2027-01-03|conjurer": "",
   "twilight-cafe|2027-01-05|twilightopenmicnighthostedbyjessbushnell": "",
   "twilight-cafe|2027-01-06|wickedwednesday": "",
+  "twilight-cafe|2027-01-08|gossip5minutesindramaportlanddatingedition": "2026-12-31T14:09:12+00:00",
   "twilight-cafe|2027-01-09|cumbianight": "",
   "twilight-cafe|2027-01-15|darkoz": "2026-12-29T14:10:57+00:00",
   "twilight-cafe|2027-01-16|pantryboys": "2026-12-29T14:10:57+00:00",
   "twilight-cafe|2027-01-21|nochedereggaetony2k": "2026-12-29T14:10:57+00:00",
   "twilight-cafe|2027-01-22|popularfront": "2026-12-29T14:10:57+00:00",
   "twilight-cafe|2027-01-28|shanea": "",
+  "twilight-cafe|2027-01-29|sadboyunion": "2026-12-31T14:09:12+00:00",
+  "twilight-cafe|2027-01-30|damag3": "2026-12-31T14:09:12+00:00",
+  "twilight-cafe|2027-02-05|kingghidorah": "2026-12-31T14:09:12+00:00",
+  "twilight-cafe|2027-02-06|nopefx": "2026-12-31T14:09:12+00:00",
+  "twilight-cafe|2027-02-09|possessedbypauljames": "2026-12-31T14:09:12+00:00",
   "twilight-cafe|2027-02-12|benefitforbayanpeacemission": "",
   "twilight-cafe|2027-02-13|scottpilgrimvsthedanceflooranightofdancepunkelectroclashindietronic": "",
   "twilight-cafe|2027-02-17|ebenezerandthescrooges": "",
   "twilight-cafe|2027-03-18|lesserdemons": "",
+  "twilight-cafe|2027-03-19|loshackals": "2026-12-31T14:09:12+00:00",
   "twilight-cafe|2027-04-24|transpanic": "",
   "wonder-ballroom|2027-01-09|earlybirdsclubhiphopandrandbnight": "",
   "wonder-ballroom|2027-01-11|annavonhausswolfficonoclaststour": "",
