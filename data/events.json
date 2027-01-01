@@ -1,38 +1,6 @@
 {
- "updated_at": "2026-12-31T14:08:54+00:00",
+ "updated_at": "2027-01-01T14:04:28+00:00",
  "events": [
-  {
-   "dedup_key": "jack-london-revue|2026-12-30|jerryjosephandthejackmormons",
-   "venue_id": "jack-london-revue",
-   "title": "JERRY JOSEPH & THE JACKMORMONS",
-   "date": "2026-12-30",
-   "time": "20:00",
-   "price": "$26.24–$206.49",
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.jacklondonrevue.com/tm-event/jerry-joseph/",
-   "source_urls": [
-    "https://www.jacklondonrevue.com/tm-event/jerry-joseph/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "high-water-mark|2026-12-30|freeshownatesbirthdayparty",
-   "venue_id": "high-water-mark",
-   "title": "Free Show! Nate's birthday party!",
-   "date": "2026-12-30",
-   "time": null,
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.highwatermarklounge.com/",
-   "source_urls": [
-    "https://www.highwatermarklounge.com/"
-   ],
-   "is_demo": false
-  },
   {
    "dedup_key": "jack-london-revue|2026-12-31|storyvilleconfidentialeastcoastnye",
    "venue_id": "jack-london-revue",
@@ -1326,6 +1294,22 @@
    "source_url": "https://www.etix.com/ticket/p/68494828",
    "source_urls": [
     "https://www.etix.com/ticket/p/68494828"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "blackwater-bar|2027-01-12|freeformradiodjnight",
+   "venue_id": "blackwater-bar",
+   "title": "FREEFORM RADIO : DJ NIGHT",
+   "date": "2027-01-12",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://bar.blackwaterpdx.com/",
+   "source_urls": [
+    "https://bar.blackwaterpdx.com/"
    ],
    "is_demo": false
   },
@@ -3490,6 +3474,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "crystal-ballroom|2027-02-02|100greencrabxfisherpoets",
+   "venue_id": "crystal-ballroom",
+   "title": "100% Green Crab x Fisher Poets",
+   "date": "2027-02-02",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.crystalballroompdx.com/events/281142-100-green-crab-x-fisher-poets/",
+   "source_urls": [
+    "https://www.crystalballroompdx.com/events/281142-100-green-crab-x-fisher-poets/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "revolution-hall|2027-02-03|celebratingthe100thbirthdayofstangetzandantoniocarlosjobim",
    "venue_id": "revolution-hall",
    "title": "Celebrating the 100th Birthday of Stan Getz and Antonio Carlos Jobim",
@@ -3534,6 +3534,22 @@
    "source_url": "https://www.etix.com/ticket/p/66400691/the-peoples-jam-free-portland-show-bar-at-revolution-hall",
    "source_urls": [
     "https://www.etix.com/ticket/p/66400691/the-peoples-jam-free-portland-show-bar-at-revolution-hall"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "mississippi-studios|2027-02-03|elephantstone",
+   "venue_id": "mississippi-studios",
+   "title": "Elephant Stone",
+   "date": "2027-02-03",
+   "time": "20:00",
+   "price": null,
+   "age_limit": "Ages 21 and up",
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.etix.com/ticket/p/92795681/elephant-stone-portland-mississippi-studios",
+   "source_urls": [
+    "https://www.etix.com/ticket/p/92795681/elephant-stone-portland-mississippi-studios"
    ],
    "is_demo": false
   },
@@ -5187,9 +5203,9 @@
    "is_demo": false
   },
   {
-   "dedup_key": "mission-theater|2027-02-20|altbloom",
+   "dedup_key": "mission-theater|2027-02-20|altbloomdoublecampcampbloomtour",
    "venue_id": "mission-theater",
-   "title": "Alt Bloom",
+   "title": "Alt Bloom Doublecamp Camp Bloom Tour",
    "date": "2027-02-20",
    "time": "20:00",
    "price": null,
@@ -7605,9 +7621,9 @@
    "is_demo": false
   },
   {
-   "dedup_key": "mission-theater|2027-03-30|sarahjulia",
+   "dedup_key": "mission-theater|2027-03-30|sarahjulia2027tour",
    "venue_id": "mission-theater",
-   "title": "Sarah Julia",
+   "title": "Sarah Julia 2027 Tour",
    "date": "2027-03-30",
    "time": "20:00",
    "price": null,
@@ -8437,9 +8453,9 @@
    "is_demo": false
   },
   {
-   "dedup_key": "mission-theater|2027-04-16|undertherug",
+   "dedup_key": "mission-theater|2027-04-16|undertherugbyland",
    "venue_id": "mission-theater",
-   "title": "Under The Rug",
+   "title": "Under The Rug Byland",
    "date": "2027-04-16",
    "time": "20:00",
    "price": null,

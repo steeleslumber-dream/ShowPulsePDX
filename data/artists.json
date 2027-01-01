@@ -437,6 +437,12 @@
   "artist": "UNSHEATHED GLORY",
   "genre": null
  },
+ "blackwater-bar|2027-01-12|freeformradiodjnight": {
+  "added": "2027-01-01T14:04:46+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": "Dance / DJ"
+ },
  "blackwater-bar|2027-01-14|buriedalivepunk": {
   "added": "",
   "apple": null,
@@ -502,6 +508,12 @@
   "apple": null,
   "artist": null,
   "genre": "Folk & Country"
+ },
+ "crystal-ballroom|2027-02-02|100greencrabxfisherpoets": {
+  "added": "2027-01-01T14:04:46+00:00",
+  "apple": null,
+  "artist": "100% Green Crab x Fisher Poets",
+  "genre": null
  },
  "crystal-ballroom|2027-02-06|4thannualcelebrationofthe1968gratefuldeadconcerts": {
   "added": "",
@@ -1307,12 +1319,6 @@
   "artist": "TX2",
   "genre": "Rock"
  },
- "high-water-mark|2026-12-30|freeshownatesbirthdayparty": {
-  "added": "",
-  "apple": null,
-  "artist": null,
-  "genre": "Dance / DJ"
- },
  "high-water-mark|2026-12-31|newyearnewboo": {
   "added": "",
   "apple": null,
@@ -1792,12 +1798,6 @@
   "apple": "https://music.apple.com/us/artist/boogie-belgique/559809769",
   "artist": "Boogie Belgique",
   "genre": "Electronic"
- },
- "jack-london-revue|2026-12-30|jerryjosephandthejackmormons": {
-  "added": "",
-  "apple": "https://music.apple.com/us/artist/jerry-joseph-and-the-jackmormons/5916005",
-  "artist": "JERRY JOSEPH & THE JACKMORMONS",
-  "genre": "Rock"
  },
  "jack-london-revue|2026-12-31|storyvilleconfidentialeastcoastnye": {
   "added": "",
@@ -2483,11 +2483,11 @@
   "artist": null,
   "genre": "Burlesque & Drag"
  },
- "mission-theater|2027-02-20|altbloom": {
-  "added": "",
-  "apple": "https://music.apple.com/us/artist/alt-bloom/1465970266",
-  "artist": "Alt Bloom",
-  "genre": "Pop"
+ "mission-theater|2027-02-20|altbloomdoublecampcampbloomtour": {
+  "added": "2027-01-01T14:04:46+00:00",
+  "apple": null,
+  "artist": "Alt Bloom Doublecamp Camp Bloom Tour",
+  "genre": null
  },
  "mission-theater|2027-02-26|grieves": {
   "added": "",
@@ -2513,11 +2513,11 @@
   "artist": "The Backfires",
   "genre": "Rock"
  },
- "mission-theater|2027-03-30|sarahjulia": {
-  "added": "",
-  "apple": "https://music.apple.com/us/artist/sarah-julia/1720969719",
-  "artist": "Sarah Julia",
-  "genre": "Indie & Alternative"
+ "mission-theater|2027-03-30|sarahjulia2027tour": {
+  "added": "2027-01-01T14:04:46+00:00",
+  "apple": null,
+  "artist": "Sarah Julia 2027 Tour",
+  "genre": null
  },
  "mission-theater|2027-04-01|victoryland": {
   "added": "",
@@ -2531,11 +2531,11 @@
   "artist": "Alex Sampson",
   "genre": "Pop"
  },
- "mission-theater|2027-04-16|undertherug": {
-  "added": "",
-  "apple": "https://music.apple.com/us/artist/under-the-rug/1353163309",
-  "artist": "Under The Rug",
-  "genre": "Indie & Alternative"
+ "mission-theater|2027-04-16|undertherugbyland": {
+  "added": "2027-01-01T14:04:46+00:00",
+  "apple": null,
+  "artist": "Under The Rug Byland",
+  "genre": null
  },
  "mission-theater|2027-05-13|keo": {
   "added": "",
@@ -2668,6 +2668,12 @@
   "apple": "https://music.apple.com/us/artist/sama-dams/474945570",
   "artist": "Sama Dams",
   "genre": "Rock"
+ },
+ "mississippi-studios|2027-02-03|elephantstone": {
+  "added": "2027-01-01T14:04:46+00:00",
+  "apple": "https://music.apple.com/us/artist/elephant-stone/314304512",
+  "artist": "Elephant Stone",
+  "genre": null
  },
  "polaris-hall|2026-12-31|newyearseve": {
   "added": "",

@@ -1,5 +1,9 @@
 {
  "artists": {
+  "100greencrabxfisherpoets": {
+   "apple": null,
+   "genre": null
+  },
   "2000scupidsball": {
    "apple": null,
    "genre": null
@@ -91,6 +95,10 @@
   "altbloom": {
    "apple": "https://music.apple.com/us/artist/alt-bloom/1465970266",
    "genre": "Pop"
+  },
+  "altbloomdoublecampcampbloomtour": {
+   "apple": null,
+   "genre": null
   },
   "amanati": {
    "apple": "https://music.apple.com/us/artist/amanati/1501951022",
@@ -551,6 +559,10 @@
   "eldridgegravyandthecourtsupreme": {
    "apple": "https://music.apple.com/us/artist/eldridge-gravy-the-court-supreme/318342441",
    "genre": "Hip-Hop & R&B"
+  },
+  "elephantstone": {
+   "apple": "https://music.apple.com/us/artist/elephant-stone/314304512",
+   "genre": null
   },
   "elovaters": {
    "apple": "https://music.apple.com/us/artist/the-elovaters/1196949898",
@@ -1584,6 +1596,10 @@
    "apple": "https://music.apple.com/us/artist/sarah-julia/1720969719",
    "genre": "Indie & Alternative"
   },
+  "sarahjulia2027tour": {
+   "apple": null,
+   "genre": null
+  },
   "satsang": {
    "apple": "https://music.apple.com/us/artist/satsang/931207677",
    "genre": "Indie & Alternative"
@@ -1839,6 +1855,10 @@
   "undertherug": {
    "apple": "https://music.apple.com/us/artist/under-the-rug/1353163309",
    "genre": "Indie & Alternative"
+  },
+  "undertherugbyland": {
+   "apple": null,
+   "genre": null
   },
   "unsheathedglory": {
    "apple": "https://music.apple.com/us/artist/unsheathed-glory/1606807592",
@@ -2428,6 +2448,11 @@
   },
   "https://www.crystalballroompdx.com/events/281017-crystal-blocks-113th-birthday-bash/": {
    "checked": "2026-12-25",
+   "movie": false,
+   "price": null
+  },
+  "https://www.crystalballroompdx.com/events/281142-100-green-crab-x-fisher-poets/": {
+   "checked": "2027-01-01",
    "movie": false,
    "price": null
   },
@@ -3677,6 +3702,7 @@
   "blackwater-bar|2027-01-07|buriedalivepunk": "",
   "blackwater-bar|2027-01-08|neighborhoodbratssweatsneerbrutepauses": "",
   "blackwater-bar|2027-01-09|unsheathedglorytalesfromtheoldgrove": "",
+  "blackwater-bar|2027-01-12|freeformradiodjnight": "2027-01-01T14:04:46+00:00",
   "blackwater-bar|2027-01-14|buriedalivepunk": "",
   "blackwater-bar|2027-01-17|reggaenightdjs3rdsundays": "",
   "crystal-ballroom|2026-12-31|2000snewyearsevey2kball": "",
@@ -3690,6 +3716,7 @@
   "crystal-ballroom|2027-01-28|fruition": "",
   "crystal-ballroom|2027-01-29|portlandsfolkfestival": "",
   "crystal-ballroom|2027-01-30|portlandsfolkfestival": "",
+  "crystal-ballroom|2027-02-02|100greencrabxfisherpoets": "2027-01-01T14:04:46+00:00",
   "crystal-ballroom|2027-02-06|4thannualcelebrationofthe1968gratefuldeadconcerts": "",
   "crystal-ballroom|2027-02-07|crystalblocks113thbirthdaybash": "",
   "crystal-ballroom|2027-02-12|abbiegamboa": "",
@@ -4034,14 +4061,17 @@
   "mission-theater|2027-02-12|wantedtheoutlaws": "",
   "mission-theater|2027-02-13|wholelottaloveburlesquetributetoledzeppelin": "",
   "mission-theater|2027-02-20|altbloom": "",
+  "mission-theater|2027-02-20|altbloomdoublecampcampbloomtour": "2027-01-01T14:04:46+00:00",
   "mission-theater|2027-02-26|grieves": "",
   "mission-theater|2027-03-08|biampportlandjazzfestivalpresentedbypdxjazzstumptownsirensjazzorchestra": "",
   "mission-theater|2027-03-20|garciaproject": "",
   "mission-theater|2027-03-26|backfires": "",
   "mission-theater|2027-03-30|sarahjulia": "",
+  "mission-theater|2027-03-30|sarahjulia2027tour": "2027-01-01T14:04:46+00:00",
   "mission-theater|2027-04-01|victoryland": "",
   "mission-theater|2027-04-15|alexsampson": "",
   "mission-theater|2027-04-16|undertherug": "",
+  "mission-theater|2027-04-16|undertherugbyland": "2027-01-01T14:04:46+00:00",
   "mission-theater|2027-05-13|keo": "",
   "mississippi-studios|2026-12-31|macks": "",
   "mississippi-studios|2027-01-01|tezetaband": "",
@@ -4064,6 +4094,7 @@
   "mississippi-studios|2027-01-29|portvelvet": "",
   "mississippi-studios|2027-01-30|cytrus": "",
   "mississippi-studios|2027-01-31|samadams": "",
+  "mississippi-studios|2027-02-03|elephantstone": "2027-01-01T14:04:46+00:00",
   "polaris-hall|2026-12-31|newyearseve": "",
   "polaris-hall|2027-01-09|stomptown": "",
   "polaris-hall|2027-01-12|swirlies": "",
