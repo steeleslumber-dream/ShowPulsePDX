@@ -1,262 +1,6 @@
 {
- "updated_at": "2027-01-01T14:04:28+00:00",
+ "updated_at": "2027-01-02T13:53:49+00:00",
  "events": [
-  {
-   "dedup_key": "jack-london-revue|2026-12-31|storyvilleconfidentialeastcoastnye",
-   "venue_id": "jack-london-revue",
-   "title": "STORYVILLE CONFIDENTIAL \"EAST COAST\" NYE",
-   "date": "2026-12-31",
-   "time": "19:30",
-   "price": "$41.69–$422.79",
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.jacklondonrevue.com/tm-event/storyville-confidential-east-coast-nye/",
-   "source_urls": [
-    "https://www.jacklondonrevue.com/tm-event/storyville-confidential-east-coast-nye/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "hawthorne-theatre|2026-12-31|bladerave",
-   "venue_id": "hawthorne-theatre",
-   "title": "Blade Rave",
-   "date": "2026-12-31",
-   "time": "20:00",
-   "price": null,
-   "age_limit": "21 & Over Only",
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://hawthornetheatre.com/event/blade-rave-4/hawthorne-theatre/portland-oregon/",
-   "source_urls": [
-    "https://hawthornetheatre.com/event/blade-rave-4/hawthorne-theatre/portland-oregon/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "aladdin-theater|2026-12-31|jennydontandthespurscowboypromnye2026",
-   "venue_id": "aladdin-theater",
-   "title": "Jenny Don't and the Spurs Cowboy Prom NYE 2026",
-   "date": "2026-12-31",
-   "time": "20:00",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.etix.com/ticket/p/40559385/jenny-dont-and-the-spurs-cowboy-prom-nye-2026-portland-aladdin-theater",
-   "source_urls": [
-    "https://www.etix.com/ticket/p/40559385/jenny-dont-and-the-spurs-cowboy-prom-nye-2026-portland-aladdin-theater"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "holocene|2026-12-31|newyearnewdivanyediscospa",
-   "venue_id": "holocene",
-   "title": "NEW YEAR, NEW DIVA: NYE DISCO SPA",
-   "date": "2026-12-31",
-   "time": "20:00",
-   "price": "$25.82 – $59.59",
-   "age_limit": "21+",
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.holocene.org/events/2026-12-31-new-year-new-diva-nye-disco-spa",
-   "source_urls": [
-    "https://www.holocene.org/events/2026-12-31-new-year-new-diva-nye-disco-spa"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "mission-theater|2026-12-31|newyearseve",
-   "venue_id": "mission-theater",
-   "title": "New Year's Eve with Garcia Birthday Band",
-   "date": "2026-12-31",
-   "time": "20:00",
-   "price": null,
-   "age_limit": "21 and over",
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.mcmenamins.com/events/278879-new-years-eve-with-garcia-birthday-band",
-   "source_urls": [
-    "https://www.mcmenamins.com/events/278879-new-years-eve-with-garcia-birthday-band"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "revolution-hall|2026-12-31|thediscobiscuitsnye",
-   "venue_id": "revolution-hall",
-   "title": "SOLD OUT: The Disco Biscuits NYE",
-   "date": "2026-12-31",
-   "time": "20:00",
-   "price": null,
-   "age_limit": "All Ages",
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.etix.com/ticket/p/95972752/sold-outthe-disco-biscuits-nye-portland-revolution-hall",
-   "source_urls": [
-    "https://www.etix.com/ticket/p/95972752/sold-outthe-disco-biscuits-nye-portland-revolution-hall"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "dantes|2026-12-31|jerryjosephandthejackmormons",
-   "venue_id": "dantes",
-   "title": "JERRY JOSEPH & THE JACKMORMONS with Brooklyn Dell And The Revelators",
-   "date": "2026-12-31",
-   "time": "21:00",
-   "price": "$31.39–$160.14",
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.danteslive.com/tm-event/jerry-joseph/",
-   "source_urls": [
-    "https://www.danteslive.com/tm-event/jerry-joseph/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "revolution-hall|2026-12-31|nonbinarygirlfriend",
-   "venue_id": "revolution-hall",
-   "title": "NONBINARY GIRLFRIEND",
-   "date": "2026-12-31",
-   "time": "21:00",
-   "price": null,
-   "age_limit": "Ages 21 and up",
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.etix.com/ticket/p/38743141/nonbinary-girlfriend-portland-show-bar-at-revolution-hall",
-   "source_urls": [
-    "https://www.etix.com/ticket/p/38743141/nonbinary-girlfriend-portland-show-bar-at-revolution-hall"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "polaris-hall|2026-12-31|newyearseve",
-   "venue_id": "polaris-hall",
-   "title": "New Year's Eve with DJ Anjali and The Incredible Kid",
-   "date": "2026-12-31",
-   "time": "21:00",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.etix.com/ticket/p/49920507",
-   "source_urls": [
-    "https://www.etix.com/ticket/p/49920507"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "mississippi-studios|2026-12-31|macks",
-   "venue_id": "mississippi-studios",
-   "title": "The Macks",
-   "date": "2026-12-31",
-   "time": "21:00",
-   "price": null,
-   "age_limit": "Ages 21 and up",
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.etix.com/ticket/p/80232497/the-macks-portland-mississippi-studios",
-   "source_urls": [
-    "https://www.etix.com/ticket/p/80232497/the-macks-portland-mississippi-studios"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "star-theater|2026-12-31|mothernyedragextravaganzastarringraja",
-   "venue_id": "star-theater",
-   "title": "MOTHER NYE Drag Extravaganza starring RAJA!",
-   "date": "2026-12-31",
-   "time": "22:00",
-   "price": "$31.39–$51.99",
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.startheaterportland.com/tm-event/mother-nye-drag-extravaganza-starring-raja/",
-   "source_urls": [
-    "https://www.startheaterportland.com/tm-event/mother-nye-drag-extravaganza-starring-raja/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "jack-london-revue|2026-12-31|storyvilleconfidentialwestcoastnye",
-   "venue_id": "jack-london-revue",
-   "title": "STORYVILLE CONFIDENTIAL \"WEST COAST\" NYE",
-   "date": "2026-12-31",
-   "time": "22:30",
-   "price": "$41.69–$422.79",
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.jacklondonrevue.com/tm-event/storyville-confidential-west-coast-nye/",
-   "source_urls": [
-    "https://www.jacklondonrevue.com/tm-event/storyville-confidential-west-coast-nye/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "crystal-ballroom|2026-12-31|2000snewyearsevey2kball",
-   "venue_id": "crystal-ballroom",
-   "title": "2000s New Year's Eve Y2K Ball",
-   "date": "2026-12-31",
-   "time": null,
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.crystalballroompdx.com/events/278431-2000s-new-years-eve-y2k-ball/",
-   "source_urls": [
-    "https://www.crystalballroompdx.com/events/278431-2000s-new-years-eve-y2k-ball/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "blackwater-bar|2026-12-31|nyedjparty",
-   "venue_id": "blackwater-bar",
-   "title": "NYE DJ PARTY!!!",
-   "date": "2026-12-31",
-   "time": null,
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://bar.blackwaterpdx.com/",
-   "source_urls": [
-    "https://bar.blackwaterpdx.com/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "high-water-mark|2026-12-31|newyearnewboo",
-   "venue_id": "high-water-mark",
-   "title": "New Year New Boo!",
-   "date": "2026-12-31",
-   "time": null,
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.highwatermarklounge.com/",
-   "source_urls": [
-    "https://www.highwatermarklounge.com/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "twilight-cafe|2026-12-31|understatementoftheyearanyepoppunkdanceparty",
-   "venue_id": "twilight-cafe",
-   "title": "Understatement of the Year (Pop-Punk Covers)-A NYE Pop-Punk Dance Party!",
-   "date": "2026-12-31",
-   "time": null,
-   "price": "$18.70",
-   "age_limit": "21+ Ages",
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.twilightcafeandbar.com/",
-   "source_urls": [
-    "https://www.twilightcafeandbar.com/"
-   ],
-   "is_demo": false
-  },
   {
    "dedup_key": "revolution-hall|2027-01-01|discobiscuits",
    "venue_id": "revolution-hall",
@@ -439,7 +183,7 @@
    "title": "CUMBIATRON: THE CUMBIA RAVE",
    "date": "2027-01-02",
    "time": "21:00",
-   "price": "$13.15 – $31.84",
+   "price": "$19.17 – $31.84",
    "age_limit": "21+",
    "event_type": "music",
    "source": "website",
@@ -612,7 +356,7 @@
   {
    "dedup_key": "blackwater-bar|2027-01-03|obedientfopomiraclemax",
    "venue_id": "blackwater-bar",
-   "title": "OBEDIENT // FO/PO // MIRACLE MAX",
+   "title": "OBEDIENT / FO/PO / MIRACLE MAX",
    "date": "2027-01-03",
    "time": null,
    "price": null,
@@ -1127,7 +871,7 @@
    "title": "ULTRA HIVE",
    "date": "2027-01-09",
    "time": "21:00",
-   "price": null,
+   "price": "$7.23",
    "age_limit": null,
    "event_type": "music",
    "source": "website",
@@ -1591,7 +1335,7 @@
    "title": "SORRY FOR PARTY ROCKING: (2010-2015 Pop & EDM All Night Long!)",
    "date": "2027-01-15",
    "time": "21:00",
-   "price": "Free – $19.17",
+   "price": "Free – $25.82",
    "age_limit": "21+",
    "event_type": "music",
    "source": "website",
@@ -3666,6 +3410,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "mississippi-studios|2027-02-04|prattandmoody2027tour",
+   "venue_id": "mississippi-studios",
+   "title": "Pratt & Moody - 2027 Tour",
+   "date": "2027-02-04",
+   "time": "20:00",
+   "price": null,
+   "age_limit": "Ages 21 and up",
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.etix.com/ticket/p/68264366/pratt-moody-2027-tour-portland-mississippi-studios",
+   "source_urls": [
+    "https://www.etix.com/ticket/p/68264366/pratt-moody-2027-tour-portland-mississippi-studios"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "holocene|2027-02-04|romare",
    "venue_id": "holocene",
    "title": "Romare (live)",
@@ -3735,7 +3495,7 @@
    "title": "Honeydrome, DopaMean, Earkiller, RedfishBluefish",
    "date": "2027-02-05",
    "time": "19:00",
-   "price": null,
+   "price": "$14.94",
    "age_limit": null,
    "event_type": "music",
    "source": "website",
@@ -5440,6 +5200,22 @@
    "source_url": "https://www.crystalballroompdx.com/events/277205-sylvan-esso/",
    "source_urls": [
     "https://www.crystalballroompdx.com/events/277205-sylvan-esso/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "revolution-hall|2027-02-23|lennonstellathesleepingliontour",
+   "venue_id": "revolution-hall",
+   "title": "Lennon Stella - The Sleeping Lion Tour",
+   "date": "2027-02-23",
+   "time": "20:00",
+   "price": null,
+   "age_limit": "All Ages",
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.etix.com/ticket/p/56551856/lennon-stella-the-sleeping-lion-tour-portland-revolution-hall",
+   "source_urls": [
+    "https://www.etix.com/ticket/p/56551856/lennon-stella-the-sleeping-lion-tour-portland-revolution-hall"
    ],
    "is_demo": false
   },
@@ -8689,6 +8465,22 @@
    "source_url": "https://www.etix.com/ticket/p/70915964/sindhu-veeswanky-portland-aladdin-theater",
    "source_urls": [
     "https://www.etix.com/ticket/p/70915964/sindhu-veeswanky-portland-aladdin-theater"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "the-get-down|2027-04-23|boombox",
+   "venue_id": "the-get-down",
+   "title": "BoomBox (Night 1)",
+   "date": "2027-04-23",
+   "time": "21:00",
+   "price": "$30",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://thegetdownpdx.com/calendar",
+   "source_urls": [
+    "https://thegetdownpdx.com/calendar"
    ],
    "is_demo": false
   },

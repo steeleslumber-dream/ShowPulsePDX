@@ -1,10 +1,4 @@
 {
- "aladdin-theater|2026-12-31|jennydontandthespurscowboypromnye2026": {
-  "added": "",
-  "apple": null,
-  "artist": null,
-  "genre": null
- },
  "aladdin-theater|2027-01-14|fiveforfighting": {
   "added": "",
   "apple": "https://music.apple.com/us/artist/five-for-fighting/468280",
@@ -401,12 +395,6 @@
   "artist": "TATAS for TOYS",
   "genre": null
  },
- "blackwater-bar|2026-12-31|nyedjparty": {
-  "added": "",
-  "apple": null,
-  "artist": null,
-  "genre": "Dance / DJ"
- },
  "blackwater-bar|2027-01-02|fakedustlevelverdantforcezerosanity": {
   "added": "",
   "apple": null,
@@ -415,9 +403,9 @@
  },
  "blackwater-bar|2027-01-03|obedientfopomiraclemax": {
   "added": "",
-  "apple": "https://music.apple.com/us/artist/obedient/1660966812",
-  "artist": "OBEDIENT",
-  "genre": "Punk"
+  "apple": null,
+  "artist": "OBEDIENT / FO/PO / MIRACLE MAX",
+  "genre": null
  },
  "blackwater-bar|2027-01-07|buriedalivepunk": {
   "added": "",
@@ -450,12 +438,6 @@
   "genre": "Dance / DJ"
  },
  "blackwater-bar|2027-01-17|reggaenightdjs3rdsundays": {
-  "added": "",
-  "apple": null,
-  "artist": null,
-  "genre": "Dance / DJ"
- },
- "crystal-ballroom|2026-12-31|2000snewyearsevey2kball": {
   "added": "",
   "apple": null,
   "artist": null,
@@ -754,12 +736,6 @@
   "apple": null,
   "artist": null,
   "genre": "Dance / DJ"
- },
- "dantes|2026-12-31|jerryjosephandthejackmormons": {
-  "added": "",
-  "apple": "https://music.apple.com/us/artist/jerry-joseph-and-the-jackmormons/5916005",
-  "artist": "JERRY JOSEPH & THE JACKMORMONS",
-  "genre": "Rock"
  },
  "dantes|2027-01-01|hotwaxdiscoglammetalpunkhiphop": {
   "added": "2026-12-30T14:09:22+00:00",
@@ -1073,12 +1049,6 @@
   "artist": "SEVEN SPIRES",
   "genre": "Metal"
  },
- "hawthorne-theatre|2026-12-31|bladerave": {
-  "added": "",
-  "apple": null,
-  "artist": null,
-  "genre": "Dance / DJ"
- },
  "hawthorne-theatre|2027-01-09|folknightouttheindiefolkdjnight": {
   "added": "",
   "apple": null,
@@ -1319,12 +1289,6 @@
   "artist": "TX2",
   "genre": "Rock"
  },
- "high-water-mark|2026-12-31|newyearnewboo": {
-  "added": "",
-  "apple": null,
-  "artist": null,
-  "genre": null
- },
  "high-water-mark|2027-01-01|noahtheghost": {
   "added": "",
   "apple": "https://music.apple.com/us/artist/noahtheghost/1795260436",
@@ -1456,12 +1420,6 @@
   "apple": "https://music.apple.com/us/artist/runner-and-bobby/1472934528",
   "artist": "RUNNER AND BOBBY",
   "genre": "Indie & Alternative"
- },
- "holocene|2026-12-31|newyearnewdivanyediscospa": {
-  "added": "",
-  "apple": null,
-  "artist": null,
-  "genre": "Dance / DJ"
  },
  "holocene|2027-01-01|emoniteatholocenepresentedbyemonitela": {
   "added": "",
@@ -1798,18 +1756,6 @@
   "apple": "https://music.apple.com/us/artist/boogie-belgique/559809769",
   "artist": "Boogie Belgique",
   "genre": "Electronic"
- },
- "jack-london-revue|2026-12-31|storyvilleconfidentialeastcoastnye": {
-  "added": "",
-  "apple": null,
-  "artist": null,
-  "genre": null
- },
- "jack-london-revue|2026-12-31|storyvilleconfidentialwestcoastnye": {
-  "added": "",
-  "apple": null,
-  "artist": null,
-  "genre": null
  },
  "jack-london-revue|2027-01-02|burlyqrevue": {
   "added": "",
@@ -2429,12 +2375,6 @@
   "artist": null,
   "genre": "Burlesque & Drag"
  },
- "mission-theater|2026-12-31|newyearseve": {
-  "added": "",
-  "apple": null,
-  "artist": null,
-  "genre": null
- },
  "mission-theater|2027-01-15|tanaeljoachim": {
   "added": "",
   "apple": "https://music.apple.com/us/artist/tanael-joachim/1850486920",
@@ -2541,12 +2481,6 @@
   "added": "",
   "apple": "https://music.apple.com/us/artist/keo/1636401744",
   "artist": "Keo",
-  "genre": "Rock"
- },
- "mississippi-studios|2026-12-31|macks": {
-  "added": "",
-  "apple": "https://music.apple.com/us/artist/the-macks/1315511381",
-  "artist": "The Macks",
   "genre": "Rock"
  },
  "mississippi-studios|2027-01-01|tezetaband": {
@@ -2675,11 +2609,11 @@
   "artist": "Elephant Stone",
   "genre": null
  },
- "polaris-hall|2026-12-31|newyearseve": {
-  "added": "",
-  "apple": null,
-  "artist": null,
-  "genre": "Dance / DJ"
+ "mississippi-studios|2027-02-04|prattandmoody2027tour": {
+  "added": "2027-01-02T13:56:42+00:00",
+  "apple": "https://music.apple.com/us/artist/pratt-moody/1197434397",
+  "artist": "Pratt & Moody",
+  "genre": "Hip-Hop & R&B"
  },
  "polaris-hall|2027-01-09|stomptown": {
   "added": "",
@@ -2975,18 +2909,6 @@
   "artist": "Dirty Projectors",
   "genre": "Indie & Alternative"
  },
- "revolution-hall|2026-12-31|nonbinarygirlfriend": {
-  "added": "",
-  "apple": "https://music.apple.com/us/artist/nonbinary-girlfriend/1659101764",
-  "artist": "NONBINARY GIRLFRIEND",
-  "genre": "Rock"
- },
- "revolution-hall|2026-12-31|thediscobiscuitsnye": {
-  "added": "",
-  "apple": null,
-  "artist": null,
-  "genre": null
- },
  "revolution-hall|2027-01-01|discobiscuits": {
   "added": "",
   "apple": "https://music.apple.com/us/artist/the-disco-biscuits/3544431",
@@ -3143,11 +3065,11 @@
   "artist": "CHARLIE BERENS",
   "genre": "Hip-Hop & R&B"
  },
- "star-theater|2026-12-31|mothernyedragextravaganzastarringraja": {
-  "added": "",
-  "apple": null,
-  "artist": null,
-  "genre": "Burlesque & Drag"
+ "revolution-hall|2027-02-23|lennonstellathesleepingliontour": {
+  "added": "2027-01-02T13:56:42+00:00",
+  "apple": "https://music.apple.com/us/artist/lennon-stella/360635055",
+  "artist": "Lennon Stella",
+  "genre": "Pop"
  },
  "star-theater|2027-01-02|jerryjosephandthejackmormons": {
   "added": "",
@@ -3569,17 +3491,17 @@
   "artist": "The Floozies",
   "genre": "Electronic"
  },
+ "the-get-down|2027-04-23|boombox": {
+  "added": "2027-01-02T13:56:42+00:00",
+  "apple": "https://music.apple.com/us/artist/boombox/798799615",
+  "artist": "BoomBox",
+  "genre": "Electronic"
+ },
  "the-get-down|2027-04-29|henge": {
   "added": "",
   "apple": "https://music.apple.com/us/artist/henge/305386231",
   "artist": "HENGE",
   "genre": "Indie & Alternative"
- },
- "twilight-cafe|2026-12-31|understatementoftheyearanyepoppunkdanceparty": {
-  "added": "",
-  "apple": null,
-  "artist": "Understatement of the Year",
-  "genre": "Tribute & Covers"
  },
  "twilight-cafe|2027-01-03|conjurer": {
   "added": "",

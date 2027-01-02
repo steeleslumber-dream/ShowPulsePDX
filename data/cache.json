@@ -216,6 +216,10 @@
    "apple": "https://music.apple.com/us/artist/boogie-belgique/559809769",
    "genre": "Electronic"
   },
+  "boombox": {
+   "apple": "https://music.apple.com/us/artist/boombox/798799615",
+   "genre": "Electronic"
+  },
   "bostaloch": {
    "apple": "https://music.apple.com/us/artist/bo-staloch/1698048247",
    "genre": "Folk & Country"
@@ -1076,6 +1080,10 @@
    "apple": "https://music.apple.com/us/artist/the-lemonheads/312507",
    "genre": "Rock"
   },
+  "lennonstella": {
+   "apple": "https://music.apple.com/us/artist/lennon-stella/360635055",
+   "genre": "Pop"
+  },
   "lennys50thbirthday": {
    "apple": null,
    "genre": null
@@ -1372,6 +1380,10 @@
    "apple": "https://music.apple.com/us/artist/obedient/1660966812",
    "genre": "Punk"
   },
+  "obedientfopomiraclemax": {
+   "apple": null,
+   "genre": null
+  },
   "okonski": {
    "apple": "https://music.apple.com/us/artist/okonski/1653495191",
    "genre": "Jazz & Blues"
@@ -1463,6 +1475,10 @@
   "powerplant": {
    "apple": "https://music.apple.com/us/artist/powerplant/1434185281",
    "genre": "Punk"
+  },
+  "prattandmoody": {
+   "apple": "https://music.apple.com/us/artist/pratt-moody/1197434397",
+   "genre": "Hip-Hop & R&B"
   },
   "primer55": {
    "apple": "https://music.apple.com/us/artist/primer-55/414685",
@@ -1987,27 +2003,27 @@
  },
  "pages": {
   "https://hawthornetheatre.com/event/2000s-rave/hawthorne-theatre/portland-oregon/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://hawthornetheatre.com/event/alien-ant-farm/hawthorne-theatre/portland-oregon/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://hawthornetheatre.com/event/babytron-the-iv-tour/hawthorne-theatre/portland-oregon/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://hawthornetheatre.com/event/bella-poarch-presents-picnic-at-the-cemetery-tour/hawthorne-theatre/portland-oregon/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://hawthornetheatre.com/event/black-flag-3/hawthorne-theatre/portland-oregon/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
@@ -2017,177 +2033,177 @@
    "price": null
   },
   "https://hawthornetheatre.com/event/boundaries-2/hawthorne-theatre/portland-oregon/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://hawthornetheatre.com/event/codefendants-jakob-nowell-and-the-castle/hawthorne-theatre/portland-oregon/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://hawthornetheatre.com/event/deathbyromy-fever-tour/hawthorne-theatre/portland-oregon/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://hawthornetheatre.com/event/delta-sleep/hawthorne-theatre/portland-oregon/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://hawthornetheatre.com/event/drakulas/hawthorne-lounge/portland-oregon/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://hawthornetheatre.com/event/eluveitie-2/hawthorne-theatre/portland-oregon/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://hawthornetheatre.com/event/enter-shikari-2027-tour/hawthorne-theatre/portland-oregon/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://hawthornetheatre.com/event/folk-night-out-the-indie-folk-dj-night/hawthorne-theatre/portland-oregon/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://hawthornetheatre.com/event/gabriel-jacoby-gutta-child-tour/hawthorne-theatre/portland-oregon/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://hawthornetheatre.com/event/gimme-gimme-disco-22/hawthorne-theatre/portland-oregon/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://hawthornetheatre.com/event/haiden-henderson-2/hawthorne-theatre/portland-oregon/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://hawthornetheatre.com/event/haiden-henderson-merch-package-upgrade-entry-ticket-not-included/hawthorne-lounge/portland-oregon/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://hawthornetheatre.com/event/haken-in-a-fever-dream-tour/hawthorne-theatre/portland-oregon/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://hawthornetheatre.com/event/heated-dance-party-the-ultimate-rivalry-night/hawthorne-theatre/portland-oregon/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://hawthornetheatre.com/event/kaitlin-butts-the-hello-honky-tonk-tour/hawthorne-theatre/portland-oregon/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://hawthornetheatre.com/event/kawaii-rave-2/hawthorne-theatre/portland-oregon/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://hawthornetheatre.com/event/lady-radiator-2/hawthorne-theatre/portland-oregon/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://hawthornetheatre.com/event/macseal/hawthorne-theatre/portland-oregon/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://hawthornetheatre.com/event/merkules-2/hawthorne-theatre/portland-oregon/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://hawthornetheatre.com/event/mod-sun-dont-be-a-poet-tour/hawthorne-theatre/portland-oregon/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://hawthornetheatre.com/event/moon-walker-that-handsome-devil-with-human-zoo/hawthorne-theatre/portland-oregon/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://hawthornetheatre.com/event/narrow-head/hawthorne-theatre/portland-oregon/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://hawthornetheatre.com/event/nile-coroner/hawthorne-theatre/portland-oregon/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://hawthornetheatre.com/event/point-north/hawthorne-theatre/portland-oregon/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://hawthornetheatre.com/event/rev3rent/hawthorne-theatre/portland-oregon/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://hawthornetheatre.com/event/sawyer-hill-3/hawthorne-theatre/portland-oregon/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://hawthornetheatre.com/event/shayfer-james-distress-call-andromeda-tour-2027/hawthorne-theatre/portland-oregon/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://hawthornetheatre.com/event/sim-hooman-after-all-world-tour/hawthorne-theatre/portland-oregon/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://hawthornetheatre.com/event/stomach-book/hawthorne-theatre/portland-oregon/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://hawthornetheatre.com/event/the-barbarians-of-california/hawthorne-theatre/portland-oregon/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://hawthornetheatre.com/event/the-lemonheads-the-love-chant-tour/hawthorne-theatre/portland-oregon/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://hawthornetheatre.com/event/the-trl-party-the-ultimate-2000s-throwback-party/hawthorne-theatre/portland-oregon/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://hawthornetheatre.com/event/tx2-2/hawthorne-theatre/portland-oregon/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://hawthornetheatre.com/event/tyr-dynazty/hawthorne-theatre/portland-oregon/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://hawthornetheatre.com/event/warlord-colossus/hawthorne-theatre/portland-oregon/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
@@ -2207,47 +2223,47 @@
    "price": "$28"
   },
   "https://www.crystalballroompdx.com/events/276749-portlands-folk-festival/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.crystalballroompdx.com/events/276751-portlands-folk-festival/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.crystalballroompdx.com/events/276943-blondshell/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.crystalballroompdx.com/events/277040-nothing-but-thieves/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.crystalballroompdx.com/events/277132-fkj/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.crystalballroompdx.com/events/277205-sylvan-esso/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.crystalballroompdx.com/events/277206-sylvan-esso/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.crystalballroompdx.com/events/277966-saint-levant/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.crystalballroompdx.com/events/278187-the-mary-wallopers/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
@@ -2257,37 +2273,37 @@
    "price": null
   },
   "https://www.crystalballroompdx.com/events/278493-lambrini-girls/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.crystalballroompdx.com/events/278536-fruition/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.crystalballroompdx.com/events/278583-the-interrupters/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.crystalballroompdx.com/events/278647-la-roux/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.crystalballroompdx.com/events/278693-alan-walker/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.crystalballroompdx.com/events/278967-dj-meredith-marks/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.crystalballroompdx.com/events/279010-braxton-keith/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
@@ -2297,117 +2313,117 @@
    "price": null
   },
   "https://www.crystalballroompdx.com/events/279034-super-diamond-the-neil-diamond-tribute/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.crystalballroompdx.com/events/279149-trampled-by-turtles/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.crystalballroompdx.com/events/279180-the-elovaters/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.crystalballroompdx.com/events/279373-ricky-montgomery-the-monty-tour/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.crystalballroompdx.com/events/279466-brakence/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.crystalballroompdx.com/events/279493-an-evening-with-they-might-be-giants/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.crystalballroompdx.com/events/279495-an-evening-with-they-might-be-giants/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.crystalballroompdx.com/events/279496-an-evening-with-they-might-be-giants/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.crystalballroompdx.com/events/279530-enjambre/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.crystalballroompdx.com/events/279578-4th-annual-celebration-of-the-1968-grateful-dead-concerts/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.crystalballroompdx.com/events/279805-2000s-cupids-ball/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.crystalballroompdx.com/events/280043-haute-freddy/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.crystalballroompdx.com/events/280097-noga-erez/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.crystalballroompdx.com/events/280191-chiodos/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.crystalballroompdx.com/events/280197-grace-potter-the-trespassers/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.crystalballroompdx.com/events/280198-dirtwire/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.crystalballroompdx.com/events/280220-tori-kelly/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.crystalballroompdx.com/events/280282-battle-of-the-mcmenamins-bands/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.crystalballroompdx.com/events/280316-haute-freddy/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.crystalballroompdx.com/events/280336-mike-gordon/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.crystalballroompdx.com/events/280339-abbie-gamboa/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.crystalballroompdx.com/events/280351-the-27th-annual-portland-erotic-ball/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.crystalballroompdx.com/events/280458-elbow/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
@@ -2417,37 +2433,37 @@
    "price": "$54.83"
   },
   "https://www.crystalballroompdx.com/events/280606-joshua-slone/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.crystalballroompdx.com/events/280683-line-em-up-queer-line-dancing/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.crystalballroompdx.com/events/280776-the-portland-record-show/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.crystalballroompdx.com/events/280787-the-hellp/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.crystalballroompdx.com/events/281002-decadent-80s-dance-party/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.crystalballroompdx.com/events/281008-hits-and-shts-of-the-20th-century/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.crystalballroompdx.com/events/281017-crystal-blocks-113th-birthday-bash/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
@@ -2622,7 +2638,7 @@
    "price": "$23.15"
   },
   "https://www.danteslive.com/tm-event/reverend-horton-heat-with-special-guest/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
@@ -3292,7 +3308,7 @@
    "price": "$31.39–$237.39"
   },
   "https://www.mcmenamins.com/events/278563-tanael-joachim": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
@@ -3302,82 +3318,82 @@
    "price": null
   },
   "https://www.mcmenamins.com/events/279123-alex-sampson": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.mcmenamins.com/events/279124-keo": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.mcmenamins.com/events/279176-biamp-portland-jazz-festival-presented-by-pdx-jazz-stumptown-sirens-jazz-orchestra": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.mcmenamins.com/events/279388-44phantom": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.mcmenamins.com/events/279396-victoryland": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.mcmenamins.com/events/279408-sarah-julia": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.mcmenamins.com/events/279440-alt-bloom": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.mcmenamins.com/events/279997-grieves": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.mcmenamins.com/events/280042-the-backfires": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.mcmenamins.com/events/280292-whole-lotta-love-burlesque-tribute-to-led-zeppelin": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.mcmenamins.com/events/280476-the-garcia-project": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.mcmenamins.com/events/280680-indie-rock-night-a-fundraiser-for-pirc": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.mcmenamins.com/events/280984-jakki-and-the-pink-smudge-with-fatal-femmes": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.mcmenamins.com/events/280985-bachapalooza-2027": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.mcmenamins.com/events/280996-under-the-rug": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
   "https://www.mcmenamins.com/events/281042-wanted-the-outlaws": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
    "price": null
   },
@@ -3502,9 +3518,9 @@
    "price": "$32.42"
   },
   "https://www.startheaterportland.com/tm-event/honeydrome-dopamean-earkiller-redfishbluefish/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
-   "price": null
+   "price": "$14.94"
   },
   "https://www.startheaterportland.com/tm-event/horse-lords-mariam-rezaei/": {
    "checked": "2026-12-25",
@@ -3617,9 +3633,9 @@
    "price": "$35.51"
   },
   "https://www.startheaterportland.com/tm-event/ultra-hive/": {
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "movie": false,
-   "price": null
+   "price": "$7.23"
   },
   "https://www.startheaterportland.com/tm-event/unto-others-with-pallbearer-wayfarer-saidan/": {
    "checked": "2026-12-25",
@@ -4095,6 +4111,7 @@
   "mississippi-studios|2027-01-30|cytrus": "",
   "mississippi-studios|2027-01-31|samadams": "",
   "mississippi-studios|2027-02-03|elephantstone": "2027-01-01T14:04:46+00:00",
+  "mississippi-studios|2027-02-04|prattandmoody2027tour": "2027-01-02T13:56:42+00:00",
   "polaris-hall|2026-12-31|newyearseve": "",
   "polaris-hall|2027-01-09|stomptown": "",
   "polaris-hall|2027-01-12|swirlies": "",
@@ -4174,6 +4191,7 @@
   "revolution-hall|2027-02-19|bouncingsoulsborntobetour": "",
   "revolution-hall|2027-02-19|thebouncingsoulsborntobetour": "2026-12-31T14:09:12+00:00",
   "revolution-hall|2027-02-20|charlieberensthelostandfoundtour": "",
+  "revolution-hall|2027-02-23|lennonstellathesleepingliontour": "2027-01-02T13:56:42+00:00",
   "star-theater|2026-12-27|churchofhiveskullyaurora": "",
   "star-theater|2026-12-31|mothernyedragextravaganzastarringraja": "",
   "star-theater|2027-01-02|jerryjosephandthejackmormons": "",
@@ -4248,6 +4266,7 @@
   "the-get-down|2027-03-25|dogpark": "",
   "the-get-down|2027-04-02|babesincanyonwhispersandechoestour": "",
   "the-get-down|2027-04-08|floozies": "",
+  "the-get-down|2027-04-23|boombox": "2027-01-02T13:56:42+00:00",
   "the-get-down|2027-04-29|henge": "",
   "twilight-cafe|2026-12-31|understatementoftheyearanyepoppunkdanceparty": "",
   "twilight-cafe|2027-01-03|conjurer": "",
